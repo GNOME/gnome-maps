@@ -422,6 +422,9 @@ export class RouteView extends Gtk.Box {
 
         plan.itineraries.forEach((itinerary) => {
             const row = new TransitItineraryRow({ itinerary: itinerary });
+
+            row.connect('hovered', () => plan.hoverItinerary(itinerary));
+            row.connect('unhovered', () => plan.unhoverItinerary(itinerary));
             this._transitOverviewListBox.insert(row, -1);
         });
         /* add the "load more" row */
