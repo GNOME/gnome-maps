@@ -401,6 +401,14 @@ export class MapView extends Gtk.Overlay {
             this._turnPointMarker = null;
             this.routeShowing = false;
         });
+        transitPlan.connect('itinerary-hovered', (obj, itinerary) => {
+            if (!transitPlan.selectedItinerary)
+                this._previewTransitItinerary(itinerary);
+        });
+        transitPlan.connect('itinerary-unhovered', () => {
+            if (!transitPlan.selectedItinerary)
+                this._clearRouteLayers();
+        });
 
         query.connect('notify', () => {
             this.routingOpen = query.isValid();
@@ -1114,13 +1122,8 @@ export class MapView extends Gtk.Overlay {
         }
     }
 
-    _showTransitItinerary(itinerary) {
-        const styleManager = Adw.StyleManager.get_default();
-
-        this.gotoBBox(itinerary.bbox);
+    _drawTransitItinerary(itinerary) {
         this._clearRouteLayers();
-        this._instructionMarkerLayer.remove_all();
-        this._turnPointMarker = null;
 
         itinerary.legs.forEach((leg, index) => {
             const routeLayer =
@@ -1151,7 +1154,20 @@ export class MapView extends Gtk.Overlay {
 
                 routeLayer.add_node(firstPoint);
             }
-        })
+        });
+    }
+
+    _previewTransitItinerary(itinerary) {
+        this._drawTransitItinerary(itinerary);
+    }
+
+    _showTransitItinerary(itinerary) {
+        const styleManager = Adw.StyleManager.get_default();
+
+        this.gotoBBox(itinerary.bbox);
+        this._drawTransitItinerary(itinerary);
+        this._instructionMarkerLayer.remove_all();
+        this._turnPointMarker = null;
 
         itinerary.legs.forEach((leg, index) => {
             let previousLeg = index === 0 ? null : itinerary.legs[index - 1];
