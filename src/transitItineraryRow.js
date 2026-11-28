@@ -39,6 +39,11 @@ export class TransitItineraryRow extends Gtk.ListBoxRow {
             new TransitItineraryHeader({ itinerary: itinerary });
 
         this._populateSummary();
+
+        const motionController = new Gtk.EventControllerMotion();
+        motionController.connect('enter', () => this.emit('hovered'));
+        motionController.connect('leave', () => this.emit('unhovered'));
+        this.add_controller(motionController);
     }
 
     get itinerary() {
@@ -96,5 +101,9 @@ export class TransitItineraryRow extends Gtk.ListBoxRow {
 GObject.registerClass({
     Template: 'resource:///org/gnome/Maps/ui/transit-itinerary-row.ui',
     InternalChildren: ['headerContainer',
-                       'summaryBox']
+                       'summaryBox'],
+    Signals: {
+        'hovered': {},
+        'unhovered': {},
+    }
 }, TransitItineraryRow);
