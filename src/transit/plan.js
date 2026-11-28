@@ -75,6 +75,7 @@ export class Plan extends GObject.Object {
         this._itineraries = [];
         this.bbox = null;
         this._selectedItinerary = null;
+        this._hoveredItinerary = null;
         this._attribution = null;
         this._attributionUrl = null;
         this.emit('reset');
@@ -86,12 +87,29 @@ export class Plan extends GObject.Object {
 
     selectItinerary(itinerary) {
         this._selectedItinerary = itinerary;
+        this._hoveredItinerary = null;
         this.emit('itinerary-selected', itinerary);
     }
 
     deselectItinerary() {
         this._selectedItinerary = null;
         this.emit('itinerary-deselected');
+    }
+
+    hoverItinerary(itinerary) {
+        if (this._hoveredItinerary === itinerary)
+            return;
+
+        this._hoveredItinerary = itinerary;
+        this.emit('itinerary-hovered', itinerary);
+    }
+
+    unhoverItinerary(itinerary) {
+        if (this._hoveredItinerary !== itinerary)
+            return;
+
+        this._hoveredItinerary = null;
+        this.emit('itinerary-unhovered');
     }
 
     error(msg) {
@@ -122,6 +140,8 @@ GObject.registerClass({
         'no-more-results': {},
         'itinerary-selected': { param_types: [GObject.TYPE_OBJECT] },
         'itinerary-deselected': {},
+        'itinerary-hovered': { param_types: [GObject.TYPE_OBJECT] },
+        'itinerary-unhovered': {},
         'error': { param_types: [GObject.TYPE_STRING] },
         'noRouteFound': { param_types: [GObject.TYPE_STRING] }
     }
