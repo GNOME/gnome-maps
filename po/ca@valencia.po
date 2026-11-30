@@ -5,33 +5,191 @@
 # Josep Sanchez Mesegue <papapep@gmx.com>, 2013.
 # Pere Orga <pere@orga.cat>, 2017.
 # Jordi Serratosa <jordis@softcatala.cat>, 2017.
-#
+# Xavi Ivars <xavi.ivars@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: gnome-maps master\n"
-"Report-Msgid-Bugs-To: https://bugzilla.gnome.org/enter_bug.cgi?product=gnome-"
-"maps&keywords=I18N+L10N&component=general\n"
-"POT-Creation-Date: 2017-10-03 16:33+0000\n"
-"PO-Revision-Date: 2017-08-01 19:02+0200\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-maps/issues\n"
+"POT-Creation-Date: 2026-11-24 12:07+0000\n"
+"PO-Revision-Date: 2026-11-30 10:47+0000\n"
 "Last-Translator: Xavi Ivars <xavi.ivars@gmail.com>\n"
 "Language-Team: Catalan <tradgnome@softcatala.org>\n"
-"Language: ca-valencia\n"
+"Language: ca@valencia\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Poedit 2.0.1\n"
+"X-Generator: Minairó 1.16.0\n"
 "X-Project-Style: gnome\n"
 
-#: ../data/org.gnome.Maps.appdata.xml.in.h:1
-msgid "GNOME Maps"
-msgstr "Mapes del GNOME"
+#. Translators: This is the program name.
+#. for some reason, setting the title of the window through the .ui
+#. * template does not work anymore (maybe has something to do with
+#. * setting a custom title on the headerbar). Setting it programmatically
+#. * here works though. And yields a proper label in the gnome-shell
+#. * overview.
+#.
+#: data/org.gnome.Maps.desktop.in.in:3 data/org.gnome.Maps.metainfo.xml.in.in:6
+#: data/ui/main-window.blp:36 src/application.js:65 src/mainWindow.js:112
+msgid "Maps"
+msgstr "Mapes"
 
-#: ../data/org.gnome.Maps.appdata.xml.in.h:2
+#: data/org.gnome.Maps.desktop.in.in:4
+msgid "A simple maps application"
+msgstr "Una aplicació senzilla de mapes"
+
+#. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
+#: data/org.gnome.Maps.desktop.in.in:13
+msgid "Maps;"
+msgstr "mapes;"
+
+#: data/org.gnome.Maps.desktop.in.in:16
+msgid "Allows your location to be shown on the map."
+msgstr "Permet mostrar la vostra ubicació al mapa."
+
+#: data/org.gnome.Maps.gschema.xml:16
+msgid "last viewed location"
+msgstr "Última ubicació vista"
+
+#: data/org.gnome.Maps.gschema.xml:17
+msgid "Coordinates of last viewed location."
+msgstr "Coordenades de l'última ubicació vista."
+
+#: data/org.gnome.Maps.gschema.xml:21
+msgid "zoom"
+msgstr "ampliació"
+
+#: data/org.gnome.Maps.gschema.xml:22
+msgid "Zoom level"
+msgstr "Nivell d'ampliació"
+
+#: data/org.gnome.Maps.gschema.xml:26
+msgid "rotation"
+msgstr "rotació"
+
+#: data/org.gnome.Maps.gschema.xml:27
+msgid "Map rotation in radians"
+msgstr "Rotació del mapa en radiants"
+
+#: data/org.gnome.Maps.gschema.xml:31
+msgid "Map type"
+msgstr "Tipus de mapa"
+
+#: data/org.gnome.Maps.gschema.xml:32
+msgid "The type of map to display (street, aerial, etc.)"
+msgstr "Tipus de mapa a mostrar (carrer, aeri, etc.)"
+
+#: data/org.gnome.Maps.gschema.xml:36
+msgid "Window size"
+msgstr "Mida de la finestra"
+
+#: data/org.gnome.Maps.gschema.xml:37
+msgid "Window size (width and height)."
+msgstr "Mida de la finestra (amplària i alçària)."
+
+#: data/org.gnome.Maps.gschema.xml:41
+msgid "Window position"
+msgstr "Posició de la finestra"
+
+#: data/org.gnome.Maps.gschema.xml:42
+msgid "Window position (X and Y)."
+msgstr "Posició de la finestra (x i y)."
+
+#: data/org.gnome.Maps.gschema.xml:46
+msgid "Window maximized"
+msgstr "Finestra maximitzada"
+
+#: data/org.gnome.Maps.gschema.xml:47
+msgid "Window maximization state"
+msgstr "Estat de la finestra maximitzada"
+
+#: data/org.gnome.Maps.gschema.xml:51
+msgid "Maximum number of search results"
+msgstr "Nombre màxim de resultats de busca"
+
+#: data/org.gnome.Maps.gschema.xml:52
+msgid "Maximum number of search results from geocode search."
+msgstr "Nombre màxim de resultats de busca en fer-la per geocodi."
+
+#: data/org.gnome.Maps.gschema.xml:56
+msgid "Number of recent places to store"
+msgstr "Nombre de llocs recents que s'ha d'emmagatzemar"
+
+#: data/org.gnome.Maps.gschema.xml:57
+msgid "Number of recently visited places to store."
+msgstr "Nombre de llocs visitats recentment que s'ha d'emmagatzemar."
+
+#: data/org.gnome.Maps.gschema.xml:61
+msgid "Number of recent routes to store"
+msgstr "Nombre de rutes recents que s'han d'emmagatzemar"
+
+#: data/org.gnome.Maps.gschema.xml:62
+msgid "Number of recently visited routes to store."
+msgstr "Nombre de rutes visitades recentment que s'han d'emmagatzemar."
+
+#: data/org.gnome.Maps.gschema.xml:66
+msgid "OpenStreetMap username or email address"
+msgstr "Nom d'usuari d'OpenStreetMap o correu electrònic"
+
+#: data/org.gnome.Maps.gschema.xml:67
+msgid "Indicates if the user has signed in to edit OpenStreetMap data."
+msgstr ""
+"Indica si l'usuari ha iniciat la sessió per editar les dades d'OpenStreetMap."
+
+#: data/org.gnome.Maps.gschema.xml:71
+msgid "Last used transportation type for routing"
+msgstr "Darrer tipus de transport usat per itineraris"
+
+#: data/org.gnome.Maps.gschema.xml:75
+msgid "Show scale"
+msgstr "Mostra l'escala"
+
+#: data/org.gnome.Maps.gschema.xml:76
+msgid "Whether to show the scale."
+msgstr "Si s'ha de mostrar l'escala."
+
+#: data/org.gnome.Maps.gschema.xml:80
+msgid "Map tile URL pattern"
+msgstr "Patró d'URL de les tessel·les de mapa"
+
+#: data/org.gnome.Maps.gschema.xml:81
+msgid ""
+"The URL pattern for the vector tile source to use. Note that the map style "
+"relies on certain extensions compared to upstream Planetiler OpenMapTiles "
+"Profile"
+msgstr ""
+"El patró d'URL per a la font de tessel·les vectorials a utilitzar. Tingueu "
+"en compte que l’estil del mapa depèn d'algunes extensions respecte del "
+"perfil Planetiler OpenMapTiles original"
+
+#: data/org.gnome.Maps.gschema.xml:85
+msgid "Units to show measurements in"
+msgstr "Unitats en què mostrar les mesures"
+
+#: data/org.gnome.Maps.gschema.xml:86
+msgid ""
+"How to show measurements. ('system' uses default for system locale, 'metric' "
+"always show metric units, 'imperial' always show imperial units)."
+msgstr ""
+"Com mostrar les mesures. («system» utilitza el valor predeterminat segons la "
+"configuració regional del sistema, «metric» sempre mostra unitats mètriques, "
+"«imperial» sempre mostra unitats imperials)."
+
+#: data/org.gnome.Maps.gschema.xml:90
+msgid "Show location marker"
+msgstr "Mostra el marcador d'ubicació"
+
+#: data/org.gnome.Maps.gschema.xml:91
+msgid "Whether to show the user location marker (when location is known)."
+msgstr ""
+"Si s'ha de mostrar el marcador d'ubicació de l'usuari (quan es coneix la "
+"ubicació)."
+
+#: data/org.gnome.Maps.metainfo.xml.in.in:7
 msgid "Find places around the world"
 msgstr "Troba llocs arreu del món"
 
-#: ../data/org.gnome.Maps.appdata.xml.in.h:3
+#: data/org.gnome.Maps.metainfo.xml.in.in:9
 msgid ""
 "Maps gives you quick access to maps all across the world. It allows you to "
 "quickly find the place you’re looking for by searching for a city or street, "
@@ -41,7 +199,7 @@ msgstr ""
 "ràpidament el lloc que esteu cercant tant si és una ciutat com un carrer, o "
 "ubicar un lloc per trobar-vos amb una amistat."
 
-#: ../data/org.gnome.Maps.appdata.xml.in.h:4
+#: data/org.gnome.Maps.metainfo.xml.in.in:14
 msgid ""
 "Maps uses the collaborative OpenStreetMap database, made by hundreds of "
 "thousands of people across the globe."
@@ -49,572 +207,340 @@ msgstr ""
 "El Mapes empra la base de dades col·laborativa de l'OpenStreetMap, creat per "
 "centenars de milers de persones d'arreu del món."
 
-#. Translators: Search is carried out on OpenStreetMap data using Nominatim.
-#. Visit http://wiki.openstreetmap.org/wiki/Nominatim/Special_Phrases and click
-#. your language to see what words you can use for the translated search.
-#: ../data/org.gnome.Maps.appdata.xml.in.h:8
-msgid ""
-"You can even search for specific types of locations, such as “Pubs near Main "
-"Street, Boston” or “Hotels near Alexanderplatz, Berlin”."
-msgstr ""
-"També podeu buscar per tipus d'ubicacions en concret, com ara «Bars a prop "
-"de la plaça Catalunya, Barcelona» o «Hotels a prop d'Alexanderplatz, Berlín»."
+#: data/org.gnome.Maps.metainfo.xml.in.in:25
+#: data/org.gnome.Maps.metainfo.xml.in.in:41
+msgid "Map view"
+msgstr "Visualització de mapa"
 
-#. Translators: This is the program name.
-#: ../data/org.gnome.Maps.desktop.in.h:1 ../data/ui/main-window.ui.h:1
-#: ../src/application.js:87 ../src/mainWindow.js:489
-msgid "Maps"
-msgstr "Mapes"
+#: data/org.gnome.Maps.metainfo.xml.in.in:29
+#: data/org.gnome.Maps.metainfo.xml.in.in:45
+msgid "Pedestrian route instructions"
+msgstr "Instruccions de la ruta a peu"
 
-#: ../data/org.gnome.Maps.desktop.in.h:2
-msgid "A simple maps application"
-msgstr "Una aplicació senzilla de mapes"
+#: data/org.gnome.Maps.metainfo.xml.in.in:33
+#: data/org.gnome.Maps.metainfo.xml.in.in:49
+msgid "Information on a selected place"
+msgstr "Informació sobre un lloc seleccionat"
 
-#: ../data/org.gnome.Maps.desktop.in.h:3
-msgid "Maps;"
-msgstr "mapes;"
+#: data/org.gnome.Maps.metainfo.xml.in.in:37
+#: data/org.gnome.Maps.metainfo.xml.in.in:53
+msgid "Public transit itinerary"
+msgstr "Itinerari de transport públic"
 
-#: ../data/org.gnome.Maps.desktop.in.h:4
-msgid "Allows your location to be shown on the map."
-msgstr "Permet mostrar la vostra ubicació al mapa."
+#. developer_name tag deprecated with Appstream 1.0
+#: data/org.gnome.Maps.metainfo.xml.in.in:739
+#: data/org.gnome.Maps.metainfo.xml.in.in:741
+msgid "The GNOME Project"
+msgstr "El projecte GNOME"
 
-#: ../data/org.gnome.Maps.gschema.xml.h:1
-msgid "last viewed location"
-msgstr "Última ubicació vista"
+#: data/org.gnome.Maps.metainfo.xml.in.in:760
+msgid "maps"
+msgstr "mapes"
 
-#: ../data/org.gnome.Maps.gschema.xml.h:2
-msgid "Coordinates of last viewed location."
-msgstr "Coordenades de l'última ubicació vista."
+#: data/org.gnome.Maps.metainfo.xml.in.in:761
+msgid "location finder"
+msgstr "cercador d'ubicació"
 
-#: ../data/org.gnome.Maps.gschema.xml.h:3
-msgid "Window size"
-msgstr "Mida de la finestra"
+#: data/org.gnome.Maps.metainfo.xml.in.in:762
+msgid "place search"
+msgstr "cerca de llocs"
 
-#: ../data/org.gnome.Maps.gschema.xml.h:4
-msgid "Window size (width and height)."
-msgstr "Mida de la finestra (amplària i alçària)."
+#: data/org.gnome.Maps.metainfo.xml.in.in:763
+msgid "google maps alternative"
+msgstr "alternativa a google maps"
 
-#: ../data/org.gnome.Maps.gschema.xml.h:5
-msgid "Window position"
-msgstr "Posició de la finestra"
+#: data/org.gnome.Maps.metainfo.xml.in.in:764
+msgid "free map app"
+msgstr "aplicació de mapes lliure"
 
-#: ../data/org.gnome.Maps.gschema.xml.h:6
-msgid "Window position (X and Y)."
-msgstr "Posició de la finestra (x i y)."
+#: data/ui/context-menu.blp:6
+msgid "Route from Here"
+msgstr "Comença la ruta des d'ací"
 
-#: ../data/org.gnome.Maps.gschema.xml.h:7
-msgid "Window maximized"
-msgstr "Finestra maximitzada"
+#: data/ui/context-menu.blp:11
+msgid "Add Intermediate Destination"
+msgstr "Afig una parada intermèdia"
 
-#: ../data/org.gnome.Maps.gschema.xml.h:8
-msgid "Window maximization state"
-msgstr "Estat de la finestra maximitzada"
+#: data/ui/context-menu.blp:16
+msgid "Route to Here"
+msgstr "Continua la ruta fins ací"
 
-#: ../data/org.gnome.Maps.gschema.xml.h:9
-msgid "Maximum number of search results"
-msgstr "Nombre màxim de resultats de busca"
+#: data/ui/context-menu.blp:21
+msgid "Clear Current Route"
+msgstr "Suprimeix la ruta actual"
 
-#: ../data/org.gnome.Maps.gschema.xml.h:10
-msgid "Maximum number of search results from geocode search."
-msgstr "Nombre màxim de resultats de busca en fer-la per geocodi."
-
-#: ../data/org.gnome.Maps.gschema.xml.h:11
-msgid "Number of recent places to store"
-msgstr "Nombre de llocs recents que s'ha d'emmagatzemar"
-
-#: ../data/org.gnome.Maps.gschema.xml.h:12
-msgid "Number of recently visited places to store."
-msgstr "Nombre de llocs visitats recentment que s'ha d'emmagatzemar."
-
-#: ../data/org.gnome.Maps.gschema.xml.h:13
-msgid "Number of recent routes to store"
-msgstr "Nombre de rutes recents que s'han d'emmagatzemar"
-
-#: ../data/org.gnome.Maps.gschema.xml.h:14
-msgid "Number of recently visited routes to store."
-msgstr "Nombre de rutes visitades recentment que s'han d'emmagatzemar."
-
-#: ../data/org.gnome.Maps.gschema.xml.h:15
-msgid "Facebook check-in privacy setting"
-msgstr "Paràmetre de privacitat de registre al Facebook"
-
-#: ../data/org.gnome.Maps.gschema.xml.h:16
-msgid ""
-"Latest used Facebook check-in privacy setting. Possible values are: "
-"EVERYONE, FRIENDS_OF_FRIENDS, ALL_FRIENDS or SELF."
-msgstr ""
-"Darrer paràmetre de privacitat de registre utilitzat al Facebook. Els valors "
-"possibles són TOTHOM, AMICS D'AMICS, TOTS ELS AMICS o UN MATEIX."
-
-#: ../data/org.gnome.Maps.gschema.xml.h:17
-msgid "Foursquare check-in privacy setting"
-msgstr "Paràmetre de privacitat de registre al Foursquare"
-
-#: ../data/org.gnome.Maps.gschema.xml.h:18
-msgid ""
-"Latest used Foursquare check-in privacy setting. Possible values are: "
-"public, followers or private."
-msgstr ""
-"Darrer paràmetre de privacitat de registre utilitzat al Foursquare. Els "
-"valors possibles són públic, seguidors o privat."
-
-#: ../data/org.gnome.Maps.gschema.xml.h:19
-msgid "Foursquare check-in Facebook broadcasting"
-msgstr "Difusió al Facebook del registre de Foursquare"
-
-#: ../data/org.gnome.Maps.gschema.xml.h:20
-msgid ""
-"Indicates if Foursquare should broadcast the check-in as a post in the "
-"Facebook account associated with the Foursquare account."
-msgstr ""
-"Indica si Foursquare hauria de difondre el registre com a apunt al compte de "
-"Facebook associat al compte de Foursquare."
-
-#: ../data/org.gnome.Maps.gschema.xml.h:21
-msgid "Foursquare check-in Twitter broadcasting"
-msgstr "Difusió al Twitter del registre de Foursquare"
-
-#: ../data/org.gnome.Maps.gschema.xml.h:22
-msgid ""
-"Indicates if Foursquare should broadcast the check-in as a tweet in the "
-"Twitter account associated with the Foursquare account."
-msgstr ""
-"Indica si Foursquare hauria de difondre el registre com a piulada al compte "
-"de Twitter associat al compte de Foursquare."
-
-#: ../data/org.gnome.Maps.gschema.xml.h:23
-msgid "OpenStreetMap username or e-mail address"
-msgstr "Nom d'usuari d'OpenStreetMap o correu electrònic"
-
-#: ../data/org.gnome.Maps.gschema.xml.h:24
-msgid "Indicates if the user has signed in to edit OpenStreetMap data."
-msgstr ""
-"Indica si l'usuari ha iniciat la sessió per editar les dades d'OpenStreetMap."
-
-#: ../data/org.gnome.Maps.gschema.xml.h:25
-msgid "Last used transportation type for routing"
-msgstr "Darrer tipus de transport usat per itineraris"
-
-#: ../data/ui/app-menu.ui.h:1
-msgid "Set up OpenStreetMap Account"
-msgstr "Configura el compte d'OpenStreetMap"
-
-#: ../data/ui/app-menu.ui.h:2
-msgid "_Keyboard Shortcuts"
-msgstr "Dreceres de _teclat"
-
-#: ../data/ui/app-menu.ui.h:3
-msgid "About"
-msgstr "Quant a"
-
-#: ../data/ui/app-menu.ui.h:4
-msgid "Quit"
-msgstr "Ix"
-
-#: ../data/ui/check-in-dialog.ui.h:1
-msgid "Visibility"
-msgstr "Visibilitat"
-
-#: ../data/ui/check-in-dialog.ui.h:2
-msgid "Post on Facebook"
-msgstr "Penja al Facebook"
-
-#: ../data/ui/check-in-dialog.ui.h:3
-msgid "Post on Twitter"
-msgstr "Penja al Twitter"
-
-#: ../data/ui/check-in-dialog.ui.h:4 ../data/ui/export-view-dialog.ui.h:2
-#: ../data/ui/send-to-dialog.ui.h:2 ../data/ui/shape-layer-file-chooser.ui.h:3
-msgid "_Cancel"
-msgstr "_Cancel·la"
-
-#. Translators: Check in is used as a verb
-#: ../data/ui/check-in-dialog.ui.h:5 ../data/ui/map-bubble.ui.h:8
-msgid "C_heck in"
-msgstr "_Registreu-vos"
-
-#: ../data/ui/check-in-dialog.ui.h:6
-msgid "Everyone"
-msgstr "Tothom"
-
-#: ../data/ui/check-in-dialog.ui.h:7
-msgid "Friends of friends"
-msgstr "Amics d'amics"
-
-#: ../data/ui/check-in-dialog.ui.h:8
-msgid "Just friends"
-msgstr "Només amics"
-
-#: ../data/ui/check-in-dialog.ui.h:9
-msgid "Just me"
-msgstr "Només jo"
-
-#: ../data/ui/check-in-dialog.ui.h:10
-msgid "Public"
-msgstr "Públic"
-
-#: ../data/ui/check-in-dialog.ui.h:11
-msgid "Followers"
-msgstr "Seguidors"
-
-#: ../data/ui/check-in-dialog.ui.h:12
-msgid "Private"
-msgstr "Privat"
-
-#: ../data/ui/context-menu.ui.h:1
-msgid "What’s here?"
-msgstr "Què hi ha ací?"
-
-#: ../data/ui/context-menu.ui.h:2
+#: data/ui/context-menu.blp:28
 msgid "Copy Location"
 msgstr "Copia la ubicació"
 
-#: ../data/ui/context-menu.ui.h:3
-msgid "Export As Image"
-msgstr "Exporta com imatge"
+#: data/ui/context-menu.blp:33
+msgid "Add to OpenStreetMap…"
+msgstr "Afig a OpenStreetMap…"
 
-#: ../data/ui/context-menu.ui.h:4
-msgid "Add to OpenStreetMap"
-msgstr "Afig a OpenStreetMap"
+#. Translators: This is the title of the dialog for expoting the map view content to an image file
+#: data/ui/export-view-dialog.blp:8
+msgid "Export View"
+msgstr "Exporta la vista"
 
-#: ../data/ui/export-view-dialog.ui.h:1
-msgid "Export view"
-msgstr "Exporta vista"
+#: data/ui/export-view-dialog.blp:18 data/ui/osm-discard-dialog.blp:11
+#: data/ui/send-to-dialog.blp:15
+msgid "_Cancel"
+msgstr "_Cancel·la"
 
-#: ../data/ui/export-view-dialog.ui.h:3
+#: data/ui/export-view-dialog.blp:29
 msgid "_Export"
 msgstr "_Exporta"
 
-#: ../data/ui/export-view-dialog.ui.h:4
-msgid "Include route and markers"
-msgstr "Inclou carreteres i senyals"
+#. Translators: This is a tooltip
+#: data/ui/favorite-list-row.blp:71
+msgid "Remove Favorite"
+msgstr "Suprimeix preferit"
 
-#: ../data/ui/help-overlay.ui.h:1
-msgctxt "shortcut window"
-msgid "General"
-msgstr "General"
+#: data/ui/favorites-popover.blp:10
+msgid "No Starred Places"
+msgstr "No hi ha llocs destacats"
 
-#: ../data/ui/help-overlay.ui.h:2
-msgctxt "shortcut window"
-msgid "Show Shortcuts"
-msgstr "Mostra dreceres"
-
-#: ../data/ui/help-overlay.ui.h:3
-msgctxt "shortcut window"
-msgid "Search"
-msgstr "Busca"
-
-#: ../data/ui/help-overlay.ui.h:4
-msgctxt "shortcut window"
-msgid "Toggle route planner"
-msgstr "Commuta el planificador de rutes"
-
-#: ../data/ui/help-overlay.ui.h:5
-msgctxt "shortcut window"
-msgid "Print route"
-msgstr "Imprimeix ruta"
-
-# N.T.: Nom de la tecla de sortida
-#: ../data/ui/help-overlay.ui.h:6
-msgctxt "shortcut window"
-msgid "Quit"
-msgstr "Ix"
-
-#: ../data/ui/help-overlay.ui.h:7
-msgctxt "shortcut window"
-msgid "Map View"
-msgstr "Visualització de mapa"
-
-#: ../data/ui/help-overlay.ui.h:8
-msgctxt "shortcut window"
-msgid "Zoom in"
-msgstr "Amplia"
-
-#: ../data/ui/help-overlay.ui.h:9
-msgctxt "shortcut window"
-msgid "Zoom out"
-msgstr "Redueix"
-
-#: ../data/ui/help-overlay.ui.h:10
-msgctxt "shortcut window"
-msgid "Toggle scale"
-msgstr "Commuta l'escala"
-
-#: ../data/ui/help-overlay.ui.h:11
-msgctxt "shortcut window"
-msgid "Go to current location"
-msgstr "Vés a la ubicació actual"
-
-#: ../data/ui/help-overlay.ui.h:12
-msgctxt "shortcut window"
-msgid "Switch to street view"
-msgstr "Canvia a la vista de carrer"
-
-#: ../data/ui/help-overlay.ui.h:13
-msgctxt "shortcut window"
-msgid "Switch to aerial view"
-msgstr "Canvia a la vista aèria"
-
-#: ../data/ui/help-overlay.ui.h:14
-msgctxt "shortcut window"
-msgid "Open shape layer"
-msgstr "Obri la capa de forma"
-
-#: ../data/ui/layers-popover.ui.h:1
-msgid "Load Map Layer"
-msgstr "Carrega la capa mapa"
-
-#: ../data/ui/location-service-notification.ui.h:1
-msgid "Turn on location services to find your location"
-msgstr "Activeu els serveis d'ubicació per trobar-ne la vostra"
-
-#: ../data/ui/location-service-notification.ui.h:2
-msgid "Location Settings"
-msgstr "Paràmetres de la ubicació"
+#. Translators: This referres to the action of "starring" places
+#: data/ui/favorites-popover.blp:12
+msgid "Star places to get them listed here"
+msgstr "Destaqueu els llocs per aconseguir que apareguen ací"
 
 #. Translators: This is a tooltip
-#: ../data/ui/main-window.ui.h:3
-msgid "Go to current location"
-msgstr "Vés a la ubicació actual"
+#: data/ui/headerbar-left.blp:11
+msgid "Route Planner"
+msgstr "Planificador de rutes"
 
 #. Translators: This is a tooltip
-#: ../data/ui/main-window.ui.h:5
-msgid "Choose map type"
-msgstr "Trieu el tipus de mapa"
+#: data/ui/headerbar-right.blp:10
+msgid "Layers"
+msgstr "Capes"
 
 #. Translators: This is a tooltip
-#: ../data/ui/main-window.ui.h:7
-msgid "Toggle route planner"
-msgstr "Commuta el planificador de rutes"
+#: data/ui/headerbar-right.blp:18
+msgid "Starred Places"
+msgstr "Llocs destacats"
+
+#. Translators: This string uses ellipsis character
+#: data/ui/layers-popover.blp:11
+msgid "Open Shape Layer…"
+msgstr "Obri la capa de forma…"
+
+#: data/ui/main-window.blp:8
+msgid "_Set up OpenStreetMap Account…"
+msgstr "_Configura el compte d'OpenStreetMap…"
+
+#: data/ui/main-window.blp:13
+msgid "_Export as Image…"
+msgstr "_Exporta com a imatge…"
+
+#: data/ui/main-window.blp:19
+msgid "Preferences"
+msgstr "Preferències"
+
+#: data/ui/main-window.blp:24
+msgid "_Keyboard Shortcuts"
+msgstr "Dreceres de _teclat"
+
+#: data/ui/main-window.blp:30
+msgid "_About Maps"
+msgstr "_Quant al Mapes"
+
+#: data/ui/main-window.blp:100
+msgid "Main Menu"
+msgstr "Menú principal"
 
 #. Translators: This is a tooltip
-#: ../data/ui/main-window.ui.h:9
-msgid "Toggle favorites"
-msgstr "Commuta els favorits"
+#: data/ui/main-window.blp:144 src/mainWindow.js:643
+msgid "View Place Information"
+msgstr "Mostra la informació del lloc"
 
 #. Translators: This is a tooltip
-#: ../data/ui/main-window.ui.h:11
+#: data/ui/main-window.blp:153
 msgid "Print Route"
 msgstr "Imprimeix ruta"
 
-#: ../data/ui/main-window.ui.h:12
-msgid "Maps is offline!"
-msgstr "El Mapes està fora de línia!"
-
-#: ../data/ui/main-window.ui.h:13
-msgid ""
-"Maps need an active internet connection to function properly, but one can’t "
-"be found."
-msgstr ""
-"El Mapes necessita una connexió activa a Internet per funcionar "
-"correctament, però no se n'ha trobat cap."
-
-#: ../data/ui/main-window.ui.h:14
-msgid "Check your connection and proxy settings."
-msgstr "Comproveu la connexió i els paràmetres del servidor intermediari."
-
 #. Translators: This is a tooltip
-#: ../data/ui/map-bubble.ui.h:2
-msgid "Add to new route"
-msgstr "Afig a la ruta nova"
+#: data/ui/main-window.blp:163
+msgid "Close Sidebar"
+msgstr "Tanca la barra lateral"
 
-#. Translators: This is a tooltip
-#: ../data/ui/map-bubble.ui.h:4
-msgid "Open with another application"
-msgstr "Obri amb una altra aplicació"
-
-#. Translators: This is a tooltip
-#: ../data/ui/map-bubble.ui.h:6
-msgid "Mark as favorite"
-msgstr "Marca com a favorit"
-
-#. Translators: This is a tooltip
-#: ../data/ui/map-bubble.ui.h:10
-msgid "Check in here"
-msgstr "Registreu-vos ací"
-
-#: ../data/ui/osm-account-dialog.ui.h:1
+#: data/ui/osm-account-dialog.blp:5
 msgid "OpenStreetMap Account"
 msgstr "Compte OpenStreetMap"
 
-#: ../data/ui/osm-account-dialog.ui.h:2
-msgid "<span weight=\"bold\" size=\"x-large\">Sign in to edit maps</span>"
-msgstr ""
-"<span weight=\"bold\" size=\"x-large\">Inicieu la sessió per editar mapes</"
-"span>"
+#: data/ui/osm-account-dialog.blp:22
+msgid "Sign In To Edit Maps"
+msgstr "Inicia la sessió per a editar mapes"
 
-#: ../data/ui/osm-account-dialog.ui.h:3
+#: data/ui/osm-account-dialog.blp:23
+msgid "Help to improve the map, using an OpenStreetMap account."
+msgstr "Ajudeu a millorar el mapa, utilitzant un compte d'OpenStreetMap."
+
+#: data/ui/osm-account-dialog.blp:26
+msgid "_Sign In"
+msgstr "_Inicieu la sessió"
+
+#: data/ui/osm-account-dialog.blp:43
+msgid "Verification"
+msgstr "Verificació"
+
+#: data/ui/osm-account-dialog.blp:44
 msgid ""
-"Help to improve the map, using an\n"
-"OpenStreetMap account."
+"Copy the verification code shown when authorizing access in the browser."
 msgstr ""
-"Ajudeu a millorar el mapa\n"
-"utilitzant un compte d'OpenStreetMap."
+"Copieu el codi de verificació que es mostra en autoritzar l'accés al "
+"navegador."
 
-#: ../data/ui/osm-account-dialog.ui.h:5
-msgid "Email"
-msgstr "Correu electrònic"
+#: data/ui/osm-account-dialog.blp:51
+msgid "Verification Code"
+msgstr "Codi de verificació"
 
-#: ../data/ui/osm-account-dialog.ui.h:6
-msgid "Password"
-msgstr "Contrasenya"
+#: data/ui/osm-account-dialog.blp:55
+msgid "_Verify"
+msgstr "_Verifica"
 
-#: ../data/ui/osm-account-dialog.ui.h:7
-msgid "Sign In"
-msgstr "Inicieu la sessió"
+#: data/ui/osm-account-dialog.blp:81
+msgid "Signed In"
+msgstr "Sessió iniciada"
 
-#: ../data/ui/osm-account-dialog.ui.h:8
-msgid "Don’t have an account?"
-msgstr "No teniu un compte?"
-
-#. The label should contain the link to the OSM reset password page with a translated title
-#: ../data/ui/osm-account-dialog.ui.h:10
-msgid ""
-"Sorry, that didn’t work. Please try again, or visit\n"
-"<a href=\"https://www.openstreetmap.org/user/forgot-password"
-"\">OpenStreetMap</a> to reset your password."
-msgstr ""
-"S'ha produït algun error. Torneu-ho a provar, o visiteu\n"
-"<a href=\"https://www.openstreetmap.org/user/forgot-password"
-"\">OpenStreetMap</a> per restablir la contrasenya."
-
-#: ../data/ui/osm-account-dialog.ui.h:12
-msgid "The verification code didn’t match, please try again."
-msgstr "El codi de verificació no funciona, torneu-ho a provar."
-
-#: ../data/ui/osm-account-dialog.ui.h:13
-msgid "Enter verification code shown above"
-msgstr "Introduïu el codi de verificació mostrat damunt."
-
-#: ../data/ui/osm-account-dialog.ui.h:14
-msgid "Verify"
-msgstr "Verifica"
-
-#: ../data/ui/osm-account-dialog.ui.h:15
-msgid "<span weight=\"bold\" size=\"x-large\">Signed In</span>"
-msgstr "<span weight=\"bold\" size=\"x-large\">Sessió iniciada</span>"
-
-#: ../data/ui/osm-account-dialog.ui.h:16
+#: data/ui/osm-account-dialog.blp:82
 msgid "Your OpenStreetMap account is active."
 msgstr "El vostre compte OpenStreetMap està actiu."
 
-#: ../data/ui/osm-account-dialog.ui.h:17
-msgid "Sign Out"
-msgstr "Ix de la sessió"
+#: data/ui/osm-account-dialog.blp:96
+msgid "_Sign Out"
+msgstr "I_x de la sessió"
 
-#: ../data/ui/osm-edit-address.ui.h:1
-msgid "Street"
-msgstr "Carrer"
+#: data/ui/osm-discard-dialog.blp:5
+msgid "Discard Changes?"
+msgstr "Voleu descartar els canvis?"
 
-#: ../data/ui/osm-edit-address.ui.h:2
-msgid "House number"
-msgstr "Número de carrer"
+#: data/ui/osm-discard-dialog.blp:6
+msgid "Your current changes to the map will be lost"
+msgstr "Es perdran els canvis actuals del mapa"
 
-#: ../data/ui/osm-edit-address.ui.h:3
-msgid "Postal code"
-msgstr "Codi postal"
+#: data/ui/osm-discard-dialog.blp:12
+msgid "_Discard"
+msgstr "_Descarta"
 
-#. This is the place name as it would be written in a postal address (typically coming after the postal code)
-#: ../data/ui/osm-edit-address.ui.h:5
-msgid "City"
-msgstr "Ciutat"
+#: data/ui/osm-edit-dialog.blp:5
+msgctxt "dialog title"
+msgid "Edit Location"
+msgstr "Edita la ubicació"
 
-#: ../data/ui/osm-edit-dialog.ui.h:1
-msgid "Type"
-msgstr "Tipus"
+#: data/ui/osm-edit-dialog.blp:19
+msgid "Loading…"
+msgstr "S'està carregant…"
 
-#: ../data/ui/osm-edit-dialog.ui.h:2
+#: data/ui/osm-edit-dialog.blp:26 data/ui/osm-edit-dialog.blp:37
+msgid "Edit Location"
+msgstr "Edita ubicació"
+
+#: data/ui/osm-edit-dialog.blp:38
+msgid "Edit an existing location in OpenStreetMap"
+msgstr "Editeu una ubicació existent a l'OpenStreetMap"
+
+#: data/ui/osm-edit-dialog.blp:50 src/mapView.js:722 src/motis.js:489
+msgid "Continue"
+msgstr "Continua"
+
+#: data/ui/osm-edit-dialog.blp:63
+msgid "Location Type"
+msgstr "Tipus d'ubicació"
+
+#. Translators: This refers to searching for point-of-interest types. Search is a verb.
+#: data/ui/osm-edit-dialog.blp:172
+msgid "Search types"
+msgstr "Cerqueu tipus"
+
+#: data/ui/osm-edit-dialog.blp:184
+msgid "Recently Used Types"
+msgstr "Tipus utilitzats recentment"
+
+#: data/ui/osm-edit-dialog.blp:195
+msgid "Edit Map"
+msgstr "Edita el mapa"
+
+#: data/ui/osm-edit-dialog.blp:209
+msgid "Almost There!"
+msgstr "Ja quasi heu acabat!"
+
+#: data/ui/osm-edit-dialog.blp:211
+msgid ""
+"Describe your map changes. They will be visible on all maps that use "
+"OpenStreetMap data."
+msgstr ""
+"Descriviu els canvis del mapa. Els canvis seran visibles en tots els mapes "
+"que utilitzen dades de l'OpenStreetMap."
+
+#: data/ui/osm-edit-dialog.blp:248
+msgid "Submit"
+msgstr "Envia"
+
+#: data/ui/osm-edit-dialog.blp:265 src/osmEditDialog.js:238
+#: src/osmEditDialog.js:560 src/osmEditDialog.js:953 src/translations.js:297
 msgid "None"
 msgstr "Cap"
 
-#: ../data/ui/osm-edit-dialog.ui.h:3
-msgid "Add Field"
-msgstr "Afig un camp"
+#: data/ui/place-popover.blp:29 src/searchBar.js:69
+msgid "Explore Nearby Places"
+msgstr "Explorar els llocs propers"
 
-#: ../data/ui/osm-edit-dialog.ui.h:4
-msgid "Comment"
-msgstr "Comentari"
-
-#: ../data/ui/osm-edit-dialog.ui.h:5
-msgid ""
-"Map changes will be visible on all maps that use\n"
-"OpenStreetMap data."
-msgstr ""
-"Els canvis del mapa seran visibles en tots els\n"
-"mapes que utilitzen dades de l'OpenStreetMap."
-
-#: ../data/ui/osm-edit-dialog.ui.h:7
-msgid "Recently Used"
-msgstr "Utilitzats recentment"
-
-#: ../data/ui/osm-edit-dialog.ui.h:8
-msgctxt "dialog title"
-msgid "Edit on OpenStreetMap"
-msgstr "Editeu a l'OpenStreetMap"
-
-#: ../data/ui/osm-edit-dialog.ui.h:9
-msgid "Cancel"
-msgstr "Cancel·la"
-
-#: ../data/ui/osm-edit-dialog.ui.h:10 ../src/osmEditDialog.js:516
-msgid "Next"
-msgstr "Següent"
-
-#. Translators: This is a tooltip
-#: ../data/ui/place-bubble.ui.h:2
-msgid "Edit on OpenStreetMap"
-msgstr "Editeu a l'OpenStreetMap"
-
-#. Translators: This is a tooltip
-#: ../data/ui/place-bubble.ui.h:4
-msgid "Show more information"
-msgstr "Mostra més informació"
-
-#: ../data/ui/place-popover.ui.h:1
-msgid "Press enter to search"
-msgstr "Premeu retorn per buscar"
-
-#: ../data/ui/place-popover.ui.h:2
+#: data/ui/place-popover.blp:94 src/application.js:286
 msgid "No results found"
 msgstr "No s'ha trobat cap resultat"
 
-#. Translators: This is a tooltip
-#: ../data/ui/route-entry.ui.h:2
-msgid "Drag to change order of the route"
-msgstr "Arrossegueu per canviar l'orde de la ruta"
-
-#: ../data/ui/send-to-dialog.ui.h:1
-msgid "Open location"
-msgstr "Obri la ubicació"
-
-#: ../data/ui/send-to-dialog.ui.h:3 ../data/ui/shape-layer-file-chooser.ui.h:2
-msgid "_Open"
-msgstr "_Obri"
-
-#: ../data/ui/shape-layer-file-chooser.ui.h:1
-msgid "Open Layer"
-msgstr "Obri la capa"
+#: data/ui/place-popover.blp:106 src/application.js:264
+msgid "An error has occurred"
+msgstr "S'ha produït un error"
 
 #. Translators: This is a tooltip
-#: ../data/ui/shape-layer-row.ui.h:2
-msgid "Toggle visible"
-msgstr "Commuta els visibles"
+#: data/ui/route-entry.blp:12
+msgid "Change Route Order"
+msgstr "Canvia l'ordre de la ruta"
 
-#: ../data/ui/sidebar.ui.h:1
+#. Translators: This is the tooltip text for the button selecting the walking (pedestrian) routing mode
+#: data/ui/route-view.blp:15
+msgid "Walking"
+msgstr "A peu"
+
+#. Translators: This is the tooltip text for the button selecting the cycling routing mode
+#: data/ui/route-view.blp:22
+msgid "Cycling"
+msgstr "En bicicleta"
+
+#. Translators: This is the tooltip text for the button selecting the driving (car) routing mode
+#: data/ui/route-view.blp:29
+msgid "Driving"
+msgstr "Conducció"
+
+#. Translators: This is the tooltip text for the button selecting the public transit routing mode
+#: data/ui/route-view.blp:36
+msgid "Public Transit"
+msgstr "Transport públic"
+
+#: data/ui/route-view.blp:154
 msgid "Route search by GraphHopper"
 msgstr "Itinerari proporcionat per GraphHopper"
 
-#: ../data/ui/sidebar.ui.h:2
-msgid "Route search by OpenTripPlanner"
-msgstr "Itinerari proporcionat per OpenTripPlanner"
+#: data/ui/route-view.blp:172
+msgid "Itineraries provided by Transitous"
+msgstr "Itineraris proporcionats per Transitous"
 
-#: ../data/ui/sidebar.ui.h:3
+#: data/ui/route-view.blp:190
+msgid "More Information"
+msgstr "Més informació"
+
+#: data/ui/route-view.blp:221
 msgid ""
-"Routing itineraries for public transit is provided by GNOME\n"
-"using timetable data obtained from transit companies or agencies.\n"
-"The companies and agencies can not be held responsible for the results "
-"shown.\n"
+"Routing itineraries for public transit is provided by third-party\n"
+"services.\n"
 "GNOME can not guarantee correctness of the itineraries and schedules shown.\n"
+"Note that some providers might not include all available modes of "
+"transportation,\n"
+"e.g. a national provider might not include airlines, and a local provider "
+"could\n"
+"miss regional trains.\n"
 "Names and brands shown are to be considered as registered trademarks when "
 "applicable."
 msgstr ""
@@ -622,246 +548,456 @@ msgstr ""
 "utilitzant dades d'horaris obtingudes d'empreses o agències de trànsit.\n"
 "Les empreses i agències no es fan responsables dels resultats mostrats.\n"
 "El GNOME no pot garantir la correctesa dels itineraris i horaris mostrats.\n"
-"Els noms i les marques que es mostren s'han de considerar propietat dels "
+"Els noms i les marques que es mostren s'han de considerar propietat dels\n"
 "seus respectius propietaris, quan es puga aplicar."
 
-#: ../data/ui/social-place-more-results-row.ui.h:1
-msgid "Show more results"
-msgstr "Mostra més resultats"
+#: data/ui/route-view.blp:239
+msgid "Back"
+msgstr "Arrere"
+
+#: data/ui/send-to-dialog.blp:5
+msgid "Open Location"
+msgstr "Obri ubicació"
+
+#: data/ui/send-to-dialog.blp:62
+msgid "C_opy"
+msgstr "C_opia"
+
+#: data/ui/send-to-dialog.blp:68
+msgid "_Send To…"
+msgstr "_Envia a…"
 
 #. Translators: This is a tooltip
-#: ../data/ui/transit-leg-row.ui.h:2
-msgid "Hide intermediate stops and information"
-msgstr "Oculta les parades intermèdies i informació"
+#: data/ui/shape-layer-row.blp:33
+msgid "Toggle visible"
+msgstr "Commuta els visibles"
 
 #. Translators: This is a tooltip
-#: ../data/ui/transit-leg-row.ui.h:4
-msgid "Show intermediate stops and information"
-msgstr "Mostra les parades intermèdies i informació"
+#: data/ui/shape-layer-row.blp:46
+msgid "Remove Shape Layer"
+msgstr "Elimina la capa de forma"
 
-#. Indicates searching for the next available itineraries
-#: ../data/ui/transit-options-panel.ui.h:2
+#: data/ui/shortcuts-dialog.blp:6
+msgctxt "shortcut window"
+msgid "General"
+msgstr "General"
+
+#: data/ui/shortcuts-dialog.blp:9
+msgctxt "shortcut window"
+msgid "Show Preferences"
+msgstr "Mostra les preferències"
+
+#: data/ui/shortcuts-dialog.blp:14
+msgctxt "shortcut window"
+msgid "Show Shortcuts"
+msgstr "Mostra dreceres"
+
+#: data/ui/shortcuts-dialog.blp:19
+msgctxt "shortcut window"
+msgid "Search"
+msgstr "Busca"
+
+#: data/ui/shortcuts-dialog.blp:24
+msgctxt "shortcut window"
+msgid "Explore points-of-interest"
+msgstr "Explora els punts d'interés"
+
+#: data/ui/shortcuts-dialog.blp:29
+msgctxt "shortcut window"
+msgid "Show last search results"
+msgstr "Mostra els resultats de la darrera cerca"
+
+#: data/ui/shortcuts-dialog.blp:34
+msgctxt "shortcut window"
+msgid "Show route planner"
+msgstr "Mostra el planificador de rutes"
+
+#: data/ui/shortcuts-dialog.blp:39
+msgctxt "shortcut window"
+msgid "Print route"
+msgstr "Imprimeix ruta"
+
+# N.T.: Nom de la tecla de sortida
+#: data/ui/shortcuts-dialog.blp:44
+msgctxt "shortcut window"
+msgid "Quit"
+msgstr "Ix"
+
+#: data/ui/shortcuts-dialog.blp:49
+msgctxt "shortcut window"
+msgid "Open main menu"
+msgstr "Obri el menú principal"
+
+#: data/ui/shortcuts-dialog.blp:55
+msgctxt "shortcut window"
+msgid "Map View"
+msgstr "Visualització de mapa"
+
+#: data/ui/shortcuts-dialog.blp:58
+msgctxt "shortcut window"
+msgid "Zoom in"
+msgstr "Amplia"
+
+#: data/ui/shortcuts-dialog.blp:63
+msgctxt "shortcut window"
+msgid "Zoom out"
+msgstr "Redueix"
+
+#: data/ui/shortcuts-dialog.blp:68
+msgctxt "shortcut window"
+msgid "Rotate clockwise"
+msgstr "Gira en sentit horari"
+
+#: data/ui/shortcuts-dialog.blp:73
+msgctxt "shortcut window"
+msgid "Rotate counter-clockwise"
+msgstr "Gira en sentit antihorari"
+
+#: data/ui/shortcuts-dialog.blp:78
+msgctxt "shortcut window"
+msgid "Reset rotation"
+msgstr "Restableix la rotació"
+
+#: data/ui/shortcuts-dialog.blp:83
+msgctxt "shortcut window"
+msgid "Toggle scale"
+msgstr "Commuta l'escala"
+
+#: data/ui/shortcuts-dialog.blp:88
+msgctxt "shortcut window"
+msgid "Go to current location"
+msgstr "Vés a la ubicació actual"
+
+#: data/ui/shortcuts-dialog.blp:93
+msgctxt "shortcut window"
+msgid "Open shape layer"
+msgstr "Obri la capa de forma"
+
+#: data/ui/shortcuts-dialog.blp:98
+msgctxt "shortcut window"
+msgid "Toggle location marker"
+msgstr "Commuta el marcador d'ubicació"
+
+#: data/ui/transit-juncture-row.blp:127 src/transitJunctureRow.js:78
+msgid "Show information"
+msgstr "Mostra informació"
+
+#. Translators: Indicates searching for the next available itineraries
+#: data/ui/transit-options-panel.blp:18
 msgid "Leave Now"
 msgstr "Eixiu ara"
 
-#. Indicates searching for itineraries leaving at the specified time at the earliest
-#: ../data/ui/transit-options-panel.ui.h:4
+#. Translators: Indicates searching for itineraries leaving at the specified time at the earliest
+#: data/ui/transit-options-panel.blp:20
 msgid "Leave By"
 msgstr "Eixiu a"
 
-#. Indicates searching for itineraries arriving no later than the specified time
-#: ../data/ui/transit-options-panel.ui.h:6
+#. Translators: Indicates searching for itineraries arriving no later than the specified time
+#: data/ui/transit-options-panel.blp:22
 msgid "Arrive By"
 msgstr "Arribeu a"
 
-#. Header indicating selected modes of transit
-#: ../data/ui/transit-options-panel.ui.h:8
+#: data/ui/transit-options-panel.blp:61
+msgid "View More"
+msgstr "Mostra'n més"
+
+#: data/ui/transit-options-panel.blp:123
+msgid "AM"
+msgstr "a. m."
+
+#: data/ui/transit-options-panel.blp:128
+msgid "PM"
+msgstr "p. m."
+
+#. Translators: Header indicating selected modes of transit
+#: data/ui/transit-options-panel.blp:149
 msgid "Show"
 msgstr "Mostra"
 
-#: ../data/ui/transit-options-panel.ui.h:9
-msgid "Buses"
-msgstr "Busos"
+#: data/ui/transit-options-panel.blp:159
+msgid "_Buses"
+msgstr "_Busos"
 
-#: ../data/ui/transit-options-panel.ui.h:10
-msgid "Trams"
-msgstr "Trams"
+#: data/ui/transit-options-panel.blp:165
+msgid "_Trams"
+msgstr "_Tramvies"
 
-#: ../data/ui/transit-options-panel.ui.h:11
-msgid "Trains"
-msgstr "Trens"
+#: data/ui/transit-options-panel.blp:171
+msgid "T_rains"
+msgstr "T_rens"
 
-#: ../data/ui/transit-options-panel.ui.h:12
-msgid "Subway"
-msgstr "Metro"
+#: data/ui/transit-options-panel.blp:177
+msgid "_Subway"
+msgstr "_Metro"
 
-#: ../data/ui/transit-options-panel.ui.h:13
-msgid "Ferries"
-msgstr "Transbordadors"
+#: data/ui/transit-options-panel.blp:183
+msgid "_Ferries"
+msgstr "_Transbordadors"
 
-#: ../data/ui/user-location-bubble.ui.h:1 ../src/geoclue.js:120
-msgid "Current location"
+#: data/ui/transit-options-panel.blp:189
+msgid "_Airplanes"
+msgstr "_Avions"
+
+#. Translators: This is a tooltip
+#: data/ui/place-buttons.blp:13
+msgid "Add to new route"
+msgstr "Afig a la ruta nova"
+
+#. Translators: This is the button to find a route to a place
+#: data/ui/place-buttons.blp:18
+msgid "_Directions"
+msgstr "In_dicacions"
+
+#. Translators: This is a tooltip
+#: data/ui/place-buttons.blp:33
+msgid "Share Location"
+msgstr "Comparteix la ubicació"
+
+#. Translators: This is a tooltip
+#: data/ui/place-buttons.blp:47
+msgid "Mark as Favorite"
+msgstr "Marca com a preferit"
+
+#. Translators: This is a tooltip
+#: data/ui/place-buttons.blp:61
+msgid "Edit on OpenStreetMap"
+msgstr "Editeu a l'OpenStreetMap"
+
+#. Translators: This is a tooltip
+#: data/ui/place-view.blp:51
+msgid "Share location"
+msgstr "Comparteix la ubicació"
+
+#: data/ui/place-view.blp:147
+msgid "Departures"
+msgstr "Eixides"
+
+#: data/ui/place-view.blp:151
+msgid "Arrivals"
+msgstr "Arribades"
+
+#: data/ui/place-view.blp:155
+msgid "Information"
+msgstr "Informació"
+
+#: data/ui/poi-category-goback-row.blp:23
+msgid "Back to Main Categories"
+msgstr "Torna a les categories principals"
+
+#: data/ui/preferences.blp:12 src/osmEditDialog.js:110
+msgid "General"
+msgstr "General"
+
+#: data/ui/preferences.blp:15
+msgid "Map View"
+msgstr "Vista de mapa"
+
+#: data/ui/preferences.blp:18
+msgid "Show Scale"
+msgstr "Mostra l'escala"
+
+#: data/ui/preferences.blp:23
+msgid "Show Location Marker"
+msgstr "Mostra el marcador d'ubicació"
+
+#: data/ui/preferences.blp:29
+msgid "Measurements"
+msgstr "Mesures"
+
+#: data/ui/preferences.blp:32
+msgid "Measurement system"
+msgstr "Sistema de mesura"
+
+#. Translators: This is a menu item for showing measurements in units corresponding to the system locale
+#: data/ui/preferences.blp:37
+msgid "System Default"
+msgstr "Valor per defecte del sistema"
+
+#. Translators: This a menu item for showing measurements in metric units
+#: data/ui/preferences.blp:39
+msgid "Metric"
+msgstr "Mètrica"
+
+#. Translators: This is a menu item for showing measurements in imperial units
+#: data/ui/preferences.blp:41
+msgid "Imperial"
+msgstr "Imperial"
+
+#: data/ui/preferences-download-new.blp:6
+msgid "Select Download Area"
+msgstr "Selecciona l'àrea de baixada"
+
+#: data/ui/preferences-download-new.blp:18
+msgid "Download"
+msgstr "Baixa"
+
+#. Translators: This is a tooltip
+#: data/ui/preferences-download-new.blp:64
+#: data/ui/zoom-and-rotate-controls.blp:56 src/mapView.js:1326
+msgid "Zoom In"
+msgstr "Amplia"
+
+#. Translators: This is a tooltip
+#: data/ui/preferences-download-new.blp:74
+#: data/ui/zoom-and-rotate-controls.blp:44
+msgid "Zoom Out"
+msgstr "Allunya"
+
+#: data/ui/preferences-download-new.blp:108
+msgid "Area is too large"
+msgstr "L'àrea és massa gran"
+
+#: data/ui/preferences-download-row.blp:13
+msgid "Delete Download"
+msgstr "Suprimeix la baixada"
+
+#: data/ui/preferences-download-row.blp:17 src/osmEditDialog.js:113
+msgid "Name"
+msgstr "Nom"
+
+#: data/ui/preferences-downloads.blp:6
+msgid "Downloads"
+msgstr "Baixades"
+
+#: data/ui/preferences-downloads.blp:8
+msgid ""
+"Download maps for offline use.\n"
+"\n"
+"Downloaded areas can be viewed when no internet connection is available. Not "
+"all features are available offline."
+msgstr ""
+"Baixa els mapes per a ús fora de línia.\n"
+"\n"
+"Les àrees descarregades es poden veure quan no hi ha connexió a Internet "
+"disponible. No totes les funcions estan disponibles fora de línia."
+
+#: data/ui/preferences-downloads.blp:13
+msgid "Resume"
+msgstr "Reprén"
+
+#: data/ui/preferences-downloads.blp:29
+msgid "Downloaded Areas"
+msgstr "Àrees descarregades"
+
+#: data/ui/preferences-downloads.blp:48
+msgid "Add"
+msgstr "Afig"
+
+#: data/ui/preferences-downloads.blp:63
+msgid "No Downloads"
+msgstr "No hi ha descàrregues"
+
+#. Translators: This is a tooltip
+#: data/ui/zoom-and-rotate-controls.blp:19
+msgid "Reset Rotation"
+msgstr "Restableix la rotació"
+
+#. Translators: This is a tooltip
+#: data/ui/zoom-and-rotate-controls.blp:32 src/geoclue.js:106
+msgid "Current Location"
 msgstr "Ubicació actual"
 
-#. To translators: %s can be "Unknown", "Exact" or "%f km²"
-#: ../data/ui/user-location-bubble.ui.h:4
-#, no-c-format
-msgid "Accuracy: %s"
-msgstr "Precisió: %s"
-
-#: ../data/ui/zoom-in-notification.ui.h:1
-msgid "Zoom in to add location!"
-msgstr "Amplia per afegir ubicació!"
-
-#: ../data/ui/zoom-in-notification.ui.h:2
-msgid "OK"
-msgstr "D'acord"
-
-#: ../lib/maps-file-tile-source.c:303 ../lib/maps-file-tile-source.c:379
-#: ../lib/maps-file-tile-source.c:459
-msgid "Failed to find tile structure in directory"
-msgstr ""
-"S'ha produït una errada en trobar l'estructura de caselles al directori"
-
-#: ../lib/maps-osm.c:56
+#: lib/maps-osm.c:56
 msgid "Failed to parse XML document"
 msgstr "S'ha produït un error en analitzar el document XML"
 
-#: ../lib/maps-osm.c:252 ../lib/maps-osm.c:405
+#: lib/maps-osm.c:250 lib/maps-osm.c:403
 msgid "Missing required attributes"
 msgstr "S'han perdut els atributs requerits"
 
-#: ../lib/maps-osm.c:453
+#: lib/maps-osm.c:451
 msgid "Could not find OSM element"
 msgstr "No s'ha trobat l'element OSM"
 
-#: ../src/application.js:102
-msgid "A path to a local tiles directory structure"
-msgstr "Un camí a l'estructura de caselles locals del directori"
+#: src/application.js:74
+msgid "Show the version of the program"
+msgstr "Mostra la versió del programa"
 
-#: ../src/checkInDialog.js:175
-msgid "Select an account"
-msgstr "Seleccioneu un compte"
+#: src/application.js:80
+msgid "Search for places"
+msgstr "Cerqueu llocs"
 
-#: ../src/checkInDialog.js:180 ../src/checkInDialog.js:252
-msgid "Loading"
-msgstr "S'està carregant"
+#: src/application.js:91 src/application.js:92
+msgid "[FILE…|URI]"
+msgstr "[FITXER…|URI]"
 
-#: ../src/checkInDialog.js:204
-msgid "Select a place"
-msgstr "Seleccioneu un lloc"
+#: src/application.js:293
+#, javascript-format
+msgid "Invalid maps: URI: %s"
+msgstr "Mapes invàlids: URI: %s"
 
-#: ../src/checkInDialog.js:209
-msgid ""
-"Maps cannot find the place to check in to with Facebook. Please select one "
-"from this list."
-msgstr ""
-"El Mapes no poden trobar el lloc on registrar-vos amb Facebook. Seleccioneu-"
-"ne un de la llista."
-
-#: ../src/checkInDialog.js:211
-msgid ""
-"Maps cannot find the place to check in to with Foursquare. Please select one "
-"from this list."
-msgstr ""
-"Els Mapes no poden trobar el lloc per registrar-vos amb Foursquare. "
-"Seleccioneu-ne un de la llista."
-
-#. Translators: %s is the name of the place to check in.
+#. Translators: This is a format string for a PNG filename for an
+#. * exported image with coordinates. The .png extension should be kept
+#. * intact in the translated string.
 #.
-#: ../src/checkInDialog.js:226
+#: src/exportViewDialog.js:70
 #, javascript-format
-msgid "Check in to %s"
-msgstr "Registreu-vos a %s"
+msgid "Maps at %f, %f.png"
+msgstr "Mapa a %f, %f.png"
 
-#. Translators: %s is the name of the place to check in.
-#.
-#: ../src/checkInDialog.js:236
-#, javascript-format
-msgid "Write an optional message to check in to %s."
-msgstr "Escriviu un missatge opcional per inscriure-vos a %s."
+#: src/exportViewDialog.js:81
+msgid "PNG"
+msgstr "PNG"
 
-#: ../src/checkInDialog.js:288 ../src/checkIn.js:165
-#: ../src/osmEditDialog.js:553
-msgid "An error has occurred"
-msgstr "S'ha produït un error"
-
-#. Translators: %s is the place name that user wanted to check-in
-#: ../src/checkIn.js:147
-#, javascript-format
-msgid "Cannot find “%s” in the social service"
-msgstr "No es pot trobar «%s» al servei social"
-
-#: ../src/checkIn.js:149
-msgid "Cannot find a suitable place to check-in in this location"
-msgstr "No es pot trobar un lloc adequat per registrar-vos en esta ubicació"
-
-#: ../src/checkIn.js:153
-msgid ""
-"Credentials have expired, please open Online Accounts to sign in and enable "
-"this account"
-msgstr ""
-"Han caducat les credencials. Obriu els comptes en línia per registrar-vos-hi "
-"i habilitar el compte"
-
-#: ../src/contextMenu.js:99
-msgid "Route from here"
-msgstr "Comenceu la ruta des d'ací"
-
-#: ../src/contextMenu.js:101
-msgid "Add destination"
-msgstr "Afegiu una destinació"
-
-#: ../src/contextMenu.js:103
-msgid "Route to here"
-msgstr "Continueu la ruta fins ací"
-
-#: ../src/contextMenu.js:132
-msgid "Nothing found here!"
-msgstr "No s'ha trobat res ací."
-
-#: ../src/contextMenu.js:189
-msgid ""
-"Location was added to the map, note that it may take a while before it shows "
-"on the map and in search results."
-msgstr ""
-"La ubicació ha estat afegida al mapa, fixeu-vos que pot tardar una mica "
-"abans de mostrar al mapa els resultats de la busca."
-
-#: ../src/exportViewDialog.js:156
-msgid "Filesystem is read only"
-msgstr "El sistema de fitxers és de només lectura"
-
-#: ../src/exportViewDialog.js:158
-msgid "You do not have permission to save there"
-msgstr "No teniu permís per anomenar i guardar allí"
-
-#: ../src/exportViewDialog.js:160
-msgid "The directory does not exist"
-msgstr "El directori no existeix"
-
-#: ../src/exportViewDialog.js:162
-msgid "No filename specified"
-msgstr "No hi ha cap nom de fitxer especificat"
-
-#: ../src/exportViewDialog.js:170
+#: src/exportViewDialog.js:132
 msgid "Unable to export view"
 msgstr "No està habilitada l'exportació de la vista"
 
-#: ../src/geoJSONSource.js:98
+#. Translators: a place has been unstarred and %s is its name
+#: src/favoriteListRow.js:43
+#, javascript-format
+msgid "“%s” unstarred"
+msgstr "«%s» desmarcats com a destacat"
+
+#: src/favoriteListRow.js:46
+msgid "_Undo"
+msgstr "_Desfés"
+
+#: src/geoJSONSource.js:74
 msgid "invalid coordinate"
 msgstr "coordenades invàlides"
 
-#: ../src/geoJSONSource.js:149 ../src/geoJSONSource.js:189
-#: ../src/geoJSONSource.js:204
+#: src/geoJSONSource.js:127 src/geoJSONSource.js:167 src/geoJSONSource.js:182
 msgid "parse error"
 msgstr "error d'anàlisi"
 
-#: ../src/geoJSONSource.js:183
+#: src/geoJSONSource.js:161
 msgid "unknown geometry"
 msgstr "geometria desconeguda"
 
-#: ../src/graphHopper.js:93 ../src/openTripPlanner.js:665
+#: src/graphHopper.js:116 src/transit/plan.js:106
 msgid "Route request failed."
 msgstr "Ha fallat la sol·licitud de buscar la ruta."
 
-#: ../src/graphHopper.js:101 ../src/openTripPlanner.js:628
+#: src/graphHopper.js:123 src/transit/plan.js:102
 msgid "No route found."
 msgstr "No s'ha trobat cap ruta."
 
-#: ../src/graphHopper.js:193
+#: src/graphHopper.js:210
 msgid "Start!"
 msgstr "Comença"
 
-#: ../src/mainWindow.js:59
-msgid "All Layer Files"
-msgstr "Tots els fitxers de capa"
-
-#: ../src/mainWindow.js:431
+#: src/mainWindow.js:545
 msgid "Failed to connect to location service"
 msgstr "Ha fallat la connexió amb el servei d'ubicació"
 
-#: ../src/mainWindow.js:487
+#: src/mainWindow.js:550
+msgid "Turn on location services"
+msgstr "Activa els serveis d'ubicació"
+
+#: src/mainWindow.js:551
+msgid "Location Settings"
+msgstr "Paràmetres de la ubicació"
+
+#: src/mainWindow.js:662
+msgid "Show Route Planner"
+msgstr "Mostra el planificador de rutes"
+
+#: src/mainWindow.js:677
+msgid "Copyright © 2011 – 2026 Red Hat, Inc. and The GNOME Maps authors"
+msgstr "Copyright © 2011 – 2026 Red Hat, Inc. i els autors del Mapes del GNOME"
+
+#: src/mainWindow.js:678
 msgid "translator-credits"
 msgstr ""
 "Gil Forcada <gilforcada@guifi.net>\n"
@@ -869,475 +1005,1352 @@ msgstr ""
 "Carles Ferrando <carles.ferrando@gmail.com>\n"
 "Pere Orga <pere@orga.cat>"
 
-#: ../src/mainWindow.js:490
-msgid "A map application for GNOME"
-msgstr "Una aplicació de mapes pel GNOME"
+#: src/mainWindow.js:685
+#, javascript-format
+msgid "Map data by %s and contributors"
+msgstr "Dades del mapa de %s i col·laboradors"
 
-#: ../src/mapView.js:356
-msgid "File type is not supported"
-msgstr "Este tipus de fitxer no està suportat"
+#: src/mainWindow.js:686
+msgid "Map Data Provider"
+msgstr "Proveïdor de dades del mapa"
 
-#: ../src/mapView.js:363
+#: src/mainWindow.js:689
+msgid "Map Tile Provider"
+msgstr "Proveïdor de les caselles de mapa"
+
+#. Translators: this is an attribution string giving credit to the
+#. * tile provider where the %s placeholder is replaced by either
+#. * the bare name of the tile provider, or a linkified URL if one
+#. * is available
+#.
+#: src/mainWindow.js:697
+#, javascript-format
+msgid "Map tiles provided by %s"
+msgstr "Caselles de mapa proporcionades per %s"
+
+#: src/mainWindow.js:726
+msgid "Search Provider"
+msgstr "Proveïdor de cerca"
+
+#: src/mainWindow.js:729
+#, javascript-format
+msgid "Search provided by %s using %s"
+msgstr "Cerca proveïda per %s utilitzant %s"
+
+#: src/mainWindow.js:738
+msgid "All Layer Files"
+msgstr "Tots els fitxers de capa"
+
+#: src/mainWindow.js:751
+msgid "Open Shape Layers"
+msgstr "Obri les capes de forma"
+
+#: src/mapView.js:697 src/mapView.js:759
 msgid "Failed to open layer"
 msgstr "S'ha produït un error en obrir la capa"
 
-#: ../src/mapView.js:399
+#: src/mapView.js:714
+msgid "Do you want to continue?"
+msgstr "Voleu continuar?"
+
+#: src/mapView.js:715
+#, javascript-format
+msgid ""
+"You are about to open files with a total size of %s MB. This could take some "
+"time to load"
+msgstr ""
+"Esteu a punt d'obrir fitxers amb una mida total de %s MB. Això pot trigar "
+"una estona a carregar-se"
+
+#: src/mapView.js:721 src/preferencesDownloads.js:210
+msgid "Cancel"
+msgstr "Cancel·la"
+
+#: src/mapView.js:753
+msgid "File type is not supported"
+msgstr "Este tipus de fitxer no està suportat"
+
+#: src/mapView.js:792
 msgid "Failed to open GeoURI"
 msgstr "S'ha produït un error en obrir el fitxer GeoURI"
 
-#: ../src/openTripPlanner.js:622
-msgid "No earlier alternatives found."
-msgstr "No s'han trobat alternatives anteriors."
+#: src/mapView.js:1325
+msgid "Zoom in to add location"
+msgstr "Amplia per a afegir ubicació"
 
-#: ../src/openTripPlanner.js:623
-msgid "No later alternatives found."
-msgstr "No s'han trobat alternatives posteriors."
+#: src/mapView.js:1343
+msgid "Location was added in OpenStreetMap"
+msgstr "La ubicació s'ha afegit a l'OpenStreetMap"
 
-#: ../src/openTripPlanner.js:661
-msgid "No timetable data found for this route."
-msgstr "No s'han trobat dades d'horaris per esta ruta."
+#: src/motis.js:402 src/transit/utils.js:35 src/transit/utils.js:87
+msgid "Start"
+msgstr "Comença"
+
+#: src/motis.js:421 src/transit/utils.js:43 src/transit/utils.js:73
+msgid "Arrive"
+msgstr "Arribeu"
+
+#: src/motis.js:483
+#, javascript-format
+msgid "Take the stairs to level %s"
+msgstr "Agafeu les escales fins al nivell %s"
+
+#: src/motis.js:484
+msgid "Take the stairs"
+msgstr "Agafeu les escales"
+
+#: src/motis.js:488
+#, javascript-format
+msgid "Continue on %s"
+msgstr "Continueu a %s"
+
+#: src/motis.js:493
+#, javascript-format
+msgid "Turn left on %s"
+msgstr "Gireu a l'esquerra a %s"
+
+#: src/motis.js:494
+msgid "Turn left"
+msgstr "Gireu a l'esquerra"
+
+#: src/motis.js:498
+#, javascript-format
+msgid "Turn slightly left on %s"
+msgstr "Gireu lleugerament a l'esquerra a %s"
+
+#: src/motis.js:499
+msgid "Turn slightly left"
+msgstr "Gireu lleugerament a l'esquerra"
+
+#: src/motis.js:503
+#, javascript-format
+msgid "Turn sharp left on %s"
+msgstr "Gireu pronunciadament a l'esquerra a %s"
+
+#: src/motis.js:504
+msgid "Turn sharp left"
+msgstr "Gireu pronunciadament a l'esquerra"
+
+#: src/motis.js:508
+#, javascript-format
+msgid "Turn right on %s"
+msgstr "Gireu a la dreta a %s"
+
+#: src/motis.js:509
+msgid "Turn right"
+msgstr "Gireu a la dreta"
+
+#: src/motis.js:513
+#, javascript-format
+msgid "Turn slightly right on %s"
+msgstr "Gireu lleugerament a la dreta a %s"
+
+#: src/motis.js:514
+msgid "Turn slightly right"
+msgstr "Gireu lleugerament a la dreta"
+
+#: src/motis.js:518
+#, javascript-format
+msgid "Turn sharp right on %s"
+msgstr "Gireu pronunciadament a la dreta a %s"
+
+#: src/motis.js:519
+msgid "Turn sharp right"
+msgstr "Gireu pronunciadament a la dreta"
+
+#: src/motis.js:526
+#, javascript-format
+msgid "At the roundabout, take exit %s"
+msgstr "A la rotonda, agafeu l'eixida %s"
+
+#: src/motis.js:529
+#, javascript-format
+msgid "At the roundabout, take exit to %s"
+msgstr "A la rotonda, agafeu l'eixida a %s"
+
+#: src/motis.js:531
+msgid "Take the roundabout"
+msgstr "Agafeu la rotonda"
+
+#: src/motis.js:539
+#, javascript-format
+msgid "Take the elevator and get off at %s"
+msgstr "Agafeu l'ascensor i eixiu a %s"
+
+#: src/motis.js:540
+msgid "Take the elevator"
+msgstr "Agafeu l'ascensor"
+
+#: src/motis.js:544
+#, javascript-format
+msgid "Make a left u-turn onto %s"
+msgstr "Canvieu de sentit cap a l'esquerra a %s"
+
+#: src/motis.js:545
+msgid "Make a left u-turn"
+msgstr "Canvieu de sentit cap a l'esquerra"
+
+#: src/motis.js:549
+#, javascript-format
+msgid "Make a right u-turn onto %s"
+msgstr "Canvieu de sentit cap a la dreta a %s"
+
+#: src/motis.js:550
+msgid "Make a right u-turn"
+msgstr "Canvieu de sentit cap a la dreta"
+
+#. switch back to the sign-in view, and show a toast indicating
+#. that verification failed
+#: src/osmAccountDialog.js:187
+msgid "The verification code didn’t match, please try again."
+msgstr "El codi de verificació no funciona, torneu-ho a provar."
 
 #. setting the status in session.cancel_message still seems
 #. to always give status IO_ERROR
-#: ../src/osmConnection.js:442
+#: src/osmConnection.js:376
 msgid "Incorrect user name or password"
 msgstr "Nom d'usuari o contrasenya incorrectes"
 
-#: ../src/osmConnection.js:444
+#: src/osmConnection.js:378
 msgid "Success"
 msgstr "Èxit"
 
-#: ../src/osmConnection.js:446
+#: src/osmConnection.js:380
 msgid "Bad request"
 msgstr "Sol·licitud incorrecta"
 
-#: ../src/osmConnection.js:448
+#: src/osmConnection.js:382
 msgid "Object not found"
 msgstr "No s'ha trobat l'objecte"
 
-#: ../src/osmConnection.js:450
+#: src/osmConnection.js:384
 msgid "Conflict, someone else has just modified the object"
 msgstr "Conflicte, algú altre acaba de modificar l'objecte"
 
-#: ../src/osmConnection.js:452
+#: src/osmConnection.js:386
 msgid "Object has been deleted"
 msgstr "L'objecte ha estat suprimit"
 
-#: ../src/osmConnection.js:454
+#: src/osmConnection.js:388
 msgid "Way or relation refers to non-existing children"
 msgstr "La via o relació es refereix a un fill que no existeix"
 
-#: ../src/osmEditDialog.js:104
-msgid "Name"
-msgstr "Nom"
+#: src/osmEditDialog.js:118
+msgid "Type"
+msgstr "Tipus"
 
-#: ../src/osmEditDialog.js:107
-msgid "The official name. This is typically what appears on signs."
-msgstr "El nom oficial. Així és com acostuma a aparèixer en els senyals."
-
-#: ../src/osmEditDialog.js:110
+#: src/osmEditDialog.js:123 src/osmEditDialog.js:764
 msgid "Address"
 msgstr "Adreça"
 
-#: ../src/osmEditDialog.js:118
-msgid "Website"
-msgstr "Lloc web"
+#: src/osmEditDialog.js:136
+msgid "Contact"
+msgstr "Contacte"
 
-#: ../src/osmEditDialog.js:121
-msgid ""
-"The official website. Try to use the most basic form of a URL i.e. http://"
-"example.com instead of http://example.com/index.html."
-msgstr ""
-"El lloc web oficial. Utilitzeu la forma més bàsica de l'URL, és a dir: "
-"http://example.com en comptes de http://example.com/index.html."
+#: src/osmEditDialog.js:139
+msgid "Opening Hours"
+msgstr "Hores d'obertura"
 
-#: ../src/osmEditDialog.js:126
+#: src/osmEditDialog.js:145
 msgid "Phone"
 msgstr "Telèfon"
 
-#: ../src/osmEditDialog.js:130
-msgid ""
-"Phone number. Use the international format, starting with a + sign. Beware "
-"of local privacy laws, especially for private phone numbers."
-msgstr ""
-"Número de telèfon. Utilitzeu el format internacional, començant amb un signe "
-"+. Compte amb les lleis locals de privacitat, especialment per als números "
-"de telèfon privats."
+#: src/osmEditDialog.js:151 src/placeView.js:644
+msgid "Email"
+msgstr "Correu electrònic"
 
-#: ../src/osmEditDialog.js:135 ../src/placeBubble.js:170
-msgid "Wikipedia"
-msgstr "Viquipèdia"
+#: src/osmEditDialog.js:158 src/placeView.js:611
+msgid "Website"
+msgstr "Lloc web"
 
-#: ../src/osmEditDialog.js:139
-msgid ""
-"The format used should include the language code and the article title like "
-"“en:Article title”."
-msgstr ""
-"El format utilitzat ha d'incloure el codi de l'idioma i el títol de "
-"l'article com «ca:Títol de l'article»."
+#: src/osmEditDialog.js:166
+msgid "Accessibility"
+msgstr "Accessibilitat"
 
-#: ../src/osmEditDialog.js:143
-msgid "Opening hours"
-msgstr "Hores d'obertura"
-
-#: ../src/osmEditDialog.js:148
-msgid "See the link in the label for help on format."
-msgstr "Mireu l'enllaç a l'etiqueta per ajuda sobre el format."
-
-#: ../src/osmEditDialog.js:151
-msgid "Population"
-msgstr "Població"
-
-#: ../src/osmEditDialog.js:156
-msgid "Altitude"
-msgstr "Altitud"
-
-#: ../src/osmEditDialog.js:159
-msgid "Elevation (height above sea level) of a point in metres."
-msgstr "Elevació (alçària sobre el nivell del mar) d'un punt en metres."
-
-#: ../src/osmEditDialog.js:162
-msgid "Wheelchair access"
+#: src/osmEditDialog.js:169
+msgid "Wheelchair Access"
 msgstr "Accés amb cadira de rodes"
 
-#: ../src/osmEditDialog.js:165 ../src/osmEditDialog.js:174
-#: ../src/osmEditDialog.js:212
+#: src/osmEditDialog.js:172 src/osmEditDialog.js:181 src/osmEditDialog.js:219
 msgid "Yes"
 msgstr "Sí"
 
-#: ../src/osmEditDialog.js:166 ../src/osmEditDialog.js:175
-#: ../src/osmEditDialog.js:213
+#: src/osmEditDialog.js:173 src/osmEditDialog.js:182 src/osmEditDialog.js:220
 msgid "No"
 msgstr "No"
 
-#: ../src/osmEditDialog.js:167
+#: src/osmEditDialog.js:174
 msgid "Limited"
 msgstr "Limitat"
 
-#: ../src/osmEditDialog.js:168
+#: src/osmEditDialog.js:175
 msgid "Designated"
 msgstr "Designat"
 
-#: ../src/osmEditDialog.js:171
-msgid "Internet access"
+#: src/osmEditDialog.js:178
+msgid "Internet Access"
 msgstr "Accés a Internet"
 
-#. Translators:
-#. * This means a WLAN Hotspot, also know as wireless, wifi or Wi-Fi.
-#.
-#: ../src/osmEditDialog.js:176 ../src/translations.js:340
+#: src/osmEditDialog.js:183
 msgid "Wi-Fi"
 msgstr "Wi-Fi"
 
-#: ../src/osmEditDialog.js:177
+#: src/osmEditDialog.js:184
 msgid "Wired"
 msgstr "Amb fil"
 
-#: ../src/osmEditDialog.js:178
+#: src/osmEditDialog.js:185
 msgid "Terminal"
 msgstr "Terminal"
 
-#: ../src/osmEditDialog.js:179
+#: src/osmEditDialog.js:186
 msgid "Service"
 msgstr "Servei"
 
-#: ../src/osmEditDialog.js:182
+#. Translators: This is the title for a section of POI fields not
+#. * belonging to the previous sections ("General", "Contact", "Accessibility").
+#.
+#: src/osmEditDialog.js:194
+msgid "Miscellaneous"
+msgstr "Divers"
+
+#. Translators: This is the text for the "Wikipedia" link at the end
+#. of summaries
+#: src/osmEditDialog.js:197 src/osmEditDialog.js:802 src/placeView.js:74
+msgid "Wikipedia"
+msgstr "Viquipèdia"
+
+#. TODO: this is a bit of a work-around to re-interpret the population,
+#. * stored as a string into an integer to convert back to a locale-
+#. * formatted string. Ideally it should be kept as an integer value
+#. * in the Place class. But this will also need to be handled by the
+#. * PlaceStore, possible in a backwards-compatible way
+#.
+#: src/osmEditDialog.js:204 src/placeView.js:845
+msgid "Population"
+msgstr "Població"
+
+#: src/osmEditDialog.js:209 src/placeView.js:874
+msgid "Altitude"
+msgstr "Altitud"
+
+#: src/osmEditDialog.js:210
+msgid "Elevation above sea level, in meters"
+msgstr "Elevació (altura sobre el nivell del mar) d'un punt en metres"
+
+#: src/osmEditDialog.js:216
+msgid "Takeout"
+msgstr "Per emportar"
+
+#: src/osmEditDialog.js:221
+msgid "Only"
+msgstr "Només"
+
+#: src/osmEditDialog.js:224
 msgid "Religion"
 msgstr "Religió"
 
-#: ../src/osmEditDialog.js:185 ../src/translations.js:363
+#: src/osmEditDialog.js:227 src/translations.js:286
 msgid "Animism"
 msgstr "Animisme"
 
-#: ../src/osmEditDialog.js:186
+#: src/osmEditDialog.js:228
 msgid "Bahá’í"
 msgstr "Bahá'í"
 
-#: ../src/osmEditDialog.js:187 ../src/translations.js:365
+#: src/osmEditDialog.js:229 src/translations.js:288
 msgid "Buddhism"
 msgstr "Budisme"
 
-#: ../src/osmEditDialog.js:188 ../src/translations.js:366
+#: src/osmEditDialog.js:230 src/translations.js:289
 msgid "Caodaism"
 msgstr "Caodaisme"
 
-#: ../src/osmEditDialog.js:189 ../src/translations.js:367
+#: src/osmEditDialog.js:231 src/translations.js:290
 msgid "Christianity"
 msgstr "Cristianisme"
 
-#: ../src/osmEditDialog.js:190 ../src/translations.js:368
+#: src/osmEditDialog.js:232 src/translations.js:291
 msgid "Confucianism"
 msgstr "Confucianisme"
 
-#: ../src/osmEditDialog.js:191 ../src/translations.js:369
+#: src/osmEditDialog.js:233 src/translations.js:292
 msgid "Hinduism"
 msgstr "Hinduisme"
 
-#: ../src/osmEditDialog.js:192 ../src/translations.js:370
+#: src/osmEditDialog.js:234 src/translations.js:293
 msgid "Jainism"
 msgstr "Jainisme"
 
-#: ../src/osmEditDialog.js:193 ../src/translations.js:371
+#: src/osmEditDialog.js:235 src/translations.js:294
 msgid "Judaism"
 msgstr "Judaisme"
 
-#: ../src/osmEditDialog.js:194 ../src/translations.js:372
+#: src/osmEditDialog.js:236 src/translations.js:295
 msgid "Islam"
 msgstr "Islam"
 
-#: ../src/osmEditDialog.js:195 ../src/translations.js:373
+#: src/osmEditDialog.js:237 src/translations.js:296
 msgid "Multiple Religions"
 msgstr "Diverses religions"
 
-#: ../src/osmEditDialog.js:196 ../src/translations.js:374
+#: src/osmEditDialog.js:239 src/translations.js:298
 msgid "Paganism"
 msgstr "Paganisme"
 
-#: ../src/osmEditDialog.js:197 ../src/translations.js:375
+#: src/osmEditDialog.js:240 src/translations.js:299
 msgid "Pastafarianism"
 msgstr "Pastafarianisme"
 
-#: ../src/osmEditDialog.js:198 ../src/translations.js:376
+#: src/osmEditDialog.js:241 src/translations.js:300
 msgid "Scientology"
 msgstr "Cienciologia"
 
-#: ../src/osmEditDialog.js:199 ../src/translations.js:377
+#: src/osmEditDialog.js:242 src/translations.js:301
 msgid "Shinto"
 msgstr "Xintoisme"
 
-#: ../src/osmEditDialog.js:200 ../src/translations.js:378
+#: src/osmEditDialog.js:243 src/translations.js:302
 msgid "Sikhism"
 msgstr "Sikhisme"
 
-#: ../src/osmEditDialog.js:201 ../src/translations.js:379
+#: src/osmEditDialog.js:244 src/translations.js:303
 msgid "Spiritualism"
 msgstr "Espiritualisme"
 
-#: ../src/osmEditDialog.js:202 ../src/translations.js:380
+#: src/osmEditDialog.js:245 src/translations.js:304
 msgid "Taoism"
 msgstr "Taoisme"
 
-#: ../src/osmEditDialog.js:203 ../src/translations.js:381
+#: src/osmEditDialog.js:246 src/translations.js:305
 msgid "Unitarian Universalism"
 msgstr "Unitarisme universalista"
 
-#: ../src/osmEditDialog.js:204 ../src/translations.js:382
+#: src/osmEditDialog.js:247 src/translations.js:306
 msgid "Voodoo"
 msgstr "Vodú"
 
-#: ../src/osmEditDialog.js:205 ../src/translations.js:383
+#: src/osmEditDialog.js:248 src/translations.js:307
 msgid "Yazidism"
 msgstr "Yazidisme"
 
-#: ../src/osmEditDialog.js:206 ../src/translations.js:384
+#: src/osmEditDialog.js:249 src/translations.js:308
 msgid "Zoroastrianism"
 msgstr "Zoroastrisme"
 
-#: ../src/osmEditDialog.js:209
-msgid "Toilets"
-msgstr "Lavabos"
-
-#: ../src/osmEditDialog.js:216
+#: src/osmEditDialog.js:252
 msgid "Note"
 msgstr "Nota"
 
-#: ../src/osmEditDialog.js:219
-msgid ""
-"Information used to inform other mappers about non-obvious information about "
-"an element, the author’s intent when creating it, or hints for further "
-"improvement."
-msgstr ""
-"La informació utilitzada per informar altres creadors de mapes d'informació "
-"no òbvia sobre un element, la intenció de l'autor en crear-lo, o pistes per "
-"millorar-lo."
+#. set the title and description for adding a POI
+#: src/osmEditDialog.js:320
+msgctxt "dialog heading"
+msgid "Add Location"
+msgstr "Afig la ubicació"
 
-#: ../src/osmEditDialog.js:328
-msgctxt "dialog title"
-msgid "Add to OpenStreetMap"
-msgstr "Afig a l'OpenStreetMap"
+#: src/osmEditDialog.js:321
+msgid "Add a new location to OpenStreetMap"
+msgstr "Afig una nova ubicació a l'OpenStreetMap"
 
-#: ../src/osmEditDialog.js:381
-msgid "Select Type"
-msgstr "Seleccioneu el tipus"
+#: src/osmEditDialog.js:413
+msgid "Changes successfully submitted"
+msgstr "Els canvis s'han enviat correctament"
 
-#: ../src/osmEditDialog.js:500
-msgid "Done"
-msgstr "Fet"
+#. Translators: This is the title for a combo box row selected when a
+#. * value is not assigned to one in a list of allowed values.
+#.
+#: src/osmEditDialog.js:708
+msgid "Unspecified value"
+msgstr "Valor sense especificar"
 
-#: ../src/placeBubble.js:122
-msgid "Population:"
-msgstr "Població:"
+#: src/osmEditDialog.js:770
+msgid "Street Name"
+msgstr "Nom del carrer"
 
-#: ../src/placeBubble.js:128
-msgid "Altitude:"
-msgstr "Altitud:"
+#: src/osmEditDialog.js:771
+msgid "House Number"
+msgstr "Número de carrer"
 
-#: ../src/placeBubble.js:133
-msgid "Opening hours:"
-msgstr "Hores d'obertura:"
+#: src/osmEditDialog.js:772
+msgid "ZIP Code"
+msgstr "Codi postal"
 
-#: ../src/placeBubble.js:138
-msgid "Internet access:"
-msgstr "Accés a Internet:"
+#: src/osmEditDialog.js:773
+msgid "City"
+msgstr "Ciutat"
 
-#: ../src/placeBubble.js:143
-msgid "Religion:"
-msgstr "Religió:"
+#: src/osmEditDialog.js:805
+msgid "Wikipedia Article"
+msgstr "Article de la Viquipèdia"
 
-#: ../src/placeBubble.js:148
-msgid "Toilets:"
-msgstr "Lavabos:"
+#: src/osmEditDialog.js:809
+msgid "Wikidata Tag"
+msgstr "Etiqueta Wikidata"
 
-#: ../src/placeBubble.js:153
-msgid "Wheelchair access:"
-msgstr "Accés amb cadira de rodes:"
+#: src/osmEditDialog.js:814
+msgid "Load Wikidata tag from article name"
+msgstr "Carrega l'etiqueta Wikidata del nom de l'article"
 
-#: ../src/placeBubble.js:159 ../src/placeBubble.js:163
-msgid "Phone:"
-msgstr "Telèfon:"
+#: src/osmEditDialog.js:870
+msgid "Couldn't find Wikidata tag for article"
+msgstr "No s'ha pogut trobar l'etiqueta Wikidata per a l'article"
 
-#: ../src/placeEntry.js:190
+#. Translators: This represents the title for places tagged with the
+#. * "aerialway" OSM tag: https://wiki.openstreetmap.org/wiki/Map_features#Aerialway
+#.
+#: src/osmTypes.js:46
+msgid "Aerialway"
+msgstr "Transport aeri per cable"
+
+#. Translators: This represents the title for places tagged with the
+#. * "aeroway" OSM tag: https://wiki.openstreetmap.org/wiki/Map_features#Aeroway
+#.
+#: src/osmTypes.js:50
+msgid "Aeroway"
+msgstr "Via aeroportuària"
+
+#. Translators: This represents the title for places tagged with the
+#. * "amenity" OSM tag: https://wiki.openstreetmap.org/wiki/Map_features#Amenity
+#.
+#: src/osmTypes.js:54
+msgid "Amenity"
+msgstr "Infraestructura"
+
+#. Translators: This represents the title for places tagged with the
+#. * "barrier" OSM tag: https://wiki.openstreetmap.org/wiki/Map_features#Barrier
+#.
+#: src/osmTypes.js:58
+msgid "Barrier"
+msgstr "Barrera"
+
+#. Translators: This represents the title for places tagged with the
+#. * "highway" OSM tag: https://wiki.openstreetmap.org/wiki/Map_features#Highway
+#.
+#: src/osmTypes.js:62
+msgid "Road"
+msgstr "Carretera"
+
+#. Translators: This represents the title for places tagged with the
+#. * "historic" OSM tag: https://wiki.openstreetmap.org/wiki/Map_features#Historic
+#.
+#: src/osmTypes.js:66
+msgid "Historic"
+msgstr "Històric"
+
+#. Translators: This represents the title for places tagged with the
+#. * "leisure" OSM tag: https://wiki.openstreetmap.org/wiki/Map_features#Leisure
+#.
+#: src/osmTypes.js:70
+msgid "Leisure"
+msgstr "Oci"
+
+#. Translators: This represents the title for places tagged with the
+#. * "office" OSM tag: https://wiki.openstreetmap.org/wiki/Map_features#Office
+#.
+#: src/osmTypes.js:74
+msgid "Office"
+msgstr "Oficines"
+
+#. Translators: This represents the title for places tagged with the
+#. * "place" OSM tag: https://wiki.openstreetmap.org/wiki/Map_features#Place
+#.
+#: src/osmTypes.js:78
+msgid "Place"
+msgstr "Lloc"
+
+#. Translators: This represents the title for places tagged with the
+#. * "railway" OSM tag: https://wiki.openstreetmap.org/wiki/Map_features#Railway
+#.
+#: src/osmTypes.js:82
+msgid "Railway"
+msgstr "Ferrocarril"
+
+#. Translators: This represents the title for places tagged with the
+#. * "shop" OSM tag: https://wiki.openstreetmap.org/wiki/Map_features#Shop
+#.
+#: src/osmTypes.js:86
+msgid "Shop"
+msgstr "Botiga"
+
+#. Translators: This represents the title for places tagged with the
+#. * "tourism" OSM tag: https://wiki.openstreetmap.org/wiki/Map_features#Tourism
+#.
+#: src/osmTypes.js:90 src/poiCategories.js:480
+msgid "Tourism"
+msgstr "Turisme"
+
+#. Translators: "Other" refers to points-of-interest where we don't have
+#. * a known title corresponding to the raw OpenStreetMap tag
+#.
+#: src/osmTypes.js:102
+msgid "Other"
+msgstr "Altres"
+
+#: src/osmTypes.js:210
+msgid "Funicular station"
+msgstr "Estació de funicular"
+
+#: src/osmTypes.js:212
+msgid "Light rail stop"
+msgstr "Parada de tren lleuger"
+
+#: src/osmTypes.js:214
+msgid "Monorail station"
+msgstr "Estació de monorail"
+
+#: src/osmTypes.js:216 src/osmTypes.js:226
+msgid "Railway station"
+msgstr "Estació de ferrocarril"
+
+#: src/osmTypes.js:218
+msgid "Subway station"
+msgstr "Estació de metro"
+
+#: src/osmTypes.js:222
+msgid "Railway halt"
+msgstr "Baixador de ferrocarril"
+
+#: src/osmTypes.js:224
+msgid "Tram stop"
+msgstr "Parada de tramvia"
+
+#: src/osmTypes.js:233 src/osmTypes.js:242
+msgid "Public transportation stop"
+msgstr "Parada de transport públic"
+
+#: src/photonUtils.js:118 src/placeListRow.js:71
+msgid "Unnamed place"
+msgstr "Ubicació sense nom"
+
+#: src/placeEntry.js:148
+msgid "Clear Entry"
+msgstr "Neteja l'entrada"
+
+#: src/placeEntry.js:319
 msgid "Failed to parse Geo URI"
 msgstr "S'ha produït un error en analitzar l'URI Geo"
+
+#: src/placeEntry.js:332
+msgid "Failed to parse Maps URI"
+msgstr "S'ha produït un error en analitzar l'URI Maps"
+
+#: src/placeFormatter.js:57 src/placeView.js:262 src/placeView.js:597
+msgid "Coordinates"
+msgstr "Coordenades"
+
+#. 300 ft (300 * 12 * 0.0254 m)
+#.
+#. * Translators: This a format string for showing a distance to a place
+#. * is lower than a "quite short" distance.
+#. * The "less than" symbol can be substituded with an appropriate one, if
+#. * needed (e.g. using the correct direction, or alternative symbol).
+#. * The %s should be kept, and is substituted with a label representing the
+#. * short distance. The \u2009 (thin space) could also be adjusted if needed
+#: src/placeListRow.js:48
+#, javascript-format
+msgctxt "short distance format string"
+msgid "< %s"
+msgstr "< %s"
+
+#: src/placeView.js:371
+msgid "Arrival information provided by Transitous"
+msgstr "Informació d'arribada proporcionada per Transitous"
+
+#: src/placeView.js:372
+msgid "Departure information provided by Transitous"
+msgstr "Informació d'eixida proporcionada per Transitous"
+
+#: src/placeView.js:422
+msgid "No arrivals found"
+msgstr "No s'ha trobat cap arribada"
+
+#: src/placeView.js:423
+msgid "No departures found"
+msgstr "No s'ha trobat cap eixida"
+
+#. Translators: this is a tooltip for a toggle to show departures/
+#. * arrivals for airline flights
+#.
+#: src/placeView.js:453
+msgid "Flights"
+msgstr "Vols"
+
+#. Translators: this is a tooltip for a toggle to show departures/
+#. * arrivals for trains
+#.
+#: src/placeView.js:457
+msgid "Trains"
+msgstr "Trens"
+
+#. Translators: this is a tooltip for a toggle to show departures/
+#. * arrivals for ferries
+#.
+#: src/placeView.js:461
+msgid "Ferries"
+msgstr "Transbordadors"
+
+#. Translators: this is a tooltip for a toggle to show departures/
+#. * arrivals for gondola (also known as aerial trams or telecabins)
+#.
+#: src/placeView.js:465
+msgid "Gondola"
+msgstr "Gondola"
+
+#. Translators: this is a tooltip for a toggle to show departures/
+#. * arrivals for funicular railway trains
+#.
+#: src/placeView.js:469
+msgid "Funicular"
+msgstr "Funicular"
+
+#. Translators: this is a tooltip for a toggle to show departures/
+#. * arrivals for subway (also known as metro or underground rail)
+#.
+#: src/placeView.js:473
+msgid "Subway"
+msgstr "Metro"
+
+#. Translators: this is a tooltip for a toggle to show departures/
+#. * arrivals for trams
+#.
+#: src/placeView.js:477
+msgid "Trams"
+msgstr "Trams"
+
+#. Translators: this is a tooltip for a toggle to show departures/
+#. * arrivals for buses
+#.
+#: src/placeView.js:481
+msgid "Buses"
+msgstr "Busos"
+
+#. Translators: this refers to showing departures or arrivals
+#. * for all available public transit modes in a station/stop
+#.
+#: src/placeView.js:541
+msgid "All"
+msgstr "Tots"
+
+#: src/placeView.js:603
+msgid "Accuracy"
+msgstr "Precisió"
+
+#. Translators: %s can be "Unknown", "Exact" or "%f km" (or ft/mi/m)
+#: src/placeView.js:606
+#, javascript-format
+msgid "Accuracy: %s"
+msgstr "Precisió: %s"
+
+#. since the phone numbers are typically always rendered
+#. * left-to-right, insert an explicit LRM char to avoid issues
+#. * with phone numbers in international format starting with a +
+#. * which is considered a "weak" character to determine Unicode
+#. * text direction
+#.
+#: src/placeView.js:625
+msgid "Phone number"
+msgstr "Número de telèfon"
+
+#. If a reference to a named floor (named or symbolic) exists
+#. * refer to it directly.
+#.
+#. Translators:
+#. * This is a reference to named building floor, using a label
+#. * or a code, as "displayed in the elevator"
+#.
+#: src/placeView.js:659 src/placeView.js:698
+msgid "Floor"
+msgstr "Planta"
+
+#: src/placeView.js:661
+#, javascript-format
+msgid "Floor %s"
+msgstr "Planta %s"
+
+#: src/placeView.js:673
+msgid "At ground level"
+msgstr "A nivell de terra"
+
+#. Translators:
+#. * This is a reference to a number of floors above
+#. * ground level.
+#. * The %s placeholder is the integer relative number of floors
+#.
+#: src/placeView.js:682
+#, javascript-format
+msgid "%s floor above ground level"
+msgid_plural "%s floors above ground level"
+msgstr[0] "%s pis sobre el nivell del terra"
+msgstr[1] "%s pisos sobre el nivell del terra"
+
+#. Translators:
+#. * This is a reference to a number of floors below
+#. * ground level.
+#. * The %s placeholder is the integer relative number of floors
+#.
+#: src/placeView.js:693
+#, javascript-format
+msgid "%s floor below ground level"
+msgid_plural "%s floors below ground level"
+msgstr[0] "%s pis per sota del nivell del terra"
+msgstr[1] "%s pisos per sota del nivell del terra"
+
+#. Translators:
+#. * The establishment offers customers to purchase meals
+#. * (or similar) to be consumed elsewhere
+#.
+#: src/placeView.js:711
+msgid "Offers takeout"
+msgstr "Ofereix menjar per a emportar"
+
+#. Translators:
+#. * The establishment only offers customers to purchase
+#. * meals (or similar) to be consumed on-premise.
+#.
+#: src/placeView.js:719
+msgid "Does not offer takeout"
+msgstr "No ofereix menjar per a emportar"
+
+#. Translators:
+#. * The establishment only offers customers to purchase
+#. * meals (or similar) to be consumed elsewhere. E.g.
+#. * there is no seating on-premise for eating/drinking
+#.
+#: src/placeView.js:728
+msgid "Only offers takeout"
+msgstr "Només ofereix menjar per a emportar"
+
+#: src/placeView.js:735
+msgid "Opening hours"
+msgstr "Hores d'obertura"
+
+#. Translators:
+#. * There is public internet access but the particular kind is unknown.
+#.
+#: src/placeView.js:745
+msgid "Public internet access"
+msgstr "Accés públic a Internet"
+
+#. Translators:
+#. * no internet access is offered in a place where
+#. * someone might expect it.
+#.
+#: src/placeView.js:754
+msgid "No internet access"
+msgstr "Sense accés a Internet"
+
+#. Translators:
+#. * This means a WLAN Hotspot, also known as wireless, wifi or Wi-Fi.
+#.
+#: src/placeView.js:762
+msgid "Public Wi-Fi"
+msgstr "Wi-Fi públic"
+
+#. Translators:
+#. * This means a a place where you can plug in your laptop with ethernet.
+#.
+#: src/placeView.js:770
+msgid "Wired internet access"
+msgstr "Accés cablejat a Internet"
+
+#. Translators:
+#. * Like internet cafe or library where the computer is given.
+#.
+#: src/placeView.js:778
+msgid "Computers available for use"
+msgstr "Ordinadors disponibles per al seu ús"
+
+#. Translators:
+#. * This means there is personnel which helps you in case of problems.
+#.
+#: src/placeView.js:786
+msgid "Internet assistance available"
+msgstr "Assistència d'Internet disponible"
+
+#: src/placeView.js:792
+msgid "No toilets available"
+msgstr "Sense lavabos disponibles"
+
+#: src/placeView.js:795
+msgid "Toilets available"
+msgstr "Lavabos disponibles"
 
 #. Translators:
 #. * This means wheelchairs have full unrestricted access.
 #.
-#. Translators:
-#. * There is public internet access but the particular kind is unknown.
-#.
-#: ../src/place.js:219 ../src/translations.js:329 ../src/translations.js:391
-msgid "yes"
-msgstr "sí"
+#: src/placeView.js:804
+msgid "Wheelchair accessible"
+msgstr "Accessible amb cadira de rodes"
 
 #. Translators:
 #. * This means wheelchairs have partial access (e.g some areas
 #. * can be accessed and others not, areas requiring assistance
 #. * by someone pushing up a steep gradient).
 #.
-#: ../src/place.js:226
-msgid "limited"
-msgstr "limitat"
+#: src/placeView.js:814
+msgid "Limited wheelchair accessibility"
+msgstr "Accessibilitat amb cadira de rodes limitada"
 
 #. Translators:
 #. * This means wheelchairs have no unrestricted access
 #. * (e.g. stair only access).
 #.
-#. Translators:
-#. * no internet access is offered in a place where
-#. * someone might expect it.
-#.
-#: ../src/place.js:232 ../src/translations.js:335 ../src/translations.js:392
-msgid "no"
-msgstr "no"
+#: src/placeView.js:823
+msgid "Not wheelchair accessible"
+msgstr "No accessible amb cadira de rodes"
 
 #. Translators:
 #. * This means that the way or area is designated or purpose built
 #. * for wheelchairs (e.g. elevators designed for wheelchair access
 #. * only). This is rarely used.
 #.
-#: ../src/place.js:239
-msgid "designated"
-msgstr "designat"
+#: src/placeView.js:833
+msgid "Designated for wheelchair users"
+msgstr "Dissenyat per a usuaris en cadira de rodes"
 
-#: ../src/printLayout.js:244
+#. *
+#. * Translators: this is a label indicating an altitude below
+#. * sea level, where the %s placeholder is the altitude relative
+#. * to mean sea level in the "negative direction"
+#.
+#: src/placeView.js:864
+#, javascript-format
+msgid "%s below sea level"
+msgstr "%s per sota del nivell del mar"
+
+#. *
+#. * Translators: this indicates a place is located at (or very
+#. * close to) mean sea level
+#.
+#: src/placeView.js:871
+msgid "At sea level"
+msgstr "A nivell del mar"
+
+#: src/placeView.js:883
+msgid "Religion:"
+msgstr "Religió:"
+
+#. Translators: This refers to motorway junction exit (freeway exit)
+#: src/placeView.js:888
+#, javascript-format
+msgid "Exit %s"
+msgstr "Eixida %s"
+
+#. Translators: this is a format template string for a pair of raw
+#. * coordinates, the comma can be adapted to local conventions if needed.
+#.
+#: src/place.js:299
+#, javascript-format
+msgctxt "coordinates"
+msgid "%s, %s"
+msgstr "%s, %s"
+
+#: src/place.js:682
+msgid "Place not found in OpenStreetMap"
+msgstr "No s'ha trobat el lloc a l'OpenStreetMap"
+
+#: src/place.js:689
+msgid "Coordinates in URL are not valid"
+msgstr "Les coordenades a l'URL no són vàlides"
+
+#: src/place.js:698
+msgid "URL is not supported"
+msgstr "L'URL no és compatible"
+
+#: src/poiCategories.js:132
+msgid "Amenities"
+msgstr "Infraestructures"
+
+#: src/poiCategories.js:135
+msgid "ATMs"
+msgstr "Caixers"
+
+#: src/poiCategories.js:141
+msgid "Post Boxes"
+msgstr "Bústies de correus"
+
+#: src/poiCategories.js:147
+msgid "Post Offices"
+msgstr "Oficina de correus"
+
+#: src/poiCategories.js:153
+msgid "Police"
+msgstr "Policia"
+
+#: src/poiCategories.js:159
+msgid "Libraries"
+msgstr "Biblioteques"
+
+#: src/poiCategories.js:165
+msgid "Pharmacies"
+msgstr "Farmàcies"
+
+#: src/poiCategories.js:171
+msgid "Recycling"
+msgstr "Reciclatge"
+
+#: src/poiCategories.js:176
+msgid "Toilets"
+msgstr "Lavabos"
+
+#: src/poiCategories.js:182
+msgid "Wheelchair-accessible Toilets"
+msgstr "Lavabos accessibles amb cadira de rodes"
+
+#: src/poiCategories.js:188
+msgid "Baggage Lockers"
+msgstr "Armariets d'equipatge"
+
+#: src/poiCategories.js:196
+msgid "Eating & Drinking"
+msgstr "Menjar i beure"
+
+#: src/poiCategories.js:200
+msgid "Restaurants"
+msgstr "Restaurants"
+
+#: src/poiCategories.js:205
+msgid "Vegan & Vegetarian Restaurants"
+msgstr "Restaurants vegans i vegetarians"
+
+#: src/poiCategories.js:212
+msgid "Fast Food"
+msgstr "Menjar ràpid"
+
+#: src/poiCategories.js:217
+msgid "Food Courts"
+msgstr "Llocs per a menjar"
+
+#: src/poiCategories.js:222
+msgid "Pubs"
+msgstr "Pubs"
+
+#: src/poiCategories.js:228
+msgid "Bars"
+msgstr "Bars"
+
+#: src/poiCategories.js:233
+msgid "Cafes"
+msgstr "Cafès"
+
+#: src/poiCategories.js:238
+msgid "Ice Cream"
+msgstr "Gelateries"
+
+#: src/poiCategories.js:243
+msgid "Food, Snacks, and Beverage Machines"
+msgstr "Màquines de menjar i begudes"
+
+#: src/poiCategories.js:251
+msgid "Shopping"
+msgstr "Compres"
+
+#: src/poiCategories.js:255
+msgid "Supermarkets"
+msgstr "Supermercats"
+
+#: src/poiCategories.js:261
+msgid "Convenience Stores"
+msgstr "Botigues de conveniència"
+
+#: src/poiCategories.js:266
+msgid "Shopping Malls"
+msgstr "Centres comercials"
+
+#: src/poiCategories.js:272
+msgid "Clothes"
+msgstr "Roba"
+
+#: src/poiCategories.js:278
+msgid "Shoes"
+msgstr "Sabates"
+
+#: src/poiCategories.js:283
+msgid "Electronics"
+msgstr "Electrònica"
+
+#: src/poiCategories.js:289
+msgid "Alcohol"
+msgstr "Alcohol"
+
+#: src/poiCategories.js:295
+msgid "Bakeries"
+msgstr "Fleques"
+
+#: src/poiCategories.js:301
+msgid "Flowers"
+msgstr "Flors"
+
+#: src/poiCategories.js:306
+msgid "Gifts"
+msgstr "Regals"
+
+#: src/poiCategories.js:312
+msgid "Bicycles"
+msgstr "Bicicletes"
+
+#: src/poiCategories.js:320
+msgid "Transportation"
+msgstr "Transports"
+
+#: src/poiCategories.js:324
+msgid "Bus & Tram Stops"
+msgstr "Parades d'autobús i tramvia"
+
+#: src/poiCategories.js:332
+msgid "Train & Subway Stations"
+msgstr "Estacions de tren i metro"
+
+#: src/poiCategories.js:340
+msgid "Tickets"
+msgstr "Tiquets"
+
+#: src/poiCategories.js:348
+msgid "Parking"
+msgstr "Aparcament"
+
+#: src/poiCategories.js:353
+msgid "Bicycle Parking"
+msgstr "Aparcament de bicicletes"
+
+#: src/poiCategories.js:358
+msgid "Bicycle Rental"
+msgstr "Lloguer de bicicletes"
+
+#: src/poiCategories.js:363
+msgid "Car Rental"
+msgstr "Lloguer de cotxes"
+
+#: src/poiCategories.js:368
+msgid "Fuel"
+msgstr "Benzina"
+
+#: src/poiCategories.js:373
+msgid "EV Charging"
+msgstr "Carregador per a vehicle elèctric"
+
+#: src/poiCategories.js:381
+msgid "Healthcare"
+msgstr "Salut"
+
+#: src/poiCategories.js:385
+msgid "Clinics"
+msgstr "Clíniques"
+
+#: src/poiCategories.js:391
+msgid "Hospitals"
+msgstr "Hospitals"
+
+#: src/poiCategories.js:397
+msgid "Dentists"
+msgstr "Dentistes"
+
+#: src/poiCategories.js:405
+msgid "Accommodation"
+msgstr "Allotjament"
+
+#: src/poiCategories.js:409
+msgid "Hotels"
+msgstr "Hotels"
+
+#: src/poiCategories.js:414
+msgid "Hostels"
+msgstr "Albergs"
+
+#: src/poiCategories.js:419
+msgid "Bed & Breakfast"
+msgstr "Bed & Breakfast"
+
+#: src/poiCategories.js:424
+msgid "Campings"
+msgstr "Càmpings"
+
+#: src/poiCategories.js:431
+msgid "Recreation"
+msgstr "Esbarjo"
+
+#: src/poiCategories.js:435
+msgid "Parks"
+msgstr "Parcs"
+
+#: src/poiCategories.js:440
+msgid "Playgrounds"
+msgstr "Parcs infantils"
+
+#: src/poiCategories.js:445
+msgid "Beaches"
+msgstr "Platges"
+
+#: src/poiCategories.js:450
+msgid "Nature Reserves"
+msgstr "Reserves naturals"
+
+#: src/poiCategories.js:456
+msgid "Theme Parks"
+msgstr "Parcs temàtics"
+
+#: src/poiCategories.js:461
+msgid "Theaters"
+msgstr "Teatres"
+
+#: src/poiCategories.js:467
+msgid "Movie Theaters"
+msgstr "Cinemes"
+
+#: src/poiCategories.js:473
+msgid "Night Clubs"
+msgstr "Clubs nocturns"
+
+#: src/poiCategories.js:484
+msgid "Museums"
+msgstr "Museus"
+
+#: src/poiCategories.js:490
+msgid "Attractions"
+msgstr "Atraccions"
+
+#: src/poiCategories.js:495
+msgid "Artworks"
+msgstr "Obres d'art"
+
+#: src/poiCategories.js:500
+msgid "Tourist Information"
+msgstr "Informació turística"
+
+#: src/poiCategories.js:507
+msgid "Sports"
+msgstr "Esports"
+
+#: src/poiCategories.js:511
+msgid "Gyms"
+msgstr "Gimnasos"
+
+#: src/poiCategories.js:517
+msgid "Outdoor Gyms"
+msgstr "Gimnasos a l'aire lliure"
+
+#: src/poiCategories.js:523
+msgid "Golf Courses"
+msgstr "Camps de golf"
+
+#: src/preferencesDownloadNew.js:148
+#, javascript-format
+msgid "Estimated size: %s"
+msgstr "Mida estimada: %s"
+
+#: src/preferencesDownloadNew.js:154
+msgid "Failed to estimate size"
+msgstr "No s'ha pogut estimar la mida"
+
+#: src/preferencesDownloads.js:100
+msgid "Power Saver enabled and metered network — automatic downloads paused"
+msgstr ""
+"S'ha activat l'estalvi d'energia i s'ha mesurat la xarxa — les baixades "
+"automàtiques estan en pausa"
+
+#: src/preferencesDownloads.js:102
+msgid "Metered network — automatic downloads paused"
+msgstr "Xarxa mesurada — baixades automàtiques en pausa"
+
+#: src/preferencesDownloads.js:104
+msgid "Power Saver enabled — automatic downloads paused"
+msgstr ""
+"S'ha activat l'estalvi d'energia — les baixades automàtiques estan en pausa"
+
+#. Translators: This is the default name of a downloaded area if the user does not provide a name. %s is a number.
+#: src/preferencesDownloads.js:185
+#, javascript-format
+msgid "Map #%s"
+msgstr "Mapa #%s"
+
+#: src/preferencesDownloads.js:209
+msgid "Remove download?"
+msgstr "Voleu suprimir la baixada?"
+
+#: src/preferencesDownloads.js:211
+msgid "Remove"
+msgstr "Suprimeix"
+
+#: src/printLayout.js:215
 #, javascript-format
 msgid "From %s to %s"
 msgstr "Des de %s a %s"
 
-#: ../src/printOperation.js:48
+#: src/printOperation.js:46
 msgid "Loading map tiles for printing"
 msgstr "S'estan carregant les caselles del mapa per imprimir"
 
-#: ../src/printOperation.js:49
+#: src/printOperation.js:47
 msgid "You can abort printing if this takes too long"
 msgstr "Podeu interrompre la impressió si esta tarda massa temps"
 
-#: ../src/printOperation.js:51
+#: src/printOperation.js:50
 msgid "Abort printing"
 msgstr "Interromp la impressió"
 
-#: ../src/sendToDialog.js:179
-msgid "Failed to open URI"
-msgstr "S'ha produït un error en obrir l'URI"
+#. Translators: this is add via location tooltip
+#: src/routeEntry.js:60
+msgid "Add via location"
+msgstr "Afig a través de la ubicació"
 
-#: ../src/shapeLayer.js:92
-msgid "failed to load file"
-msgstr "S'ha produït un error en carregar el fitxer"
+#: src/routeEntry.js:61
+msgid "From"
+msgstr "Des de"
+
+#. Translators: this is remove via location tooltip
+#: src/routeEntry.js:71
+msgid "Remove via location"
+msgstr "Suprimeix a través de la ubicació"
+
+#: src/routeEntry.js:72
+msgid "Via"
+msgstr "Via"
+
+#. Translators: this is reverse route tooltip
+#: src/routeEntry.js:78
+msgid "Reverse route"
+msgstr "Ruta inversa"
+
+#: src/routeEntry.js:79
+msgid "To"
+msgstr "A"
 
 #. Translators: %s is a time expression with the format "%f h" or "%f min"
-#: ../src/sidebar.js:293
+#: src/routeView.js:341
 #, javascript-format
 msgid "Estimated time: %s"
 msgstr "Temps estimat: %s"
 
-#. Translators: this a format string indicating arriving at the
-#. * destination of journey with the arrival address and transit
-#. * stop as the format parameter
-#: ../src/transitArrivalRow.js:56
+#: src/searchBar.js:42
+msgid "Search"
+msgstr "Cerca"
+
+#. Translators: The first string is the name of the city, the
+#. second string is the name of the app to add it to
+#: src/sendToDialog.js:83
 #, javascript-format
-msgid "Arrive at %s"
-msgstr "Arribeu a %s"
+msgid "Add %s to %s"
+msgstr "Afig %s a %s"
 
-#: ../src/transitArrivalRow.js:58
-msgid "Arrive"
-msgstr "Arribeu"
+#: src/sendToDialog.js:182
+msgid "Failed to open URI"
+msgstr "S'ha produït un error en obrir l'URI"
 
-#. Translators: this is a format string indicating instructions
-#. * starting a journey at the address given as the parameter
-#.
-#: ../src/transitLegRow.js:73
+#: src/sendToDialog.js:247
 #, javascript-format
-msgid "Start at %s"
-msgstr "Comenceu a %s"
+msgid "Open with %s"
+msgstr "Obri amb %s"
 
-#. Translators: this indicates starting a journey at a location
-#. * with no set name (such as when the user started routing from
-#. * an arbitrary point on the map)
-#.
-#: ../src/transitLegRow.js:79
-msgid "Start"
-msgstr "Comença"
-
-#: ../src/transitLegRow.js:107
-msgid "Show walking instructions"
-msgstr "Mostra les instruccions a peu"
-
-#: ../src/transitLegRow.js:108
-msgid "Hide walking instructions"
-msgstr "Oculta les instruccions a peu"
-
-#. Translators: this is a format string indicating walking a certain
-#. * distance, with the distance expression being the %s placeholder
-#.
-#: ../src/transitLegRow.js:133
-#, javascript-format
-msgid "Walk %s"
-msgstr "Camineu %s"
-
-#: ../src/transitMoreRow.js:41
-msgid "Load earlier alternatives"
-msgstr "Carrega les alternatives anteriors"
-
-#: ../src/transitMoreRow.js:43
-msgid "Load later alternatives"
-msgstr "Carrega les alternatives posteriors"
-
-#.
-#. * Translators: this is a format string giving the equivalent to
-#. * "may 29" according to the current locale's convensions.
-#.
-#: ../src/transitOptionsPanel.js:142
-msgctxt "month-day-date"
-msgid "%b %e"
-msgstr "%e %b"
+#: src/shapeLayer.js:109
+msgid "failed to load file"
+msgstr "S'ha produït un error en carregar el fitxer"
 
 #. Translators: this is a format string for showing a departure and
 #. * arrival time, like:
 #. * "12:00 – 13:03" where the placeholder %s are the actual times,
 #. * these could be rearranged if needed.
 #.
-#: ../src/transitPlan.js:253
+#: src/transit/itinerary.js:82
 #, javascript-format
 msgid "%s – %s"
 msgstr "%s – %s"
@@ -1346,34 +2359,34 @@ msgstr "%s – %s"
 #. * less than an hour, with only the minutes part, using plural forms
 #. * as appropriate
 #.
-#: ../src/transitPlan.js:280
+#: src/transit/itinerary.js:108
 #, javascript-format
-msgid "%d minute"
-msgid_plural "%d minutes"
-msgstr[0] "%d minut"
-msgstr[1] "%d minuts"
+msgid "%s minute"
+msgid_plural "%s minutes"
+msgstr[0] "%s minut"
+msgstr[1] "%s minuts"
 
 #. translators: this is an indication for a trip duration,
 #. * where the duration is an exact number of hours (i.e. no
 #. * minutes part), using plural forms as appropriate
 #.
-#: ../src/transitPlan.js:291
+#: src/transit/itinerary.js:120
 #, javascript-format
-msgid "%d hour"
-msgid_plural "%d hours"
-msgstr[0] "%d hora"
-msgstr[1] "%d hores"
+msgid "%s hour"
+msgid_plural "%s hours"
+msgstr[0] "%s hora"
+msgstr[1] "%s hores"
 
 #. translators: this is an indication for a trip duration
 #. * where the duration contains an hour and minute part, it's
 #. * pluralized on the hours part
 #.
-#: ../src/transitPlan.js:297
+#: src/transit/itinerary.js:128
 #, javascript-format
-msgid "%d:%02d hour"
-msgid_plural "%d:%02d hours"
-msgstr[0] "%d:%02d hora"
-msgstr[1] "%d:%02d hores"
+msgid "%s:%s hour"
+msgid_plural "%s:%s hours"
+msgstr[0] "%s:%s hora"
+msgstr[1] "%s:%s hores"
 
 #. Translators: this is a format string for showing a departure and
 #. * arrival time in a more compact manner to show in the instruction
@@ -1381,55 +2394,158 @@ msgstr[1] "%d:%02d hores"
 #. * "12:00–13:03" where the placeholder %s are the actual times,
 #. * these could be rearranged if needed.
 #.
-#: ../src/transitPlan.js:649
+#: src/transit/leg.js:193
 #, javascript-format
 msgid "%s–%s"
 msgstr "%s–%s"
 
-#: ../src/translations.js:56
-msgid "around the clock"
-msgstr "tot el dia"
-
-#: ../src/translations.js:58
-msgid "from sunrise to sunset"
-msgstr "des de l'eixida fins a la posta de sol"
-
-#. Translators:
-#. * This is a format string with two separate time ranges
-#. * such as "Mo-Fr 10:00-19:00 Sa 12:00-16:00"
-#. * The space between the format place holders could be
-#. * substituted with the appropriate separator.
+#. Translators: this is a format string indicating walking a certain
+#. * distance, with the distance expression being the %s placeholder
 #.
-#: ../src/translations.js:77
+#: src/transit/utils.js:57
 #, javascript-format
-msgctxt "time range list"
-msgid "%s %s"
-msgstr "%s %s"
+msgid "Walk %s"
+msgstr "Camineu %s"
 
-#. Translators:
-#. * This is a format string with three separate time ranges
-#. * such as "Mo-Fr 10:00-19:00 Sa 10:00-17:00 Su 12:00-16:00"
-#. * The space between the format place holders could be
-#. * substituted with the appropriate separator.
+#. Translators: this a format string indicating arriving at the
+#. * destination of journey with the arrival address and transit
+#. * stop as the format parameter
+#: src/transit/utils.js:71
+#, javascript-format
+msgid "Arrive at %s"
+msgstr "Arribeu a %s"
+
+#. Translators: this a format string indicating departing from the
+#. * destination of journey with the departure address and transit
+#. * stop as the format parameter
+#: src/transit/utils.js:85
+#, javascript-format
+msgid "Start at %s"
+msgstr "Comenceu a %s"
+
+#. Translators: this is an indication of a departure or arrival
+#. * track for a journey leg of public transit leg that is rail-based
 #.
-#: ../src/translations.js:89
+#: src/transit/utils.js:138
 #, javascript-format
-msgctxt "time range list"
-msgid "%s %s %s"
-msgstr "%s %s %s"
+msgid "Track %s"
+msgstr "Pista %s"
 
-#. Translators:
-#. * This is a format string consisting of a part specifying the days for
-#. * which the specified time is applied and the time interval
-#. * specification as the second argument.
-#. * The space between the format place holders could be substituted with
-#. * the appropriate separator or phrase and the ordering of the arguments
-#. * can be rearranged with the %n#s syntax.
-#: ../src/translations.js:120
+#. Translators: this is an indication of a departure or arrival
+#. * track for a journey leg of public transit leg that is a ferry
+#. * quay
+#.
+#: src/transit/utils.js:146
 #, javascript-format
-msgctxt "time range component"
-msgid "%s %s"
-msgstr "%s %s"
+msgid "Quay %s"
+msgstr "Moll %s"
+
+#. Translators: this is an indication of a departure or arrival
+#. * track for a journey leg of public transit leg that is an airport
+#. * gate
+#.
+#: src/transit/utils.js:152
+#, javascript-format
+msgid "Gate %s"
+msgstr "Porta %s"
+
+#. Translators: this is an indication of a track/stop position
+#. * change for a journey leg of public transit leg that is rail-based
+#.
+#: src/transit/utils.js:162
+msgid "Departure track changed"
+msgstr "S'ha canviat la pista d'eixida"
+
+#. Translators: this is an indication of a track/stop position
+#. * change for a journey leg of public transit leg that e.g. a bus stop
+#. * "stop position"
+#.
+#: src/transit/utils.js:168
+msgid "Departure stop position changed"
+msgstr "S'ha canviat la posició d'aturada d'eixida"
+
+#. Translators: this is an indication of a track/stop position
+#. * change for a journey leg of public transit leg that is a ferry
+#. * quay
+#.
+#: src/transit/utils.js:174
+msgid "Departure quay changed"
+msgstr "S'ha canviat el moll d'eixida"
+
+#. Translators: this is an indication of a track/stop position
+#. * change for a journey leg of public transit leg that is an airport
+#. * gate
+#.
+#: src/transit/utils.js:180
+msgid "Departure gate changed"
+msgstr "S'ha canviat la porta d'eixida"
+
+#: src/transitJunctureRow.js:78
+msgid "Hide information"
+msgstr "Amaga la informació"
+
+#: src/transitJunctureRow.js:106
+#, javascript-format
+msgctxt ""
+"Label showing departure/arrival track and adjecent station/stop name with "
+"distance"
+msgid "%1s, %2s (%3s)"
+msgstr "%1s, %2s (%3s)"
+
+#: src/transitJunctureRow.js:114
+#, javascript-format
+msgctxt "Label showing adjecent station/stop name with distance"
+msgid "%1s (%2s)"
+msgstr "%1s (%2s)"
+
+#: src/transitLegHeader.js:125
+msgid "Hide intermediate stops and information"
+msgstr "Oculta les parades intermèdies i informació"
+
+#: src/transitLegHeader.js:126
+msgid "Hide walking instructions"
+msgstr "Oculta les instruccions a peu"
+
+#: src/transitLegHeader.js:128
+msgid "Show intermediate stops and information"
+msgstr "Mostra les parades intermèdies i informació"
+
+#: src/transitLegHeader.js:129
+msgid "Show walking instructions"
+msgstr "Mostra les instruccions a peu"
+
+#: src/transitMoreRow.js:37
+msgid "Load earlier alternatives"
+msgstr "Carrega les alternatives anteriors"
+
+#: src/transitMoreRow.js:39
+msgid "Load later alternatives"
+msgstr "Carrega les alternatives posteriors"
+
+#: src/transitMoreRow.js:52
+msgid "No earlier alternatives found."
+msgstr "No s'han trobat alternatives anteriors."
+
+#: src/transitMoreRow.js:54
+msgid "No later alternatives found."
+msgstr "No s'han trobat alternatives posteriors."
+
+#.
+#. * Translators: this is a format string giving the equivalent to
+#. * "may 29" according to the current locale's convensions.
+#.
+#: src/transitOptionsPanel.js:208
+msgctxt "month-day-date"
+msgid "%b %e"
+msgstr "%e %b"
+
+#: src/translations.js:55
+msgid "Around the clock"
+msgstr "Tot el dia"
+
+#: src/translations.js:57
+msgid "From sunrise to sunset"
+msgstr "Des de l'alba fins al capvespre"
 
 #. Translators:
 #. * This represents a format string consisting of two day interval
@@ -1440,7 +2556,7 @@ msgstr "%s %s"
 #. * place holder.
 #. * The separator (,) could be replaced with a translated variant or
 #. * a phrase if appropriate.
-#: ../src/translations.js:152
+#: src/translations.js:123
 #, javascript-format
 msgctxt "day interval list"
 msgid "%s,%s"
@@ -1455,32 +2571,32 @@ msgstr "%s,%s"
 #. * %s place holder.
 #. * The separator (,) could be replaced with a translated variant or
 #. * a phrase if appropriate.
-#: ../src/translations.js:166
+#: src/translations.js:137
 #, javascript-format
 msgctxt "day interval list"
 msgid "%s,%s,%s"
 msgstr "%s,%s,%s"
 
-#: ../src/translations.js:185
-msgid "every day"
-msgstr "cada dia"
+#: src/translations.js:156
+msgid "Every day"
+msgstr "Tots els dies"
 
 #. Translators:
 #. * This represents a range of days with a starting and ending day.
 #.
-#: ../src/translations.js:197
+#: src/translations.js:168
 #, javascript-format
 msgctxt "day range"
 msgid "%s-%s"
 msgstr "%s-%s"
 
-#: ../src/translations.js:208
-msgid "public holidays"
-msgstr "festius"
+#: src/translations.js:179
+msgid "Public holidays"
+msgstr "Dies festius"
 
-#: ../src/translations.js:210
-msgid "school holidays"
-msgstr "vacances escolars"
+#: src/translations.js:181
+msgid "School holidays"
+msgstr "Vacances escolars"
 
 #. Translators:
 #. * This is a list with two time intervals, such as:
@@ -1490,13 +2606,13 @@ msgstr "vacances escolars"
 #. * the translation. The order of the arguments can be rearranged
 #. * using the %n$s syntax.
 #.
-#: ../src/translations.js:250
+#: src/translations.js:221
 #, javascript-format
 msgctxt "time interval list"
 msgid "%s, %s"
 msgstr "%s, %s"
 
-#: ../src/translations.js:264
+#: src/translations.js:235
 msgid "not open"
 msgstr "sense obrir"
 
@@ -1507,130 +2623,87 @@ msgstr "sense obrir"
 #. * translation as needed. The order of the arguments can be rearranged
 #. * using the %n$s syntax.
 #.
-#: ../src/translations.js:279
+#: src/translations.js:250
 #, javascript-format
 msgctxt "time interval"
 msgid "%s-%s"
 msgstr "%s-%s"
 
-#. Translators:
-#. * This means a a place where you can plug in your laptop with ethernet.
-#.
-#: ../src/translations.js:345
-msgid "wired"
-msgstr "amb fil"
-
-#. Translators:
-#. * Like internet cafe or library where the computer is given.
-#.
-#: ../src/translations.js:350
-msgid "terminal"
-msgstr "terminal"
-
-#. Translators:
-#. * This means there is personnel which helps you in case of problems.
-#.
-#: ../src/translations.js:355
-msgid "service"
-msgstr "servei"
+#: src/translations.js:287
+msgid "Bahá'í"
+msgstr "Bahá'í"
 
 #. Translators: Accuracy of user location information
-#: ../src/utils.js:231
+#: src/utils.js:263
 msgid "Unknown"
 msgstr "Desconeguda"
 
 #. Translators: Accuracy of user location information
-#: ../src/utils.js:234
+#: src/utils.js:266
 msgid "Exact"
 msgstr "Exacte"
 
-#: ../src/utils.js:337
+#. Translators: this is a duration with only hours, using
+#. * an abbreviation for hours, corresponding to 'h' in English
+#.
+#: src/utils.js:322
 #, javascript-format
-msgid "%f h"
-msgstr "%f h"
+msgid "%s h"
+msgstr "%s h"
 
-#: ../src/utils.js:339
+#. Translators: this is a duration with hours and minutes parts
+#. * using abbreviations for hours and minutes, corresponding to 'h'
+#. * and 'min' in English. The minutes has appropriate plural variations
+#.
+#: src/utils.js:328
 #, javascript-format
-msgid "%f min"
-msgstr "%f min"
+msgid "%s h %s min"
+msgid_plural "%s h %s min"
+msgstr[0] "%s h %s min"
+msgstr[1] "%s h %s min"
 
-#: ../src/utils.js:341
+#. Translators: this is a duration with minutes part
+#. * using abbreviation for minutes, corresponding to 'min' in English
+#. * with appropriate plural variations
+#.
+#: src/utils.js:335
 #, javascript-format
-msgid "%f s"
-msgstr "%f s"
+msgid "%s min"
+msgid_plural "%s min"
+msgstr[0] "%s min"
+msgstr[1] "%s min"
 
-#. Translators: This is a distance measured in kilometers
-#: ../src/utils.js:352
+#. Translators: this is a duration of less than one minute
+#. * with seconds using an abbreviation for seconds, corresponding to
+#. * 's' in English with appropriate plural forms
+#.
+#: src/utils.js:341
 #, javascript-format
-msgid "%s km"
-msgstr "%s km"
-
-#. Translators: This is a distance measured in meters
-#: ../src/utils.js:355
-#, javascript-format
-msgid "%s m"
-msgstr "%s m"
+msgid "%s s"
+msgid_plural "%s s"
+msgstr[0] "%s s"
+msgstr[1] "%s s"
 
 #. Translators: This is a distance measured in miles
-#: ../src/utils.js:363
+#: src/utils.js:353
 #, javascript-format
 msgid "%s mi"
 msgstr "%s mi"
 
 #. Translators: This is a distance measured in feet
-#: ../src/utils.js:366
+#: src/utils.js:356
 #, javascript-format
 msgid "%s ft"
 msgstr "%s ft"
 
-#~ msgid "%f km"
-#~ msgstr "%f km"
+#. Translators: This is a distance measured in kilometers
+#: src/utils.js:364
+#, javascript-format
+msgid "%s km"
+msgstr "%s km"
 
-#~ msgid "%f m"
-#~ msgstr "%f m"
-
-#~ msgid "%f mi"
-#~ msgstr "%f milles"
-
-#~ msgid "%f ft"
-#~ msgstr "%f peus"
-
-#~ msgid "Position not found"
-#~ msgstr "No s'ha trobat la posició."
-
-#~ msgid "Edit Location"
-#~ msgstr "Edita ubicació"
-
-#~ msgid "Country code: %s"
-#~ msgstr "Codi de país: %s"
-
-#~ msgid "Population: %s"
-#~ msgstr "Població: %s"
-
-#~ msgid "Wheelchair access: %s"
-#~ msgstr "Accés amb cadira de rodes: %s"
-
-#~ msgid "Failed to parse GeoJSON file"
-#~ msgstr "S'ha produït un error en analitzar el fitxer GeoJSON"
-
-#~ msgid "Last known location and accuracy"
-#~ msgstr "L'última ubicació coneguda i la precisió"
-
-#~ msgid ""
-#~ "Last known location (latitude and longitude in degrees) and accuracy (in "
-#~ "meters)."
-#~ msgstr ""
-#~ "L'última ubicació coneguda (latitud i longitud en graus) i la precisió "
-#~ "(en metres)."
-
-#~ msgid "Description of last known location of user."
-#~ msgstr "Descripció de l'última ubicació coneguda de l'usuari."
-
-#~ msgid "Whether the last known location was set manually by the user."
-#~ msgstr "Si l'última ubicació coneguda l'ha definit manualment l'usuari."
-
-#~ msgid "I’m here!"
-#~ msgstr "Sóc aquí!"
-
-#~ msgid "%f km²"
-#~ msgstr "%f km²"
+#. Translators: This is a distance measured in meters
+#: src/utils.js:367
+#, javascript-format
+msgid "%s m"
+msgstr "%s m"
