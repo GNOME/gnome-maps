@@ -17,6 +17,7 @@
  * with GNOME Maps; if not, see <http://www.gnu.org/licenses/>.
  *
  * Author: Damián Nohales <damiannohales@gmail.com>
+ * Author: Teddy Odhiambo Alem <oteddy18@gmail.com>
  */
 
 import gettext from 'gettext';
@@ -34,6 +35,7 @@ const Format = imports.format;
 import {Application} from './application.js';
 import * as Gfx from './gfx.js';
 import * as HVT from './transit/hvt.js';
+import * as OpeningHours from './openingHours.js';
 import {Overpass} from './overpass.js';
 import OpenLocationCode from './openlocationcode/openlocationcode.js';
 import { getTypeNameForPlace } from './osmTypes.js';
@@ -788,9 +790,16 @@ export class PlaceView extends Gtk.Box {
         }
 
         if (place.openingHours) {
-            content.push({ label: _("Opening hours"),
-                           icon: 'emoji-recent-symbolic',
-                           grid: Translations.translateOpeningHours(place.openingHours) });
+          const status = OpeningHours.evaluateOpeningHours(
+              place.openingHours,
+              place.location?.latitude,
+              place.location?.longitude
+          );
+
+          content.push({ label: _("Opening hours"),
+                         icon: 'emoji-recent-symbolic',
+                         status,
+                         grid: Translations.translateOpeningHours(place.openingHours) });
         }
 
         switch(place.internetAccess) {
@@ -971,7 +980,7 @@ export class PlaceView extends Gtk.Box {
     }
 
     _attachContent(content) {
-        content.forEach(({ type, label, icon, linkUrl, info, grid, selectable = false }) => {
+        content.forEach(({ type, label, icon, linkUrl, info, grid, status, selectable = false }) => {
             let box = this._addBox();
 
             if (icon) {
@@ -1008,6 +1017,39 @@ export class PlaceView extends Gtk.Box {
                                        hexpand:     true,
                                        valign:      Gtk.Align.START });
                 const firstColGroup = new Gtk.SizeGroup({ mode: Gtk.SizeGroupMode.HORIZONTAL });
+            
+            if (status) {
+                const statusBox = new Gtk.Box({
+                      orientation: Gtk.Orientation.HORIZONTAL,
+                      spacing: 6,
+                });
+
+                const statusLabel = new Gtk.Label({
+                      label: status.label,
+                      halign: Gtk.Align.START,
+                });
+                statusLabel.add_css_class('heading');
+
+                if (status.state === OpeningHours.OpenState.OPEN)
+                    statusLabel.add_css_class('success');
+                else if (status.state === OpeningHours.OpenState.CLOSING_SOON)
+                    statusLabel.add_css_class('warning');
+                else if (status.state === OpeningHours.OpenState.CLOSED)
+                    statusLabel.add_css_class('error');
+
+                statusBox.append(statusLabel);
+
+                if (status.sublabel) {
+                    const subLabel = new Gtk.Label({
+                        label: `· ${status.sublabel}`,
+                        halign: Gtk.Align.START,
+                    });
+                    subLabel.add_css_class('dim-label');
+                    statusBox.append(subLabel);
+                }
+
+                widget.append(statusBox);
+            }
 
                 for (let i = 0; i < grid.length; i++) {
                     let row = grid[i];
