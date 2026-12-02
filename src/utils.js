@@ -18,6 +18,7 @@
  *
  * Author: Cosimo Cecchi <cosimoc@redhat.com>
  *         Zeeshan Ali (Khattak) <zeeshanak@gnome.org>
+ *          Teddy Odhiambo Alem <oteddy18@gmail.com>
  */
 
 import gettext from 'gettext';
@@ -425,6 +426,12 @@ export function getCountryCodeForCoordinates(lat, lon) {
     let location = GWeather.Location.new_detached('', null, lat, lon);
 
     return location.get_country();
+}
+
+export function getTimeZoneForCoordinates(lat, lon) {
+    let location = GWeather.Location.new_detached('', null, lat, lon);
+
+    return location?.get_timezone() ?? null;
 }
 
 /* Determines whether a URI is valid and its scheme is HTTP or HTTPS. */
