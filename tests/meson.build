@@ -1,5 +1,5 @@
 tests = ['addressTest', 'boundingBoxTest', 'colorTest', 'downloadsTest', 'epafTest',
-         'mapColorSchemeTest', 'mapStyleTest', 'osmNamesTest', 'placeIconsTest',
+         'mapColorSchemeTest', 'mapStyleTest', 'openingHoursTest', 'osmNamesTest', 'placeIconsTest',
          'placeStoreTest', 'placeZoomTest', 'timeTest', 'translationsTest',
          'utilsTest', 'urisTest', 'wikipediaTest']
 
