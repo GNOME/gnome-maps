@@ -35,6 +35,13 @@ export class IconMarker extends MapMarker {
         this.child = this._image;
     }
 
+    setHighlighted(highlighted) {
+        if (highlighted)
+            this.add_css_class('highlighted-marker');
+        else
+            this.remove_css_class('highlighted-marker');
+    }
+
     _paintableFromIconName(name, size, color) {
         let display = Gdk.Display.get_default();
         let theme = Gtk.IconTheme.get_for_display(display);
