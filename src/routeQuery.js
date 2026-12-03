@@ -210,8 +210,25 @@ export class RouteQuery extends GObject.Object {
             point.place = null;
         });
         this._latest = null;
+        this._hoveredPoint = null;
         this.thaw_notify();
         this.emit('reset');
+    }
+
+    hoverPoint(point) {
+        if (this._hoveredPoint === point)
+            return;
+
+        this._hoveredPoint = point;
+        this.emit('point-hovered', point);
+    }
+
+    unhoverPoint(point) {
+        if (this._hoveredPoint !== point)
+            return;
+
+        this._hoveredPoint = null;
+        this.emit('point-unhovered');
     }
 
     refresh() {
@@ -237,6 +254,8 @@ GObject.registerClass({
         'reset': { },
         'point-added': { param_types: [GObject.TYPE_OBJECT, GObject.TYPE_INT] },
         'point-removed': { param_types: [GObject.TYPE_OBJECT, GObject.TYPE_INT] },
+        'point-hovered': { param_types: [GObject.TYPE_OBJECT] },
+        'point-unhovered': {},
         'run': { },
         'cancel': {},
         'refresh': {}
