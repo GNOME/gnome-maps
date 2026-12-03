@@ -183,6 +183,8 @@ export class RouteView extends Gtk.Box {
         routeEntry.entry.connect('notify::place', () => {
             this._onRouteEntrySelectedPlace(routeEntry.entry);
         });
+        routeEntry.connect('hovered', () => this._query.hoverPoint(point));
+        routeEntry.connect('unhovered', () => this._query.unhoverPoint(point));
         this._entryList.insert(routeEntry, index);
 
         if (type === RouteEntry.Type.FROM) {
