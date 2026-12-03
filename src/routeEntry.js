@@ -79,6 +79,11 @@ export class RouteEntry extends Gtk.Grid {
             this.entry.placeholder_text = _("To");
             break;
         }
+
+        const motionController = new Gtk.EventControllerMotion();
+        motionController.connect('enter', () => this.emit('hovered'));
+        motionController.connect('leave', () => this.emit('unhovered'));
+        this.add_controller(motionController);
     }
 
     get button() {
@@ -129,5 +134,9 @@ GObject.registerClass({
     Template: 'resource:///org/gnome/Maps/ui/route-entry.ui',
     Children: [ 'icon' ],
     InternalChildren: [ 'entryGrid',
-                        'button' ]
+                        'button' ],
+    Signals: {
+        'hovered': {},
+        'unhovered': {},
+    }
 }, RouteEntry);
