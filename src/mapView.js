@@ -414,7 +414,15 @@ export class MapView extends Gtk.Overlay {
             this.routingOpen = query.isValid();
             this._clearRouteLayers();
             this._instructionMarkerLayer.remove_all();
+            this._destinationMarkers?.clear();
+            this._highlightedMarker = null;
             this.routeShowing = false;
+        });
+        query.connect('point-hovered', (obj, point) => {
+            this._highlightDestinationMarker(point);
+        });
+        query.connect('point-unhovered', () => {
+            this._unhighlightDestinationMarker();
         });
 
         query.connect('notify::points', () => {
@@ -1072,6 +1080,23 @@ export class MapView extends Gtk.Overlay {
         this.gotoBBox(route.bbox);
     }
 
+    _highlightDestinationMarker(point) {
+        this._unhighlightDestinationMarker();
+
+        const marker = this._destinationMarkers?.get(point);
+        if (marker) {
+            marker.setHighlighted(true);
+            this._highlightedMarker = marker;
+        }
+    }
+
+    _unhighlightDestinationMarker() {
+        if (this._highlightedMarker) {
+            this._highlightedMarker.setHighlighted(false);
+            this._highlightedMarker = null;
+        }
+    }
+
     _showDestinationTurnpoints() {
         let route = Application.routingDelegator.route;
         let query = Application.routeQuery;
@@ -1079,12 +1104,16 @@ export class MapView extends Gtk.Overlay {
 
         this._instructionMarkerLayer.remove_all();
         this._turnPointMarker = null;
+        this._destinationMarkers = new Map();
+        this._highlightedMarker = null;
         route.turnPoints.forEach((turnPoint) => {
             if (turnPoint.isStop()) {
                 let queryPoint = query.filledPoints[pointIndex];
                 let destinationMarker =
                     this._createDestinationMarker(turnPoint, queryPoint, query);
                 this._instructionMarkerLayer.add_marker(destinationMarker);
+                if (queryPoint)
+                    this._destinationMarkers.set(queryPoint, destinationMarker);
                 pointIndex++;
             }
         }, this);
