@@ -159,7 +159,7 @@ export class Navigator extends GObject.Object {
             const match = NavGeometry.matchToPath(this._path,
                                                   turnPoint.coordinate.latitude,
                                                   turnPoint.coordinate.longitude,
-                                                  hint, 50);
+                                                  hint);
 
             hint = match.segmentIndex;
             return this._cumulative[match.segmentIndex] + match.alongSegment;
