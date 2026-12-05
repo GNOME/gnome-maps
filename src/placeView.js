@@ -160,6 +160,10 @@ export class PlaceView extends Gtk.Box {
         this._departuresArrivalsRetryButton.connect('clicked', () => {
             this._onDeparturesArrivalsRetry();
         });
+
+        this._copyAddressButton.connect('clicked', () => {
+            this.get_clipboard().set(this._addressLabel.label);
+        });
     }
 
     _getRouteTypeForSelectedToggle() {
@@ -251,9 +255,9 @@ export class PlaceView extends Gtk.Box {
         });
         if (address.length > 0) {
             this._addressLabel.label = address.join('\n');
-            this._addressLabel.show();
+            this._addressBox.visible = true;
         } else {
-            this._addressLabel.hide();
+            this._addressBox.visible = false;
         }
 
         const title = formatter.title;
@@ -656,20 +660,26 @@ export class PlaceView extends Gtk.Box {
                                info: _("Accuracy: %s").format(accuracyDescription) });
         }
 
-        content.push({ label: _("Plus Code"),
-                       icon: 'open-location-code-symbolic',
-                       info: OpenLocationCode.isValid(place.openLocationCode)
-                                ? place.openLocationCode
-                                : OpenLocationCode.encode(place.location.latitude,
-                                                          place.location.longitude),
-                       selectable: true });
+        const olc = OpenLocationCode.isValid(place.openLocationCode) ?
+                    place.openLocationCode :
+                    OpenLocationCode.encode(place.location.latitude,
+                                            place.location.longitude)
+
+        content.push({ label:          _("Plus Code"),
+                       icon:           'open-location-code-symbolic',
+                       info:           olc,
+                       selectable:     true,
+                       rawText:        olc,
+                       showCopyButton: true });
 
         if (place.website) {
             if (Utils.isValidWebsite(place.website)) {
-                content.push({ label: _("Website"),
-                               icon: 'web-browser-symbolic',
-                               info: GLib.markup_escape_text(place.website, -1),
-                               linkUrl: place.website });
+                content.push({ label:          _("Website"),
+                               icon:           'web-browser-symbolic',
+                               info:           GLib.markup_escape_text(place.website, -1),
+                               linkUrl:        place.website,
+                               rawText:        place.website,
+                               showCopyButton: true });
             }
         }
 
@@ -682,7 +692,9 @@ export class PlaceView extends Gtk.Box {
              */
             let phone = { label: _("Phone number"),
                           icon: 'phone-oldschool-symbolic',
-                          info: LRM + GLib.markup_escape_text(place.phone, -1) };
+                          info: LRM + GLib.markup_escape_text(place.phone, -1),
+                          rawText: place.phone,
+                          showCopyButton: true };
 
             /* if we're running in a sandbox (Flatpak or Snap), assume
              * we have some app that can handle tel: URIs, as we can't
@@ -699,10 +711,12 @@ export class PlaceView extends Gtk.Box {
         }
 
         if (place.email && Utils.isValidEmail(place.email)) {
-            content.push({ label: _("Email"),
-                           icon: 'mail-unread-symbolic',
-                           info: GLib.markup_escape_text(place.email, -1),
-                           linkUrl: `mailto:${place.email}` });
+            content.push({ label:          _("Email"),
+                           icon:           'mail-unread-symbolic',
+                           info:           GLib.markup_escape_text(place.email, -1),
+                           linkUrl:        `mailto:${place.email}`,
+                           rawText:        place.email,
+                           showCopyButton: true });
         }
 
         if (place.floor) {
@@ -980,12 +994,14 @@ export class PlaceView extends Gtk.Box {
     }
 
     _attachContent(content) {
-        content.forEach(({ type, label, icon, linkUrl, info, grid, status, selectable = false }) => {
+        content.forEach(({ type, label, icon, linkUrl, info, grid, status,
+                           selectable = false, showCopyButton = false,
+                           rawText }) => {
             let box = this._addBox();
 
             if (icon) {
                 let widget = new Gtk.Image({ icon_name: icon,
-                                             valign: Gtk.Align.START,
+                                             valign: Gtk.Align.CENTER,
                                              halign: Gtk.Align.END });
 
                 if (label) {
@@ -1102,6 +1118,20 @@ export class PlaceView extends Gtk.Box {
             }
 
             box.append(widget);
+
+            if (showCopyButton && rawText) {
+                const copyButton =
+                    new Gtk.Button({ icon_name:    'edit-copy-symbolic',
+                                     tooltip_text: _("Copy") });
+
+                copyButton.connect('clicked', () => {
+                    widget.get_clipboard().set(rawText);
+                });
+                copyButton.add_css_class('flat');
+
+                box.append(copyButton);
+            }
+
         });
     }
 
@@ -1265,7 +1295,9 @@ GObject.registerClass({
         'secondarySourceIcon',
         'sourceLabel',
         'sourceBox',
+        'addressBox',
         'addressLabel',
+        'copyAddressButton',
         'mainStack',
         'content',
         'placeButtons',

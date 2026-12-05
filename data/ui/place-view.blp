@@ -103,12 +103,29 @@ template $Gjs_PlaceView: Box {
           }
         }
 
-        Label addressLabel {
-          halign: start;
-          xalign: 0;
-          use-markup: true;
-          wrap: true;
+        Box addressBox {
+          orientation: horizontal;
+
+          Label addressLabel {
+            halign: start;
+            xalign: 0;
+            use-markup: true;
+            wrap: true;
+            selectable: true;
+          }
+
+          Button copyAddressButton {
+            icon-name: "edit-copy-symbolic";
+            halign: end;
+            hexpand: true;
+            tooltip-text: _("Copy");
+
+            styles [
+              "flat",
+            ]
+          }
         }
+
 
         Box placeButtons {
           orientation: vertical;
