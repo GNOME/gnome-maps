@@ -389,6 +389,8 @@ export class MapView extends Gtk.Overlay {
             this._clearRouteLayers();
             this._instructionMarkerLayer.remove_all();
             this._turnPointMarker = null;
+            this._destinationMarkers?.clear();
+            this._highlightedMarker = null;
             this.routeShowing = false;
         });
         transitPlan.connect('itinerary-selected', (obj, itinerary) => {
@@ -399,6 +401,8 @@ export class MapView extends Gtk.Overlay {
             this._clearRouteLayers();
             this._instructionMarkerLayer.remove_all();
             this._turnPointMarker = null;
+            this._destinationMarkers?.clear();
+            this._highlightedMarker = null;
             this.routeShowing = false;
         });
         transitPlan.connect('itinerary-hovered', (obj, itinerary) => {
@@ -1192,11 +1196,14 @@ export class MapView extends Gtk.Overlay {
 
     _showTransitItinerary(itinerary) {
         const styleManager = Adw.StyleManager.get_default();
+        const filledPoints = Application.routeQuery.filledPoints;
 
         this.gotoBBox(itinerary.bbox);
         this._drawTransitItinerary(itinerary);
         this._instructionMarkerLayer.remove_all();
         this._turnPointMarker = null;
+        this._destinationMarkers = new Map();
+        this._highlightedMarker = null;
 
         itinerary.legs.forEach((leg, index) => {
             let previousLeg = index === 0 ? null : itinerary.legs[index - 1];
@@ -1213,6 +1220,8 @@ export class MapView extends Gtk.Overlay {
             }
 
             this._instructionMarkerLayer.add_marker(start);
+            if (index === 0 && filledPoints[0])
+                this._destinationMarkers.set(filledPoints[0], start);
         });
 
         /* add arrival marker */
@@ -1220,6 +1229,8 @@ export class MapView extends Gtk.Overlay {
         let arrival = new TransitArrivalMarker({ leg: lastLeg,
                                                  mapView: this });
         this._instructionMarkerLayer.add_marker(arrival);
+        if (filledPoints.length > 1 && filledPoints.last())
+            this._destinationMarkers.set(filledPoints.last(), arrival);
 
         this.routingOpen = true;
     }
