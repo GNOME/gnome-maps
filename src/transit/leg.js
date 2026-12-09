@@ -34,7 +34,8 @@ export class Leg {
                   scheduledArrival, polyline, from, to, intermediateStops,
                   headsign, isTransit, walkingInstructions, distance, duration,
                   departureTrack, scheduledDepartureTrack,
-                  arrivalTrack, scheduledArrivalTrack }) {
+                  arrivalTrack, scheduledArrivalTrack, reservation,
+                  bikesAllowed, wheelchairAccessible }) {
         this._route = route;
         this._departure = departure;
         this._scheduledDeparture = scheduledDeparture;
@@ -53,6 +54,9 @@ export class Leg {
         this._scheduledDepartureTrack = scheduledDepartureTrack;
         this._arrivalTrack = arrivalTrack;
         this._scheduledArrivalTrack = scheduledArrivalTrack;
+        this._reservation = reservation;
+        this._bikesAllowed = bikesAllowed;
+        this._wheelchairAccessible = wheelchairAccessible;
         this.bbox = this._createBBox();
     }
 
@@ -133,6 +137,18 @@ export class Leg {
 
     get scheduledArrivalTrack() {
         return this._scheduledArrivalTrack;
+    }
+
+    get reservation() {
+        return this._reservation;
+    }
+
+    get bikesAllowed() {
+        return this._bikesAllowed;
+    }
+
+    get wheelchairAccessible() {
+        return this._wheelchairAccessible;
     }
 
     // create polyline from intermediate stops, or start and arrival coordinates
