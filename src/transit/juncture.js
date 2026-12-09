@@ -25,7 +25,8 @@
  */
 export class Juncture {
     constructor({ route, place, designation, time, scheduledTime, track,
-                  scheduledTrack }) {
+                  scheduledTrack, reservation, bikesAllowed,
+                  wheelchairAccessible }) {
         this._route = route;
         this._place = place;
         this._designation = designation;
@@ -33,6 +34,9 @@ export class Juncture {
         this._scheduledTime = scheduledTime;
         this._track = track;
         this._scheduledTrack = scheduledTrack;
+        this._reservation = reservation;
+        this._bikesAllowed = bikesAllowed;
+        this._wheelchairAccessible = wheelchairAccessible;
     }
 
     get route() {
@@ -66,5 +70,17 @@ export class Juncture {
 
     get isArrival() {
         throw 'needs to be implemented by concrete class';
+    }
+
+    get reservation() {
+        return this._reservation;
+    }
+
+    get bikesAllowed() {
+        return this._bikesAllowed;
+    }
+
+    get wheelchairAccessible() {
+        return this._wheelchairAccessible;
     }
 }
