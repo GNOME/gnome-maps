@@ -329,6 +329,9 @@ export class Motis {
                                               textColor:     this._parseHexColorString(leg.routeTextColor),
                                               realtime:      leg.realTime }) :
                                    undefined;
+        const reservation = leg.reservation === 'COMPULSORY';
+        const bikesAllowed = leg.bikesAllowed;
+        const wheelchairAccessible = leg.wheelchairAccessible === 'ACCESSIBLE';
 
         return new Leg({ isTransit:               isTransit,
                          duration:                leg.duration,
@@ -347,7 +350,10 @@ export class Motis {
                          departureTrack:          from.track,
                          scheduledDepartureTrack: from.scheduledTrack,
                          arrivalTrack:            to.track,
-                         scheduledArrivalTrack:   to.scheduledTrack });
+                         scheduledArrivalTrack:   to.scheduledTrack,
+                         reservation:             reservation,
+                         bikesAllowed:            bikesAllowed,
+                         wheelchairAccessible:    wheelchairAccessible });
     }
 
     _getStraightDistance(from, to) {
@@ -460,21 +466,31 @@ export class Motis {
             Time.parseDateTime(isArrival ? stopTime.place.scheduledArrival :
                                            stopTime.place.scheduledDeparture,
                                tz);
+        const reservation = stopTime.reservation === 'COMPULSORY';
+        const bikesAllowed = stopTime.bikesAllowed;
+        const wheelchairAccessible =
+            stopTime.wheelchairAccessible === 'ACCESSIBLE';
 
-        return isArrival ? new Arrival({ route:          route,
-                                         place:          place,
-                                         designation:    designation,
-                                         time:           time,
-                                         scheduledTime:  scheduledTime,
-                                         track:          track,
-                                         scheduledTrack: scheduledTrack }) :
-                           new Departure({ route:          route,
-                                           place:          place,
-                                           designation:    designation,
-                                           time:           time,
-                                           scheduledTime:  scheduledTime,
-                                           track:          track,
-                                           scheduledTrack: scheduledTrack });
+        return isArrival ? new Arrival({ route:                route,
+                                         place:                place,
+                                         designation:          designation,
+                                         time:                 time,
+                                         scheduledTime:        scheduledTime,
+                                         track:                track,
+                                         scheduledTrack:       scheduledTrack,
+                                         reservation:          reservation,
+                                         bikesAllowed:         bikesAllowed,
+                                         wheelchairAccessible: wheelchairAccessible }) :
+                           new Departure({ route:                route,
+                                           place:                place,
+                                           designation:          designation,
+                                           time:                 time,
+                                           scheduledTime:        scheduledTime,
+                                           track:                track,
+                                           scheduledTrack:       scheduledTrack,
+                                           reservation:          reservation,
+                                           bikesAllowed:         bikesAllowed,
+                                           wheelchairAccessible: wheelchairAccessible });
 
     }
 
