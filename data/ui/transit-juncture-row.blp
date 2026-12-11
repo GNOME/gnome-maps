@@ -70,16 +70,124 @@ template $Gjs_TransitJunctureRow: ListBoxRow {
         }
       }
 
-      Revealer agencyRevealer {
-        Label agencyLabel {
+      Revealer informationRevealer {
+        Box {
+          orientation: vertical;
+          spacing: 6;
+
+          Label agencyLabel {
+            visible: false;
+            margin-end: 12;
+            margin-top: 6;
+            margin-bottom: 6;
+            use-markup: true;
+            halign: start;
+            hexpand: true;
+            ellipsize: end;
+          }
+
+          Box reservationBox {
+            orientation: horizontal;
+            spacing: 6;
+            visible: false;
+
+            Image {
+              pixel-size: 16;
+              icon-name: "ticket-symbolic";
+
+              styles [
+                "sidebar-icon",
+              ]
+            }
+            Label {
+              label: _("Reservation required");
+
+              styles [
+                "dimmed",
+                "caption",
+              ]
+            }
+          }
+
+          Box wheelchairAccessibleBox {
+            orientation: horizontal;
+            spacing: 6;
+            visible: false;
+
+            Image {
+              pixel-size: 16;
+              icon-name: "wheelchair-symbolic";
+
+              styles [
+                "sidebar-icon",
+              ]
+            }
+            Label {
+              label: _("Wheelchair accessible");
+
+              styles [
+                "dimmed",
+                "caption",
+              ]
+            }
+          }
+
+          Box bikesAllowedBox {
+            orientation: horizontal;
+            spacing: 6;
+            visible: false;
+
+            Image {
+              pixel-size: 16;
+              icon-name: "cycling-symbolic";
+
+              styles [
+                "sidebar-icon",
+              ]
+            }
+            Label {
+              label: _("Bicycles allowed");
+
+              styles [
+                "dimmed",
+                "caption",
+              ]
+            }
+          }
+        }
+      }
+
+      Box infoBox {
+        orientation: horizontal;
+        spacing: 6;
+        visible: false;
+
+        Image reservationImage {
+          pixel-size: 16;
+          icon-name: "ticket-symbolic";
           visible: false;
-          margin-end: 12;
-          margin-top: 6;
-          margin-bottom: 6;
-          use-markup: true;
-          halign: start;
-          hexpand: true;
-          ellipsize: end;
+
+          styles [
+            "sidebar-icon",
+          ]
+        }
+        Image wheelchairAccessibleImage {
+          pixel-size: 16;
+          icon-name: "wheelchair-symbolic";
+          visible: false;
+
+          styles [
+            "sidebar-icon",
+          ]
+        }
+        Image bikesAllowedImage {
+          pixel-size: 16;
+          icon-name: "cycling-symbolic";
+          visible: false;
+
+          styles [
+            "sidebar-icon",
+          ]
         }
       }
     }

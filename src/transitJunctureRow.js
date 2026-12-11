@@ -52,12 +52,25 @@ export class TransitJunctureRow extends Gtk.ListBoxRow {
         this._setTimeLabels();
         this._updateStopLabel();
         this._setAgencyLink();
+        this._updateInformation();
 
         this._expanded = false;
 
         this._buttonPressGesture = new Gtk.GestureSingle();
         this.add_controller(this._buttonPressGesture);
         this._buttonPressGesture.connect('begin', () => this._onPress());
+    }
+
+    _updateInformation() {
+        this._infoBox.visible = this._juncture.reservation ||
+                                this._juncture.wheelchairAccessible ||
+                                this._juncture.bikesAllowed;
+        this._reservationImage.visible = this._juncture.reservation;
+        this._reservationBox.visible = this._juncture.reservation;
+        this._wheelchairAccessibleImage.visible = this._juncture.wheelchairAccessible;
+        this._wheelchairAccessibleBox.visible = this._juncture.wheelchairAccessible;
+        this._bikesAllowedImage.visible = this._juncture.bikesAllowed;
+        this._bikesAllowedBox.visible = this._juncture.bikesAllowed;
     }
 
     _updateExpandArrow() {
@@ -81,7 +94,11 @@ export class TransitJunctureRow extends Gtk.ListBoxRow {
     _onPress() {
         this._expanded = !this._expanded;
         this._updateExpandArrow();
-        this._agencyRevealer.reveal_child = this._expanded;
+        this._informationRevealer.reveal_child = this._expanded;
+        if (this._expanded)
+            this._infoBox.visible = false;
+        else
+            this._updateInformation();
     }
 
     _updateStopLabel() {
@@ -182,6 +199,13 @@ GObject.registerClass({
                        'scheduledTimeLabel',
                        'stopLabel',
                        'expandArrow',
-                       'agencyRevealer',
-                       'agencyLabel']
+                       'informationRevealer',
+                       'agencyLabel',
+                       'infoBox',
+                       'reservationImage',
+                       'wheelchairAccessibleImage',
+                       'bikesAllowedImage',
+                       'reservationBox',
+                       'wheelchairAccessibleBox',
+                       'bikesAllowedBox']
 }, TransitJunctureRow);
