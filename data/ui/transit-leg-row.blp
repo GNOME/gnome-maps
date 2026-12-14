@@ -24,21 +24,142 @@ template $Gjs_TransitLegRow: ListBoxRow {
       }
     }
 
-    Revealer agencyRevealer {
-      Label agencyLabel {
-        visible: false;
-        margin-start: 40;
-        margin-end: 12;
-        margin-top: 6;
-        margin-bottom: 6;
-        use-markup: true;
-        halign: start;
-        hexpand: true;
-        ellipsize: end;
+    Revealer informationRevealer {
+      Box {
+        orientation: vertical;
+        spacing: 3;
+
+        Label agencyLabel {
+          visible: false;
+          margin-start: 40;
+          margin-end: 12;
+          margin-top: 6;
+          margin-bottom: 6;
+          use-markup: true;
+          halign: start;
+          hexpand: true;
+          ellipsize: end;
+        }
+
+        Box reservationBox {
+          orientation: horizontal;
+          spacing: 6;
+          visible: false;
+          margin-start: 40;
+
+          Image {
+            pixel-size: 16;
+            icon-name: "ticket-symbolic";
+
+            styles [
+              "sidebar-icon",
+            ]
+          }
+          Label {
+            label: _("Reservation required");
+
+            styles [
+              "dimmed",
+              "caption",
+            ]
+          }
+        }
+
+        Box wheelchairAccessibleBox {
+          orientation: horizontal;
+          spacing: 6;
+          visible: false;
+          margin-start: 40;
+
+          Image {
+            pixel-size: 16;
+            icon-name: "wheelchair-symbolic";
+
+            styles [
+              "sidebar-icon",
+            ]
+          }
+          Label {
+            label: _("Wheelchair accessible");
+
+            styles [
+              "dimmed",
+              "caption",
+            ]
+          }
+        }
+
+        Box bikesAllowedBox {
+          orientation: horizontal;
+          spacing: 6;
+          visible: false;
+          margin-start: 40;
+
+          Image {
+            pixel-size: 16;
+            icon-name: "cycling-symbolic";
+
+            styles [
+              "sidebar-icon",
+            ]
+          }
+          Label {
+            label: _("Bicycles allowed");
+
+            styles [
+              "dimmed",
+              "caption",
+            ]
+          }
+        }
       }
 
       layout {
         row: 2;
+        column: 0;
+        column-span: 2;
+      }
+    }
+
+    Box infoBox {
+      orientation: horizontal;
+      spacing: 3;
+      visible: false;
+      margin-start: 40;
+
+      Image reservationImage {
+        pixel-size: 16;
+        icon-name: "ticket-symbolic";
+        tooltip-text: _("Reservation required");
+        visible: false;
+
+        styles [
+          "sidebar-icon",
+        ]
+      }
+      Image wheelchairAccessibleImage {
+        pixel-size: 16;
+        icon-name: "wheelchair-symbolic";
+        tooltip-text: _("Wheelchair accessible");
+        visible: false;
+
+        styles [
+          "sidebar-icon",
+        ]
+      }
+      Image bikesAllowedImage {
+        pixel-size: 16;
+        icon-name: "cycling-symbolic";
+        tooltip-text: _("Bicycles allowed");
+        visible: false;
+
+        styles [
+          "sidebar-icon",
+        ]
+      }
+
+      layout {
+        row: 3;
         column: 0;
         column-span: 2;
       }
@@ -50,6 +171,7 @@ template $Gjs_TransitLegRow: ListBoxRow {
       ListBox beforeInstructionList {
         hexpand: true;
         show-separators: false;
+        margin-top: 12;
 
         styles [
           "transit-leg-row-revealer-list",
@@ -57,7 +179,7 @@ template $Gjs_TransitLegRow: ListBoxRow {
       }
 
       layout {
-        row: 3;
+        row: 4;
         column: 0;
         column-span: 2;
       }
@@ -74,7 +196,7 @@ template $Gjs_TransitLegRow: ListBoxRow {
       }
 
       layout {
-        row: 4;
+        row: 5;
         column: 0;
         column-span: 2;
       }
@@ -93,7 +215,7 @@ template $Gjs_TransitLegRow: ListBoxRow {
       }
 
       layout {
-        row: 5;
+        row: 6;
         column: 0;
         column-span: 2;
       }

@@ -138,6 +138,8 @@ export class TransitLegRow extends Gtk.ListBoxRow {
         if (this._hasIntructions())
             this._populateInstructions();
 
+        this._updateInformation();
+
         // Add selection handling to the list row
         const lists = [
             this._beforeInstructionList,
@@ -162,9 +164,22 @@ export class TransitLegRow extends Gtk.ListBoxRow {
         });
     }
 
+    _updateInformation() {
+        this._infoBox.visible = this._leg.reservation ||
+                                this._leg.wheelchairAccessible ||
+                                this._leg.bikesAllowed;
+        this._reservationImage.visible = this._leg.reservation;
+        this._reservationBox.visible = this._leg.reservation;
+        this._wheelchairAccessibleImage.visible = this._leg.wheelchairAccessible;
+        this._wheelchairAccessibleBox.visible = this._leg.wheelchairAccessible;
+        this._bikesAllowedImage.visible = this._leg.bikesAllowed;
+        this._bikesAllowedBox.visible = this._leg.bikesAllowed;
+    }
+
     _onPressHeader() {
         if (this._expanded && !this._direct) {
             this._setExpanded(false);
+            this._updateInformation();
         } else {
             this._mapView.map.go_to_full(this._leg.from.location.latitude,
                                          this._leg.from.location.longitude,
@@ -175,8 +190,9 @@ export class TransitLegRow extends Gtk.ListBoxRow {
     }
 
     _setExpanded(expanded) {
+        this._infoBox.visible = !expanded;
         this._instructionRevealer.reveal_child = expanded;
-        this._agencyRevealer.reveal_child = expanded;
+        this._informationRevealer.reveal_child = expanded;
         this._header.expanded = expanded;
         if (expanded)
             this.set_state_flags(Gtk.StateFlags.CHECKED, false);
@@ -241,8 +257,15 @@ GObject.registerClass({
                        'beforeInstructionList',
                        'instructionList',
                        'afterInstructionList',
-                       'agencyRevealer',
+                       'informationRevealer',
                        'agencyLabel',
+                       'reservationBox',
+                       'wheelchairAccessibleBox',
+                       'bikesAllowedBox',
+                       'infoBox',
+                       'reservationImage',
+                       'wheelchairAccessibleImage',
+                       'bikesAllowedImage',
                        'afterInstructionRevealer',
                        'grid']
 }, TransitLegRow);
