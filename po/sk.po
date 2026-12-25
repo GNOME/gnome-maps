@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gnome-maps master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-maps/issues\n"
-"POT-Creation-Date: 2026-04-04 20:35+0000\n"
+"POT-Creation-Date: 2026-11-24 12:07+0000\n"
 "PO-Revision-Date: 2026-04-10 12:39+0200\n"
 "Last-Translator: Jose Riha <jose1711@gmail.com>\n"
 "Language-Team: Slovak <gnome-sk-list@gnome.org>\n"
@@ -28,7 +28,7 @@ msgstr ""
 #. * overview.
 #.
 #: data/org.gnome.Maps.desktop.in.in:3 data/org.gnome.Maps.metainfo.xml.in.in:6
-#: data/ui/main-window.blp:61 src/application.js:62 src/mainWindow.js:113
+#: data/ui/main-window.blp:36 src/application.js:65 src/mainWindow.js:112
 msgid "Maps"
 msgstr "Mapy"
 
@@ -191,7 +191,8 @@ msgstr "Zobraziť značku polohy"
 
 #: data/org.gnome.Maps.gschema.xml:91
 msgid "Whether to show the user location marker (when location is known)."
-msgstr "Určuje, či sa má zobraziť značka polohy používateľa (keď je poloha známa)."
+msgstr ""
+"Určuje, či sa má zobraziť značka polohy používateľa (keď je poloha známa)."
 
 #: data/org.gnome.Maps.metainfo.xml.in.in:7
 msgid "Find places around the world"
@@ -237,9 +238,32 @@ msgid "Public transit itinerary"
 msgstr "Itinerár verejnej dopravy"
 
 #. developer_name tag deprecated with Appstream 1.0
-#: data/org.gnome.Maps.metainfo.xml.in.in:676
+#: data/org.gnome.Maps.metainfo.xml.in.in:739
+#: data/org.gnome.Maps.metainfo.xml.in.in:741
 msgid "The GNOME Project"
 msgstr "Projekt GNOME"
+
+#: data/org.gnome.Maps.metainfo.xml.in.in:760
+msgid "maps"
+msgstr "mapy"
+
+#: data/org.gnome.Maps.metainfo.xml.in.in:761
+#| msgid "Location Type"
+msgid "location finder"
+msgstr "vyhľadávanie polohy"
+
+#: data/org.gnome.Maps.metainfo.xml.in.in:762
+msgid "place search"
+msgstr "vyhľadávanie miest"
+
+#: data/org.gnome.Maps.metainfo.xml.in.in:763
+#| msgid "Load later alternatives"
+msgid "google maps alternative"
+msgstr "alternatíva k Mapám Google"
+
+#: data/org.gnome.Maps.metainfo.xml.in.in:764
+msgid "free map app"
+msgstr "bezplatná mapová aplikácia"
 
 #: data/ui/context-menu.blp:6
 msgid "Route from Here"
@@ -289,44 +313,34 @@ msgid "Remove Favorite"
 msgstr "Odstrániť obľúbené"
 
 #: data/ui/favorites-popover.blp:10
-msgid "No Favorites"
-msgstr "Žiadne obľúbené"
+msgid "No Starred Places"
+msgstr "Žiadne obľúbené miesta"
 
-#: data/ui/favorites-popover.blp:11
-msgid "Add places to your favorites to get them listed here"
+#. Translators: This referres to the action of "starring" places
+#: data/ui/favorites-popover.blp:12
+#| msgid "Add places to your favorites to get them listed here"
+msgid "Star places to get them listed here"
 msgstr "Pridajte miesta do obľúbených, aby sa tu zobrazili"
 
 #. Translators: This is a tooltip
-#: data/ui/headerbar-left.blp:11 src/geoclue.js:106
-msgid "Current Location"
-msgstr "Súčasné miesto"
+#: data/ui/headerbar-left.blp:11
+msgid "Route Planner"
+msgstr "Plánovač trasy"
 
 #. Translators: This is a tooltip
-#: data/ui/headerbar-left.blp:19
+#: data/ui/headerbar-right.blp:10
 msgid "Layers"
 msgstr "Vrstvy"
 
 #. Translators: This is a tooltip
-#: data/ui/headerbar-right.blp:10
-msgid "Favorites"
-msgstr "Obľúbené"
-
-#. Translators: This is a tooltip
-#: data/ui/headerbar-right.blp:19
-msgid "Route Planner"
-msgstr "Plánovač trasy"
-
-#: data/ui/layers-popover.blp:6
-msgid "Show Scale"
-msgstr "Zobraziť mierku"
-
-#: data/ui/layers-popover.blp:11
-msgid "Show Location Marker"
-msgstr "Zobraziť značku polohy"
+#: data/ui/headerbar-right.blp:18
+#| msgid "Search for places"
+msgid "Starred Places"
+msgstr "Obľúbené miesta"
 
 # dialo title
 #. Translators: This string uses ellipsis character
-#: data/ui/layers-popover.blp:23
+#: data/ui/layers-popover.blp:11
 msgid "Open Shape Layer…"
 msgstr "Otvoriť používateľskú vrstvu…"
 
@@ -339,52 +353,36 @@ msgstr "_Nastaviť účet projektu OpenStreetMap…"
 msgid "_Export as Image…"
 msgstr "_Exportovať ako obrázok…"
 
-#. Translators: This is a submenu for selecting length measurements units
-#: data/ui/main-window.blp:20
-msgid "Measurement Units"
-msgstr "Merné jednotky"
+#: data/ui/main-window.blp:19
+msgid "Preferences"
+msgstr "Predvoľby"
 
-#. Translators: This is a menu item for showing measurements in units corresponding to the system locale
-#: data/ui/main-window.blp:25
-msgid "_System Default"
-msgstr "Predvolené na_stavenie systému"
-
-#. Translators: This a menu item for showing measurements in metric units
-#: data/ui/main-window.blp:32
-msgid "_Metric"
-msgstr "_Metrické"
-
-#. Translators: This is a menu item for showing measurements in imperial units
-#: data/ui/main-window.blp:39
-msgid "_Imperial"
-msgstr "_Imperiálne"
-
-#: data/ui/main-window.blp:49
+#: data/ui/main-window.blp:24
 msgid "_Keyboard Shortcuts"
 msgstr "_Klávesové skratky"
 
-#: data/ui/main-window.blp:55
+#: data/ui/main-window.blp:30
 msgid "_About Maps"
 msgstr "_O aplikácii Mapy"
 
-#: data/ui/main-window.blp:125
+#: data/ui/main-window.blp:100
 msgid "Main Menu"
 msgstr "Hlavná ponuka"
 
 # tooltip
 #. Translators: This is a tooltip
-#: data/ui/main-window.blp:169 src/mainWindow.js:629
+#: data/ui/main-window.blp:144 src/mainWindow.js:643
 msgid "View Place Information"
 msgstr "Zobrazí informácie o mieste"
 
 # tooltip
 #. Translators: This is a tooltip
-#: data/ui/main-window.blp:178
+#: data/ui/main-window.blp:153
 msgid "Print Route"
 msgstr "Vytlačí trasu"
 
 #. Translators: This is a tooltip
-#: data/ui/main-window.blp:188
+#: data/ui/main-window.blp:163
 msgid "Close Sidebar"
 msgstr "Zatvorí bočný panel"
 
@@ -465,7 +463,7 @@ msgstr "Upraviť miesto"
 msgid "Edit an existing location in OpenStreetMap"
 msgstr "Upraviť existujúce miesto v projekte OpenStreetMap"
 
-#: data/ui/osm-edit-dialog.blp:50 src/mapView.js:740 src/motis.js:384
+#: data/ui/osm-edit-dialog.blp:50 src/mapView.js:722 src/motis.js:489
 msgid "Continue"
 msgstr "Pokračovať"
 
@@ -511,11 +509,11 @@ msgstr "Nič"
 msgid "Explore Nearby Places"
 msgstr "Preskúmať miesta v okolí"
 
-#: data/ui/place-popover.blp:94 src/application.js:294
+#: data/ui/place-popover.blp:94 src/application.js:286
 msgid "No results found"
 msgstr "Nenašli sa žiadne výsledky"
 
-#: data/ui/place-popover.blp:106 src/application.js:272
+#: data/ui/place-popover.blp:106 src/application.js:264
 msgid "An error has occurred"
 msgstr "Vyskytla sa chyba"
 
@@ -616,97 +614,108 @@ msgstr "Všeobecné"
 
 #: data/ui/shortcuts-dialog.blp:9
 msgctxt "shortcut window"
+msgid "Show Preferences"
+msgstr "Zobraziť predvoľby"
+
+#: data/ui/shortcuts-dialog.blp:14
+msgctxt "shortcut window"
 msgid "Show Shortcuts"
 msgstr "Zobraziť klávesové skratky"
 
-#: data/ui/shortcuts-dialog.blp:14
+#: data/ui/shortcuts-dialog.blp:19
 msgctxt "shortcut window"
 msgid "Search"
 msgstr "Hľadať"
 
-#: data/ui/shortcuts-dialog.blp:19
+#: data/ui/shortcuts-dialog.blp:24
 msgctxt "shortcut window"
 msgid "Explore points-of-interest"
 msgstr "Preskúmať zaujímavé miesta"
 
-#: data/ui/shortcuts-dialog.blp:24
+#: data/ui/shortcuts-dialog.blp:29
 msgctxt "shortcut window"
 msgid "Show last search results"
 msgstr "Zobraziť výsledky posledného vyhľadávania"
 
 # DK:tooltip
-#: data/ui/shortcuts-dialog.blp:29
+#: data/ui/shortcuts-dialog.blp:34
 msgctxt "shortcut window"
 msgid "Show route planner"
 msgstr "Zobraziť plánovanie trasy"
 
-#: data/ui/shortcuts-dialog.blp:34
+#: data/ui/shortcuts-dialog.blp:39
 msgctxt "shortcut window"
 msgid "Print route"
 msgstr "Vytlačiť trasu"
 
-#: data/ui/shortcuts-dialog.blp:39
+#: data/ui/shortcuts-dialog.blp:44
 msgctxt "shortcut window"
 msgid "Quit"
 msgstr "Ukončiť"
 
-#: data/ui/shortcuts-dialog.blp:44
+#: data/ui/shortcuts-dialog.blp:49
 msgctxt "shortcut window"
 msgid "Open main menu"
 msgstr "Otvoriť hlavnú ponuku"
 
-#: data/ui/shortcuts-dialog.blp:50
+#: data/ui/shortcuts-dialog.blp:55
 msgctxt "shortcut window"
 msgid "Map View"
 msgstr "Zobraziť mapu"
 
-#: data/ui/shortcuts-dialog.blp:53
+#: data/ui/shortcuts-dialog.blp:58
 msgctxt "shortcut window"
 msgid "Zoom in"
 msgstr "Priblížiť"
 
-#: data/ui/shortcuts-dialog.blp:58
+#: data/ui/shortcuts-dialog.blp:63
 msgctxt "shortcut window"
 msgid "Zoom out"
 msgstr "Oddialiť"
 
-#: data/ui/shortcuts-dialog.blp:63
+#: data/ui/shortcuts-dialog.blp:68
 msgctxt "shortcut window"
 msgid "Rotate clockwise"
 msgstr "Otáčať v smere hodinových ručičiek"
 
-#: data/ui/shortcuts-dialog.blp:68
+#: data/ui/shortcuts-dialog.blp:73
 msgctxt "shortcut window"
 msgid "Rotate counter-clockwise"
 msgstr "Otáčať proti smeru hodinových ručičiek"
 
-#: data/ui/shortcuts-dialog.blp:73
+#: data/ui/shortcuts-dialog.blp:78
 msgctxt "shortcut window"
 msgid "Reset rotation"
 msgstr "Resetovať otočenie"
 
 # tooltip
-#: data/ui/shortcuts-dialog.blp:78
+#: data/ui/shortcuts-dialog.blp:83
 msgctxt "shortcut window"
 msgid "Toggle scale"
 msgstr "Prepnúť mierku"
 
 # DK:tooltip
-#: data/ui/shortcuts-dialog.blp:83
+#: data/ui/shortcuts-dialog.blp:88
 msgctxt "shortcut window"
 msgid "Go to current location"
 msgstr "Prejsť na súčasné miesto"
 
-#: data/ui/shortcuts-dialog.blp:88
+#: data/ui/shortcuts-dialog.blp:93
 msgctxt "shortcut window"
 msgid "Open shape layer"
 msgstr "Otvoriť používateľskú vrstvu"
 
 # DK:tooltip
-#: data/ui/shortcuts-dialog.blp:93
+#: data/ui/shortcuts-dialog.blp:98
 msgctxt "shortcut window"
 msgid "Toggle location marker"
 msgstr "Zapnúť/vypnúť značku polohy"
+
+# tooltip
+#: data/ui/transit-juncture-row.blp:127 src/transitJunctureRow.js:78
+#| msgid "More Information"
+msgid "Show information"
+msgstr "Zobraziť informácie"
 
 #. Translators: Indicates searching for the next available itineraries
 #: data/ui/transit-options-panel.blp:18
@@ -766,39 +775,161 @@ msgstr "_Lietadlá"
 
 # tooltip
 #. Translators: This is a tooltip
-#: data/ui/place-buttons.blp:12
+#: data/ui/place-buttons.blp:13
 msgid "Add to new route"
 msgstr "Pridá do novej trasy"
 
 #. Translators: This is the button to find a route to a place
-#: data/ui/place-buttons.blp:17
+#: data/ui/place-buttons.blp:18
 msgid "_Directions"
 msgstr "_Pokyny"
 
 #. Translators: This is a tooltip
-#: data/ui/place-buttons.blp:30
+#: data/ui/place-buttons.blp:33
 msgid "Share Location"
 msgstr "Zdieľa polohu"
 
 #. Translators: This is a tooltip
-#: data/ui/place-buttons.blp:39
+#: data/ui/place-buttons.blp:47
 msgid "Mark as Favorite"
 msgstr "Označí ako obľúbené"
 
 #. Translators: This is a tooltip
-#: data/ui/place-buttons.blp:51
+#: data/ui/place-buttons.blp:61
 msgid "Edit on OpenStreetMap"
 msgstr "Úprava v projekte OpenStreetMap"
 
 # tooltip
 #. Translators: This is a tooltip
-#: data/ui/place-view.blp:64
+#: data/ui/place-view.blp:51
 msgid "Share location"
 msgstr "Sprístupní umiestnenie"
+
+#: data/ui/place-view.blp:147
+msgid "Departures"
+msgstr "Odchody"
+
+#: data/ui/place-view.blp:151
+#| msgid "Arrive"
+msgid "Arrivals"
+msgstr "Príchody"
+
+# tooltip
+#: data/ui/place-view.blp:155
+#| msgid "More Information"
+msgid "Information"
+msgstr "Informácie"
 
 #: data/ui/poi-category-goback-row.blp:23
 msgid "Back to Main Categories"
 msgstr "Späť na hlavné kategórie"
+
+#: data/ui/preferences.blp:12 src/osmEditDialog.js:110
+msgid "General"
+msgstr "Všeobecné"
+
+#: data/ui/preferences.blp:15
+#| msgctxt "shortcut window"
+#| msgid "Map View"
+msgid "Map View"
+msgstr "Zobrazenie mapy"
+
+#: data/ui/preferences.blp:18
+msgid "Show Scale"
+msgstr "Zobraziť mierku"
+
+#: data/ui/preferences.blp:23
+msgid "Show Location Marker"
+msgstr "Zobraziť značku polohy"
+
+#: data/ui/preferences.blp:29
+#| msgid "Measurement Units"
+msgid "Measurements"
+msgstr "Merné jednotky"
+
+#: data/ui/preferences.blp:32
+#| msgid "Measurement Units"
+msgid "Measurement system"
+msgstr "Sústava merných jednotiek"
+
+#. Translators: This is a menu item for showing measurements in units corresponding to the system locale
+#: data/ui/preferences.blp:37
+#| msgid "_System Default"
+msgid "System Default"
+msgstr "Predvolené nastavenie systému"
+
+#. Translators: This a menu item for showing measurements in metric units
+#: data/ui/preferences.blp:39
+#| msgid "_Metric"
+msgid "Metric"
+msgstr "Metrická"
+
+#. Translators: This is a menu item for showing measurements in imperial units
+#: data/ui/preferences.blp:41
+#| msgid "_Imperial"
+msgid "Imperial"
+msgstr "Imperiálna"
+
+#: data/ui/preferences-download-new.blp:6
+msgid "Select Download Area"
+msgstr "Vybrať oblasť na stiahnutie"
+
+#: data/ui/preferences-download-new.blp:18
+msgid "Download"
+msgstr "Stiahnuť"
+
+#. Translators: This is a tooltip
+#: data/ui/preferences-download-new.blp:64
+#: data/ui/zoom-and-rotate-controls.blp:56 src/mapView.js:1326
+msgid "Zoom In"
+msgstr "Priblíži"
+
+#. Translators: This is a tooltip
+#: data/ui/preferences-download-new.blp:74
+#: data/ui/zoom-and-rotate-controls.blp:44
+msgid "Zoom Out"
+msgstr "Oddiali"
+
+#: data/ui/preferences-download-new.blp:108
+msgid "Area is too large"
+msgstr "Oblasť je príliš veľká"
+
+#: data/ui/preferences-download-row.blp:13
+msgid "Delete Download"
+msgstr "Odstrániť stiahnutú oblasť"
+
+#: data/ui/preferences-download-row.blp:17 src/osmEditDialog.js:113
+msgid "Name"
+msgstr "Názov"
+
+#: data/ui/preferences-downloads.blp:6
+msgid "Downloads"
+msgstr "Stiahnuté mapy"
+
+#: data/ui/preferences-downloads.blp:8
+msgid ""
+"Download maps for offline use.\n"
+"\n"
+"Downloaded areas can be viewed when no internet connection is available. Not "
+"all features are available offline."
+msgstr "Stiahnite si mapy na použitie bez pripojenia.\n\nStiahnuté oblasti môžete zobraziť aj bez pripojenia na internet. Nie všetky funkcie sú dostupné bez pripojenia."
+
+#: data/ui/preferences-downloads.blp:13
+msgid "Resume"
+msgstr "Pokračovať"
+
+#: data/ui/preferences-downloads.blp:29
+msgid "Downloaded Areas"
+msgstr "Stiahnuté oblasti"
+
+#: data/ui/preferences-downloads.blp:48
+#| msgid "Address"
+msgid "Add"
+msgstr "Pridať"
+
+#: data/ui/preferences-downloads.blp:63
+msgid "No Downloads"
+msgstr "Žiadne stiahnuté mapy"
 
 #. Translators: This is a tooltip
 #: data/ui/zoom-and-rotate-controls.blp:19
@@ -806,19 +937,9 @@ msgid "Reset Rotation"
 msgstr "Resetuje otočenie"
 
 #. Translators: This is a tooltip
-#: data/ui/zoom-and-rotate-controls.blp:32
-msgid "Zoom Out"
-msgstr "Oddiali"
-
-#. Translators: This is a tooltip
-#: data/ui/zoom-and-rotate-controls.blp:44 src/mapView.js:1331
-msgid "Zoom In"
-msgstr "Priblíži"
-
-#: lib/maps-file-data-source.c:262 lib/maps-file-data-source.c:338
-#: lib/maps-file-data-source.c:418
-msgid "Failed to find tile structure in directory"
-msgstr "Zlyhalo nájdenie štruktúry dlaždíc v adresári"
+#: data/ui/zoom-and-rotate-controls.blp:32 src/geoclue.js:106
+msgid "Current Location"
+msgstr "Súčasné miesto"
 
 #: lib/maps-osm.c:56
 msgid "Failed to parse XML document"
@@ -833,26 +954,18 @@ msgid "Could not find OSM element"
 msgstr "Nepodarilo sa nájsť prvok služby OSM"
 
 #: src/application.js:74
-msgid "A path to a local tiles directory structure"
-msgstr "Cesta k štruktúre adresárov miestnych dlaždíc"
-
-#: src/application.js:80
-msgid "Tile size for local tiles directory"
-msgstr "Veľkosť dlaždice pre adresár miestnych dlaždíc"
-
-#: src/application.js:84
 msgid "Show the version of the program"
 msgstr "Zobrazí verziu programu"
 
-#: src/application.js:90
+#: src/application.js:80
 msgid "Search for places"
 msgstr "Vyhľadá miesta"
 
-#: src/application.js:101 src/application.js:102
+#: src/application.js:91 src/application.js:92
 msgid "[FILE…|URI]"
 msgstr "[SÚBOR…|URI]"
 
-#: src/application.js:301
+#: src/application.js:293
 #, javascript-format
 msgid "Invalid maps: URI: %s"
 msgstr "Neplatné mapy: URI: %s"
@@ -874,23 +987,25 @@ msgstr "PNG"
 msgid "Unable to export view"
 msgstr "Nie je možné exportovať zobrazenie"
 
-#: src/favoriteListRow.js:42
-msgid "Favorite removed"
-msgstr "Obľúbená položka bola odobraná"
-
+#. Translators: a place has been unstarred and %s is its name
 #: src/favoriteListRow.js:43
+#, javascript-format
+msgid "“%s” unstarred"
+msgstr "Miesto „%s“ bolo odstránené z obľúbených"
+
+#: src/favoriteListRow.js:46
 msgid "_Undo"
 msgstr "_Späť"
 
-#: src/geoJSONSource.js:73
+#: src/geoJSONSource.js:74
 msgid "invalid coordinate"
 msgstr "neplatná súradnica"
 
-#: src/geoJSONSource.js:126 src/geoJSONSource.js:166 src/geoJSONSource.js:181
+#: src/geoJSONSource.js:127 src/geoJSONSource.js:167 src/geoJSONSource.js:182
 msgid "parse error"
 msgstr "chyba analýzy"
 
-#: src/geoJSONSource.js:160
+#: src/geoJSONSource.js:161
 msgid "unknown geometry"
 msgstr "neznáma geometria"
 
@@ -906,42 +1021,42 @@ msgstr "Nenašla sa žiadna trasa."
 msgid "Start!"
 msgstr "Začiatok!"
 
-#: src/mainWindow.js:531
+#: src/mainWindow.js:545
 msgid "Failed to connect to location service"
 msgstr "Zlyhalo pripojenie k lokalizačnej službe"
 
-#: src/mainWindow.js:536
+#: src/mainWindow.js:550
 msgid "Turn on location services"
 msgstr "Zapnúť geolokačnú službu"
 
-#: src/mainWindow.js:537
+#: src/mainWindow.js:551
 msgid "Location Settings"
 msgstr "Nastavenia určenia polohy"
 
-#: src/mainWindow.js:648
+#: src/mainWindow.js:662
 msgid "Show Route Planner"
 msgstr "Zobraziť plánovač trasy"
 
-#: src/mainWindow.js:663
+#: src/mainWindow.js:677
 msgid "Copyright © 2011 – 2026 Red Hat, Inc. and The GNOME Maps authors"
 msgstr ""
 "Autorské práva © 2011 – 2026 Red Hat, Inc. a autori aplikácie Mapy "
 "prostredia GNOME"
 
-#: src/mainWindow.js:664
+#: src/mainWindow.js:678
 msgid "translator-credits"
 msgstr "Dušan Kazik <prescott66@gmail.com>, Jose Riha <jose1711@gmail.com>"
 
-#: src/mainWindow.js:671
+#: src/mainWindow.js:685
 #, javascript-format
 msgid "Map data by %s and contributors"
 msgstr "Údaje mapy zo služby %s a jej prispievateľov"
 
-#: src/mainWindow.js:672
+#: src/mainWindow.js:686
 msgid "Map Data Provider"
 msgstr "Poskytovateľ mapových údajov"
 
-#: src/mainWindow.js:675
+#: src/mainWindow.js:689
 msgid "Map Tile Provider"
 msgstr "Poskytovateľ dlaždíc mapy"
 
@@ -950,38 +1065,38 @@ msgstr "Poskytovateľ dlaždíc mapy"
 #. * the bare name of the tile provider, or a linkified URL if one
 #. * is available
 #.
-#: src/mainWindow.js:683
+#: src/mainWindow.js:697
 #, javascript-format
 msgid "Map tiles provided by %s"
 msgstr "Dlaždice mapy poskytnuté službou %s"
 
-#: src/mainWindow.js:712
+#: src/mainWindow.js:726
 msgid "Search Provider"
 msgstr "Poskytovateľ vyhľadávania"
 
-#: src/mainWindow.js:715
+#: src/mainWindow.js:729
 #, javascript-format
 msgid "Search provided by %s using %s"
 msgstr "Vyhľadávanie poskytnuté službou %s použitím %s"
 
-#: src/mainWindow.js:724
+#: src/mainWindow.js:738
 msgid "All Layer Files"
 msgstr "Všetky súbory vrstiev"
 
 # dialo title
-#: src/mainWindow.js:737
+#: src/mainWindow.js:751
 msgid "Open Shape Layers"
 msgstr "Otvorenie používateľskej vrstvy"
 
-#: src/mapView.js:715 src/mapView.js:777
+#: src/mapView.js:697 src/mapView.js:759
 msgid "Failed to open layer"
 msgstr "Zlyhalo otvorenie vrstvy"
 
-#: src/mapView.js:732
+#: src/mapView.js:714
 msgid "Do you want to continue?"
 msgstr "Chcete pokračovať?"
 
-#: src/mapView.js:733
+#: src/mapView.js:715
 #, javascript-format
 msgid ""
 "You are about to open files with a total size of %s MB. This could take some "
@@ -990,140 +1105,140 @@ msgstr ""
 "Chystáte sa otvoriť súbory s celkovou veľkosťou %s MB. Načítanie môže trvať "
 "dlhšiu dobu"
 
-#: src/mapView.js:739
+#: src/mapView.js:721 src/preferencesDownloads.js:210
 msgid "Cancel"
 msgstr "Zrušiť"
 
-#: src/mapView.js:771
+#: src/mapView.js:753
 msgid "File type is not supported"
 msgstr "Typ súboru nie je podporovaný"
 
-#: src/mapView.js:810
+#: src/mapView.js:792
 msgid "Failed to open GeoURI"
 msgstr "Zlyhalo otvorenie GeoURI"
 
-#: src/mapView.js:1330
+#: src/mapView.js:1325
 msgid "Zoom in to add location"
 msgstr "Pre pridanie miesta mapu priblížte"
 
-#: src/mapView.js:1348
+#: src/mapView.js:1343
 msgid "Location was added in OpenStreetMap"
 msgstr "Miesto bolo pridané do OpenStreetMap"
 
-#: src/motis.js:347 src/transit/utils.js:33 src/transit/utils.js:85
+#: src/motis.js:402 src/transit/utils.js:35 src/transit/utils.js:87
 msgid "Start"
 msgstr "Začiatok"
 
-#: src/motis.js:366 src/transit/utils.js:41 src/transit/utils.js:71
+#: src/motis.js:421 src/transit/utils.js:43 src/transit/utils.js:73
 msgid "Arrive"
 msgstr "Príchod"
 
-#: src/motis.js:378
+#: src/motis.js:483
 #, javascript-format
 msgid "Take the stairs to level %s"
 msgstr "Choďte po schodoch na úroveň %s"
 
-#: src/motis.js:379
+#: src/motis.js:484
 msgid "Take the stairs"
 msgstr "Použite schody"
 
-#: src/motis.js:383
+#: src/motis.js:488
 #, javascript-format
 msgid "Continue on %s"
 msgstr "Pokračujte na %s"
 
-#: src/motis.js:388
+#: src/motis.js:493
 #, javascript-format
 msgid "Turn left on %s"
 msgstr "Odbočte doľava na %s"
 
-#: src/motis.js:389
+#: src/motis.js:494
 msgid "Turn left"
 msgstr "Odbočte doľava"
 
-#: src/motis.js:393
+#: src/motis.js:498
 #, javascript-format
 msgid "Turn slightly left on %s"
 msgstr "Odbočte mierne doľava na %s"
 
-#: src/motis.js:394
+#: src/motis.js:499
 msgid "Turn slightly left"
 msgstr "Odbočte mierne doľava"
 
-#: src/motis.js:398
+#: src/motis.js:503
 #, javascript-format
 msgid "Turn sharp left on %s"
 msgstr "Odbočte ostro doľava na %s"
 
-#: src/motis.js:399
+#: src/motis.js:504
 msgid "Turn sharp left"
 msgstr "Odbočte ostro doľava"
 
-#: src/motis.js:403
+#: src/motis.js:508
 #, javascript-format
 msgid "Turn right on %s"
 msgstr "Odbočte doprava na %s"
 
-#: src/motis.js:404
+#: src/motis.js:509
 msgid "Turn right"
 msgstr "Odbočte doprava"
 
-#: src/motis.js:408
+#: src/motis.js:513
 #, javascript-format
 msgid "Turn slightly right on %s"
 msgstr "Odbočte mierne doprava na %s"
 
-#: src/motis.js:409
+#: src/motis.js:514
 msgid "Turn slightly right"
 msgstr "Odbočte mierne doprava"
 
-#: src/motis.js:413
+#: src/motis.js:518
 #, javascript-format
 msgid "Turn sharp right on %s"
 msgstr "Odbočte ostro doprava na %s"
 
-#: src/motis.js:414
+#: src/motis.js:519
 msgid "Turn sharp right"
 msgstr "Odbočte ostro doprava"
 
-#: src/motis.js:421
+#: src/motis.js:526
 #, javascript-format
 msgid "At the roundabout, take exit %s"
 msgstr "Na kruhovom objazde, použite %s. výjazd"
 
-#: src/motis.js:424
+#: src/motis.js:529
 #, javascript-format
 msgid "At the roundabout, take exit to %s"
 msgstr "Na kruhovom objazde, použite výjazd na %s"
 
-#: src/motis.js:426
+#: src/motis.js:531
 msgid "Take the roundabout"
 msgstr "Vojdite do kruhového objazdu"
 
-#: src/motis.js:434
+#: src/motis.js:539
 #, javascript-format
 msgid "Take the elevator and get off at %s"
 msgstr "Použite výťah a vystúpte na %s"
 
-#: src/motis.js:435
+#: src/motis.js:540
 msgid "Take the elevator"
 msgstr "Použite výťah"
 
-#: src/motis.js:439
+#: src/motis.js:544
 #, javascript-format
 msgid "Make a left u-turn onto %s"
 msgstr "Otočte sa doľava na %s"
 
-#: src/motis.js:440
+#: src/motis.js:545
 msgid "Make a left u-turn"
 msgstr "Otočte sa doľava"
 
-#: src/motis.js:444
+#: src/motis.js:549
 #, javascript-format
 msgid "Make a right u-turn onto %s"
 msgstr "Otočte sa doprava na %s"
 
-#: src/motis.js:445
+#: src/motis.js:550
 msgid "Make a right u-turn"
 msgstr "Otočte sa doprava"
 
@@ -1163,14 +1278,6 @@ msgstr "Objekt bol odstránený"
 msgid "Way or relation refers to non-existing children"
 msgstr "Cesta alebo relácia odkazuje na neexistujúceho potomka"
 
-#: src/osmEditDialog.js:110
-msgid "General"
-msgstr "Všeobecné"
-
-#: src/osmEditDialog.js:113
-msgid "Name"
-msgstr "Názov"
-
 #: src/osmEditDialog.js:118
 msgid "Type"
 msgstr "Typ"
@@ -1191,11 +1298,11 @@ msgstr "Otváracia doba"
 msgid "Phone"
 msgstr "Telefón"
 
-#: src/osmEditDialog.js:151 src/placeView.js:395
+#: src/osmEditDialog.js:151 src/placeView.js:644
 msgid "Email"
 msgstr "E-mail"
 
-#: src/osmEditDialog.js:158 src/placeView.js:362
+#: src/osmEditDialog.js:158 src/placeView.js:611
 msgid "Website"
 msgstr "Webová stránka"
 
@@ -1252,7 +1359,7 @@ msgstr "Rôzne"
 
 #. Translators: This is the text for the "Wikipedia" link at the end
 #. of summaries
-#: src/osmEditDialog.js:197 src/osmEditDialog.js:802 src/placeView.js:68
+#: src/osmEditDialog.js:197 src/osmEditDialog.js:802 src/placeView.js:74
 msgid "Wikipedia"
 msgstr "Wikipédia"
 
@@ -1262,11 +1369,11 @@ msgstr "Wikipédia"
 #. * in the Place class. But this will also need to be handled by the
 #. * PlaceStore, possible in a backwards-compatible way
 #.
-#: src/osmEditDialog.js:204 src/placeView.js:596
+#: src/osmEditDialog.js:204 src/placeView.js:845
 msgid "Population"
 msgstr "Obyvateľstvo"
 
-#: src/osmEditDialog.js:209 src/placeView.js:625
+#: src/osmEditDialog.js:209 src/placeView.js:874
 msgid "Altitude"
 msgstr "Nadmorská výška"
 
@@ -1572,7 +1679,7 @@ msgstr "Zlyhala analýza URI geografickej polohy"
 msgid "Failed to parse Maps URI"
 msgstr "Zlyhala analýza URI máp"
 
-#: src/placeFormatter.js:57 src/placeView.js:222 src/placeView.js:348
+#: src/placeFormatter.js:57 src/placeView.js:262 src/placeView.js:597
 msgid "Coordinates"
 msgstr "Súradnice"
 
@@ -1590,12 +1697,102 @@ msgctxt "short distance format string"
 msgid "< %s"
 msgstr "< %s"
 
-#: src/placeView.js:354
+#: src/placeView.js:371
+#| msgid "Itineraries provided by Transitous"
+msgid "Arrival information provided by Transitous"
+msgstr "Informácie o príchodoch poskytuje služba Transitous"
+
+#: src/placeView.js:372
+#| msgid "Itineraries provided by Transitous"
+msgid "Departure information provided by Transitous"
+msgstr "Informácie o odchodoch poskytuje služba Transitous"
+
+#: src/placeView.js:422
+#| msgid "No results found"
+msgid "No arrivals found"
+msgstr "Nenašli sa žiadne príchody"
+
+#: src/placeView.js:423
+#| msgid "No route found."
+msgid "No departures found"
+msgstr "Nenašli sa žiadne odchody"
+
+#. Translators: this is a tooltip for a toggle to show departures/
+#. * arrivals for airline flights
+#.
+#: src/placeView.js:453
+msgid "Flights"
+msgstr "Lety"
+
+#. Translators: this is a tooltip for a toggle to show departures/
+#. * arrivals for trains
+#.
+#: src/placeView.js:457
+#| msgid "T_rains"
+msgid "Trains"
+msgstr "Vlaky"
+
+#. Translators: this is a tooltip for a toggle to show departures/
+#. * arrivals for ferries
+#.
+#: src/placeView.js:461
+#| msgid "_Ferries"
+msgid "Ferries"
+msgstr "Trajekty"
+
+#. Translators: this is a tooltip for a toggle to show departures/
+#. * arrivals for gondola (also known as aerial trams or telecabins)
+#.
+#: src/placeView.js:465
+msgid "Gondola"
+msgstr "Kabínová lanovka"
+
+#. Translators: this is a tooltip for a toggle to show departures/
+#. * arrivals for funicular railway trains
+#.
+#: src/placeView.js:469
+#| msgid "Funicular station"
+msgid "Funicular"
+msgstr "Pozemná lanovka"
+
+#. Translators: this is a tooltip for a toggle to show departures/
+#. * arrivals for subway (also known as metro or underground rail)
+#.
+#: src/placeView.js:473
+#| msgid "_Subway"
+msgid "Subway"
+msgstr "Metro"
+
+#. Translators: this is a tooltip for a toggle to show departures/
+#. * arrivals for trams
+#.
+#: src/placeView.js:477
+#| msgid "_Trams"
+msgid "Trams"
+msgstr "Električky"
+
+#. Translators: this is a tooltip for a toggle to show departures/
+#. * arrivals for buses
+#.
+#: src/placeView.js:481
+#| msgid "_Buses"
+msgid "Buses"
+msgstr "Autobusy"
+
+#. Translators: this refers to showing departures or arrivals
+#. * for all available public transit modes in a station/stop
+#.
+#: src/placeView.js:541
+#| msgid "Alcohol"
+msgid "All"
+msgstr "Všetky"
+
+#: src/placeView.js:603
 msgid "Accuracy"
 msgstr "Presnosť"
 
 #. Translators: %s can be "Unknown", "Exact" or "%f km" (or ft/mi/m)
-#: src/placeView.js:357
+#: src/placeView.js:606
 #, javascript-format
 msgid "Accuracy: %s"
 msgstr "Presnosť: %s"
@@ -1606,7 +1803,7 @@ msgstr "Presnosť: %s"
 #. * which is considered a "weak" character to determine Unicode
 #. * text direction
 #.
-#: src/placeView.js:376
+#: src/placeView.js:625
 msgid "Phone number"
 msgstr "Telefónne číslo"
 
@@ -1617,16 +1814,16 @@ msgstr "Telefónne číslo"
 #. * This is a reference to named building floor, using a label
 #. * or a code, as "displayed in the elevator"
 #.
-#: src/placeView.js:410 src/placeView.js:449
+#: src/placeView.js:659 src/placeView.js:698
 msgid "Floor"
 msgstr "Poschodie"
 
-#: src/placeView.js:412
+#: src/placeView.js:661
 #, javascript-format
 msgid "Floor %s"
 msgstr "%s. poschodie"
 
-#: src/placeView.js:424
+#: src/placeView.js:673
 msgid "At ground level"
 msgstr "Na úrovni terénu"
 
@@ -1635,7 +1832,7 @@ msgstr "Na úrovni terénu"
 #. * ground level.
 #. * The %s placeholder is the integer relative number of floors
 #.
-#: src/placeView.js:433
+#: src/placeView.js:682
 #, javascript-format
 msgid "%s floor above ground level"
 msgid_plural "%s floors above ground level"
@@ -1648,7 +1845,7 @@ msgstr[2] "%s poschodia nad úrovňou terénu"
 #. * ground level.
 #. * The %s placeholder is the integer relative number of floors
 #.
-#: src/placeView.js:444
+#: src/placeView.js:693
 #, javascript-format
 msgid "%s floor below ground level"
 msgid_plural "%s floors below ground level"
@@ -1660,7 +1857,7 @@ msgstr[2] "%s poschodia pod úrovňou terénu"
 #. * The establishment offers customers to purchase meals
 #. * (or similar) to be consumed elsewhere
 #.
-#: src/placeView.js:462
+#: src/placeView.js:711
 msgid "Offers takeout"
 msgstr "Ponúka jedlo so sebou"
 
@@ -1668,7 +1865,7 @@ msgstr "Ponúka jedlo so sebou"
 #. * The establishment only offers customers to purchase
 #. * meals (or similar) to be consumed on-premise.
 #.
-#: src/placeView.js:470
+#: src/placeView.js:719
 msgid "Does not offer takeout"
 msgstr "Neponúka jedlo so sebou"
 
@@ -1677,18 +1874,18 @@ msgstr "Neponúka jedlo so sebou"
 #. * meals (or similar) to be consumed elsewhere. E.g.
 #. * there is no seating on-premise for eating/drinking
 #.
-#: src/placeView.js:479
+#: src/placeView.js:728
 msgid "Only offers takeout"
 msgstr "Ponúka iba jedlo so sebou"
 
-#: src/placeView.js:486
+#: src/placeView.js:735
 msgid "Opening hours"
 msgstr "Otváracia doba"
 
 #. Translators:
 #. * There is public internet access but the particular kind is unknown.
 #.
-#: src/placeView.js:496
+#: src/placeView.js:745
 msgid "Public internet access"
 msgstr "Verejný prístup na internet"
 
@@ -1696,50 +1893,50 @@ msgstr "Verejný prístup na internet"
 #. * no internet access is offered in a place where
 #. * someone might expect it.
 #.
-#: src/placeView.js:505
+#: src/placeView.js:754
 msgid "No internet access"
 msgstr "Bez prístupu na internet"
 
 #. Translators:
 #. * This means a WLAN Hotspot, also known as wireless, wifi or Wi-Fi.
 #.
-#: src/placeView.js:513
+#: src/placeView.js:762
 msgid "Public Wi-Fi"
 msgstr "Verejná Wi-Fi"
 
 #. Translators:
 #. * This means a a place where you can plug in your laptop with ethernet.
 #.
-#: src/placeView.js:521
+#: src/placeView.js:770
 msgid "Wired internet access"
 msgstr "Drôtový prístup na internet"
 
 #. Translators:
 #. * Like internet cafe or library where the computer is given.
 #.
-#: src/placeView.js:529
+#: src/placeView.js:778
 msgid "Computers available for use"
 msgstr "Dostupné počítače na použitie"
 
 #. Translators:
 #. * This means there is personnel which helps you in case of problems.
 #.
-#: src/placeView.js:537
+#: src/placeView.js:786
 msgid "Internet assistance available"
 msgstr "Dostupná pomoc s internetom"
 
-#: src/placeView.js:543
+#: src/placeView.js:792
 msgid "No toilets available"
 msgstr "Nedostupné toalety"
 
-#: src/placeView.js:546
+#: src/placeView.js:795
 msgid "Toilets available"
 msgstr "Dostupné toalety"
 
 #. Translators:
 #. * This means wheelchairs have full unrestricted access.
 #.
-#: src/placeView.js:555
+#: src/placeView.js:804
 msgid "Wheelchair accessible"
 msgstr "Bezbariérový prístup"
 
@@ -1748,7 +1945,7 @@ msgstr "Bezbariérový prístup"
 #. * can be accessed and others not, areas requiring assistance
 #. * by someone pushing up a steep gradient).
 #.
-#: src/placeView.js:565
+#: src/placeView.js:814
 msgid "Limited wheelchair accessibility"
 msgstr "Obmedzený bezbariérový prístup"
 
@@ -1756,7 +1953,7 @@ msgstr "Obmedzený bezbariérový prístup"
 #. * This means wheelchairs have no unrestricted access
 #. * (e.g. stair only access).
 #.
-#: src/placeView.js:574
+#: src/placeView.js:823
 msgid "Not wheelchair accessible"
 msgstr "Bez bezbariérového prístupu"
 
@@ -1765,7 +1962,7 @@ msgstr "Bez bezbariérového prístupu"
 #. * for wheelchairs (e.g. elevators designed for wheelchair access
 #. * only). This is rarely used.
 #.
-#: src/placeView.js:584
+#: src/placeView.js:833
 msgid "Designated for wheelchair users"
 msgstr "Navrhnuté pre vozíčkarov"
 
@@ -1774,7 +1971,7 @@ msgstr "Navrhnuté pre vozíčkarov"
 #. * sea level, where the %s placeholder is the altitude relative
 #. * to mean sea level in the "negative direction"
 #.
-#: src/placeView.js:615
+#: src/placeView.js:864
 #, javascript-format
 msgid "%s below sea level"
 msgstr "%s pod morskou hladinou"
@@ -1783,16 +1980,16 @@ msgstr "%s pod morskou hladinou"
 #. * Translators: this indicates a place is located at (or very
 #. * close to) mean sea level
 #.
-#: src/placeView.js:622
+#: src/placeView.js:871
 msgid "At sea level"
 msgstr "Na úrovni mora"
 
-#: src/placeView.js:634
+#: src/placeView.js:883
 msgid "Religion:"
 msgstr "Náboženstvo:"
 
 #. Translators: This refers to motorway junction exit (freeway exit)
-#: src/placeView.js:639
+#: src/placeView.js:888
 #, javascript-format
 msgid "Exit %s"
 msgstr "Výjazd %s"
@@ -1806,15 +2003,15 @@ msgctxt "coordinates"
 msgid "%s, %s"
 msgstr "%s, %s"
 
-#: src/place.js:670
+#: src/place.js:682
 msgid "Place not found in OpenStreetMap"
 msgstr "Miesto sa nenašlo v projekte OpenStreetMap"
 
-#: src/place.js:677
+#: src/place.js:689
 msgid "Coordinates in URL are not valid"
 msgstr "Súradnice v adrese URL nie sú platné"
 
-#: src/place.js:686
+#: src/place.js:698
 msgid "URL is not supported"
 msgstr "Adresa URL nie je podporovaná"
 
@@ -2097,6 +2294,43 @@ msgstr "Vonkajšie cvičiská"
 msgid "Golf Courses"
 msgstr "Golfové ihriská"
 
+#: src/preferencesDownloadNew.js:148
+#, javascript-format
+#| msgid "Estimated time: %s"
+msgid "Estimated size: %s"
+msgstr "Odhadovaná veľkosť: %s"
+
+#: src/preferencesDownloadNew.js:154
+#| msgid "failed to load file"
+msgid "Failed to estimate size"
+msgstr "Nepodarilo sa odhadnúť veľkosť"
+
+#: src/preferencesDownloads.js:100
+msgid "Power Saver enabled and metered network — automatic downloads paused"
+msgstr "Zapnutý režim úspory energie a sieť s meraným objemom údajov — automatické sťahovanie pozastavené"
+
+#: src/preferencesDownloads.js:102
+msgid "Metered network — automatic downloads paused"
+msgstr "Sieť s meraným objemom údajov — automatické sťahovanie pozastavené"
+
+#: src/preferencesDownloads.js:104
+msgid "Power Saver enabled — automatic downloads paused"
+msgstr "Zapnutý režim úspory energie — automatické sťahovanie pozastavené"
+
+#. Translators: This is the default name of a downloaded area if the user does not provide a name. %s is a number.
+#: src/preferencesDownloads.js:185
+#, javascript-format
+msgid "Map #%s"
+msgstr "Mapa č. %s"
+
+#: src/preferencesDownloads.js:209
+msgid "Remove download?"
+msgstr "Odstrániť stiahnutú oblasť?"
+
+#: src/preferencesDownloads.js:211
+msgid "Remove"
+msgstr "Odstrániť"
+
 #: src/printLayout.js:215
 #, javascript-format
 msgid "From %s to %s"
@@ -2223,7 +2457,7 @@ msgstr[2] "%s:%s hodiny"
 #. * "12:00–13:03" where the placeholder %s are the actual times,
 #. * these could be rearranged if needed.
 #.
-#: src/transit/leg.js:286
+#: src/transit/leg.js:193
 #, javascript-format
 msgid "%s–%s"
 msgstr "%s–%s"
@@ -2231,7 +2465,7 @@ msgstr "%s–%s"
 #. Translators: this is a format string indicating walking a certain
 #. * distance, with the distance expression being the %s placeholder
 #.
-#: src/transit/utils.js:55
+#: src/transit/utils.js:57
 #, javascript-format
 msgid "Walk %s"
 msgstr "Chôdza %s"
@@ -2239,7 +2473,7 @@ msgstr "Chôdza %s"
 #. Translators: this a format string indicating arriving at the
 #. * destination of journey with the arrival address and transit
 #. * stop as the format parameter
-#: src/transit/utils.js:69
+#: src/transit/utils.js:71
 #, javascript-format
 msgid "Arrive at %s"
 msgstr "Príchod na adresu %s"
@@ -2247,28 +2481,106 @@ msgstr "Príchod na adresu %s"
 #. Translators: this a format string indicating departing from the
 #. * destination of journey with the departure address and transit
 #. * stop as the format parameter
-#: src/transit/utils.js:83
+#: src/transit/utils.js:85
 #, javascript-format
 msgid "Start at %s"
 msgstr "Začiatok z adresy %s"
 
+#. Translators: this is an indication of a departure or arrival
+#. * track for a journey leg of public transit leg that is rail-based
+#.
+#: src/transit/utils.js:138
+#, javascript-format
+#| msgid "Walk %s"
+msgid "Track %s"
+msgstr "Koľaj %s"
+
+#. Translators: this is an indication of a departure or arrival
+#. * track for a journey leg of public transit leg that is a ferry
+#. * quay
+#.
+#: src/transit/utils.js:146
+#, javascript-format
+msgid "Quay %s"
+msgstr "Nástupište %s"
+
+#. Translators: this is an indication of a departure or arrival
+#. * track for a journey leg of public transit leg that is an airport
+#. * gate
+#.
+#: src/transit/utils.js:152
+#, javascript-format
+msgid "Gate %s"
+msgstr "Odletová brána %s"
+
+#. Translators: this is an indication of a track/stop position
+#. * change for a journey leg of public transit leg that is rail-based
+#.
+#: src/transit/utils.js:162
+msgid "Departure track changed"
+msgstr "Odchodová koľaj sa zmenila"
+
+#. Translators: this is an indication of a track/stop position
+#. * change for a journey leg of public transit leg that e.g. a bus stop
+#. * "stop position"
+#.
+#: src/transit/utils.js:168
+msgid "Departure stop position changed"
+msgstr "Miesto odchodu na zastávke sa zmenilo"
+
+#. Translators: this is an indication of a track/stop position
+#. * change for a journey leg of public transit leg that is a ferry
+#. * quay
+#.
+#: src/transit/utils.js:174
+msgid "Departure quay changed"
+msgstr "Nástupište odchodu sa zmenilo"
+
+#. Translators: this is an indication of a track/stop position
+#. * change for a journey leg of public transit leg that is an airport
+#. * gate
+#.
+#: src/transit/utils.js:180
+msgid "Departure gate changed"
+msgstr "Odletová brána sa zmenila"
+
 # tooltip
-#: src/transitLegHeader.js:100
+#: src/transitJunctureRow.js:78
+#| msgid "More Information"
+msgid "Hide information"
+msgstr "Skryť informácie"
+
+#: src/transitJunctureRow.js:106
+#, javascript-format
+msgctxt ""
+"Label showing departure/arrival track and adjecent station/stop name with "
+"distance"
+msgid "%1s, %2s (%3s)"
+msgstr "%1s, %2s (%3s)"
+
+#: src/transitJunctureRow.js:114
+#, javascript-format
+msgctxt "Label showing adjecent station/stop name with distance"
+msgid "%1s (%2s)"
+msgstr "%1s (%2s)"
+
+# tooltip
+#: src/transitLegHeader.js:125
 msgid "Hide intermediate stops and information"
 msgstr "Skryje prechodné zastávky a informácie"
 
 # tooltip
-#: src/transitLegHeader.js:101
+#: src/transitLegHeader.js:126
 msgid "Hide walking instructions"
 msgstr "Skryje pokyny pre chôdzu"
 
 # tooltip
-#: src/transitLegHeader.js:103
+#: src/transitLegHeader.js:128
 msgid "Show intermediate stops and information"
 msgstr "Zobrazí prechodné zastávky a informácie"
 
 # tooltip
-#: src/transitLegHeader.js:104
+#: src/transitLegHeader.js:129
 msgid "Show walking instructions"
 msgstr "Zobrazí pokyny pre chôdzu"
 
@@ -2392,19 +2704,19 @@ msgid "Bahá'í"
 msgstr "Baháizmus"
 
 #. Translators: Accuracy of user location information
-#: src/utils.js:262
+#: src/utils.js:263
 msgid "Unknown"
 msgstr "Neznáma"
 
 #. Translators: Accuracy of user location information
-#: src/utils.js:265
+#: src/utils.js:266
 msgid "Exact"
 msgstr "Presná"
 
 #. Translators: this is a duration with only hours, using
 #. * an abbreviation for hours, corresponding to 'h' in English
 #.
-#: src/utils.js:321
+#: src/utils.js:322
 #, javascript-format
 msgid "%s h"
 msgstr "%s h"
@@ -2413,7 +2725,7 @@ msgstr "%s h"
 #. * using abbreviations for hours and minutes, corresponding to 'h'
 #. * and 'min' in English. The minutes has appropriate plural variations
 #.
-#: src/utils.js:327
+#: src/utils.js:328
 #, javascript-format
 msgid "%s h %s min"
 msgid_plural "%s h %s min"
@@ -2425,7 +2737,7 @@ msgstr[2] "%s h %s min"
 #. * using abbreviation for minutes, corresponding to 'min' in English
 #. * with appropriate plural variations
 #.
-#: src/utils.js:334
+#: src/utils.js:335
 #, javascript-format
 msgid "%s min"
 msgid_plural "%s min"
@@ -2437,7 +2749,7 @@ msgstr[2] "%s minúty"
 #. * with seconds using an abbreviation for seconds, corresponding to
 #. * 's' in English with appropriate plural forms
 #.
-#: src/utils.js:340
+#: src/utils.js:341
 #, javascript-format
 msgid "%s s"
 msgid_plural "%s s"
@@ -2446,28 +2758,46 @@ msgstr[1] "%s s"
 msgstr[2] "%s s"
 
 #. Translators: This is a distance measured in miles
-#: src/utils.js:352
+#: src/utils.js:353
 #, javascript-format
 msgid "%s mi"
 msgstr "%s mi"
 
 #. Translators: This is a distance measured in feet
-#: src/utils.js:355
+#: src/utils.js:356
 #, javascript-format
 msgid "%s ft"
 msgstr "%s ft"
 
 #. Translators: This is a distance measured in kilometers
-#: src/utils.js:363
+#: src/utils.js:364
 #, javascript-format
 msgid "%s km"
 msgstr "%s km"
 
 #. Translators: This is a distance measured in meters
-#: src/utils.js:366
+#: src/utils.js:367
 #, javascript-format
 msgid "%s m"
 msgstr "%s m"
+
+#~ msgid "No Favorites"
+#~ msgstr "Žiadne obľúbené"
+
+#~ msgid "Favorites"
+#~ msgstr "Obľúbené"
+
+#~ msgid "Failed to find tile structure in directory"
+#~ msgstr "Zlyhalo nájdenie štruktúry dlaždíc v adresári"
+
+#~ msgid "A path to a local tiles directory structure"
+#~ msgstr "Cesta k štruktúre adresárov miestnych dlaždíc"
+
+#~ msgid "Tile size for local tiles directory"
+#~ msgstr "Veľkosť dlaždice pre adresár miestnych dlaždíc"
+
+#~ msgid "Favorite removed"
+#~ msgstr "Obľúbená položka bola odobraná"
 
 #~ msgctxt "shortcut window"
 #~ msgid "Switch to street view"
@@ -2556,9 +2886,6 @@ msgstr "%s m"
 
 #~ msgid "Next"
 #~ msgstr "Ďalej"
-
-#~ msgid "Remove"
-#~ msgstr "Odstrániť"
 
 #~ msgid ""
 #~ "The format used should include the language code and the article title "
